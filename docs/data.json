@@ -1,40 +1,9 @@
 {
   "schema_version": "0.4.1",
-  "generated_at": "2026-12-21T22:54:58.019842+00:00",
+  "generated_at": "2026-12-22T03:45:03.097040+00:00",
   "solar": {
     "regions": {
       "data": [
-        {
-          "observed_date": "2026-12-21",
-          "region": 4594,
-          "latitude": 12,
-          "longitude": 5,
-          "location": "N12E05",
-          "carrington_longitude": 288,
-          "old_carrington_longitude": 288,
-          "area": 10,
-          "spot_class": "Axx",
-          "extent": 1,
-          "number_spots": 1,
-          "mag_class": "A",
-          "mag_string": null,
-          "status": "f",
-          "c_xray_events": 0,
-          "m_xray_events": 0,
-          "x_xray_events": 0,
-          "proton_events": null,
-          "s_flares": 0,
-          "impulse_flares_1": 0,
-          "impulse_flares_2": 0,
-          "impulse_flares_3": 0,
-          "impulse_flares_4": 0,
-          "protons": null,
-          "c_flare_probability": 5,
-          "m_flare_probability": 1,
-          "x_flare_probability": 1,
-          "proton_probability": 1,
-          "first_date": "2026-12-18T08:48:51"
-        },
         {
           "observed_date": "2026-12-21",
           "region": 4592,
@@ -65,6 +34,37 @@
           "x_flare_probability": 1,
           "proton_probability": 1,
           "first_date": "2026-12-12T09:49:55"
+        },
+        {
+          "observed_date": "2026-12-21",
+          "region": 4593,
+          "latitude": -16,
+          "longitude": -23,
+          "location": "S16W23",
+          "carrington_longitude": 316,
+          "old_carrington_longitude": 318,
+          "area": 30,
+          "spot_class": "Cri",
+          "extent": 4,
+          "number_spots": 6,
+          "mag_class": "B",
+          "mag_string": null,
+          "status": "f",
+          "c_xray_events": 0,
+          "m_xray_events": 0,
+          "x_xray_events": 0,
+          "proton_events": null,
+          "s_flares": 0,
+          "impulse_flares_1": 0,
+          "impulse_flares_2": 0,
+          "impulse_flares_3": 0,
+          "impulse_flares_4": 0,
+          "protons": 0,
+          "c_flare_probability": 20,
+          "m_flare_probability": 1,
+          "x_flare_probability": 1,
+          "proton_probability": 1,
+          "first_date": "2026-12-15T20:03:30"
         },
         {
           "observed_date": "2026-12-21",
@@ -99,17 +99,17 @@
         },
         {
           "observed_date": "2026-12-21",
-          "region": 4593,
-          "latitude": -16,
-          "longitude": -23,
-          "location": "S16W23",
-          "carrington_longitude": 316,
-          "old_carrington_longitude": 318,
-          "area": 30,
-          "spot_class": "Cri",
-          "extent": 4,
-          "number_spots": 6,
-          "mag_class": "B",
+          "region": 4594,
+          "latitude": 12,
+          "longitude": 5,
+          "location": "N12E05",
+          "carrington_longitude": 288,
+          "old_carrington_longitude": 288,
+          "area": 10,
+          "spot_class": "Axx",
+          "extent": 1,
+          "number_spots": 1,
+          "mag_class": "A",
           "mag_string": null,
           "status": "f",
           "c_xray_events": 0,
@@ -121,1767 +121,21 @@
           "impulse_flares_2": 0,
           "impulse_flares_3": 0,
           "impulse_flares_4": 0,
-          "protons": 0,
-          "c_flare_probability": 20,
+          "protons": null,
+          "c_flare_probability": 5,
           "m_flare_probability": 1,
           "x_flare_probability": 1,
           "proton_probability": 1,
-          "first_date": "2026-12-15T20:03:30"
+          "first_date": "2026-12-18T08:48:51"
         }
       ],
       "source": "https://services.swpc.noaa.gov/json/solar_regions.json",
-      "fetched_at": "2026-12-21T22:54:58.019842+00:00",
+      "fetched_at": "2026-12-22T03:45:03.097040+00:00",
       "observed_at": "2026-12-21T00:00:00+00:00",
       "stale": false
     },
     "kp": {
       "data": [
-        {
-          "time_tag": "2026-12-20T22:55:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-20T22:56:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-20T22:57:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-20T22:58:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-20T22:59:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-20T23:00:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-20T23:01:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-20T23:02:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-20T23:03:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-20T23:04:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 2.67,
-          "kp": "3M"
-        },
-        {
-          "time_tag": "2026-12-20T23:05:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 2.67,
-          "kp": "3M"
-        },
-        {
-          "time_tag": "2026-12-20T23:06:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 2.67,
-          "kp": "3M"
-        },
-        {
-          "time_tag": "2026-12-20T23:07:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 2.67,
-          "kp": "3M"
-        },
-        {
-          "time_tag": "2026-12-20T23:08:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 2.67,
-          "kp": "3M"
-        },
-        {
-          "time_tag": "2026-12-20T23:09:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.0,
-          "kp": "3Z"
-        },
-        {
-          "time_tag": "2026-12-20T23:10:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.0,
-          "kp": "3Z"
-        },
-        {
-          "time_tag": "2026-12-20T23:11:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.0,
-          "kp": "3Z"
-        },
-        {
-          "time_tag": "2026-12-20T23:12:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.0,
-          "kp": "3Z"
-        },
-        {
-          "time_tag": "2026-12-20T23:13:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.33,
-          "kp": "3P"
-        },
-        {
-          "time_tag": "2026-12-20T23:14:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.33,
-          "kp": "3P"
-        },
-        {
-          "time_tag": "2026-12-20T23:15:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.33,
-          "kp": "3P"
-        },
-        {
-          "time_tag": "2026-12-20T23:16:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.33,
-          "kp": "3P"
-        },
-        {
-          "time_tag": "2026-12-20T23:17:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.33,
-          "kp": "3P"
-        },
-        {
-          "time_tag": "2026-12-20T23:18:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.33,
-          "kp": "3P"
-        },
-        {
-          "time_tag": "2026-12-20T23:19:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.33,
-          "kp": "3P"
-        },
-        {
-          "time_tag": "2026-12-20T23:20:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.33,
-          "kp": "3P"
-        },
-        {
-          "time_tag": "2026-12-20T23:21:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.33,
-          "kp": "3P"
-        },
-        {
-          "time_tag": "2026-12-20T23:22:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.33,
-          "kp": "3P"
-        },
-        {
-          "time_tag": "2026-12-20T23:23:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.33,
-          "kp": "3P"
-        },
-        {
-          "time_tag": "2026-12-20T23:24:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.33,
-          "kp": "3P"
-        },
-        {
-          "time_tag": "2026-12-20T23:25:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.33,
-          "kp": "3P"
-        },
-        {
-          "time_tag": "2026-12-20T23:26:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.33,
-          "kp": "3P"
-        },
-        {
-          "time_tag": "2026-12-20T23:27:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.33,
-          "kp": "3P"
-        },
-        {
-          "time_tag": "2026-12-20T23:28:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-20T23:29:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.33,
-          "kp": "3P"
-        },
-        {
-          "time_tag": "2026-12-20T23:30:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-20T23:31:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.33,
-          "kp": "3P"
-        },
-        {
-          "time_tag": "2026-12-20T23:32:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.33,
-          "kp": "3P"
-        },
-        {
-          "time_tag": "2026-12-20T23:33:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.33,
-          "kp": "3P"
-        },
-        {
-          "time_tag": "2026-12-20T23:34:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.33,
-          "kp": "3P"
-        },
-        {
-          "time_tag": "2026-12-20T23:35:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.33,
-          "kp": "3P"
-        },
-        {
-          "time_tag": "2026-12-20T23:36:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.33,
-          "kp": "3P"
-        },
-        {
-          "time_tag": "2026-12-20T23:37:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-20T23:38:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-20T23:39:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-20T23:40:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-20T23:41:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-20T23:42:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-20T23:43:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-20T23:44:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-20T23:45:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-20T23:46:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-20T23:47:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-20T23:48:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-20T23:49:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-20T23:50:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-20T23:51:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-20T23:52:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-20T23:53:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-20T23:54:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-20T23:55:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-20T23:56:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-20T23:57:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-20T23:58:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 4.0,
-          "kp": "4Z"
-        },
-        {
-          "time_tag": "2026-12-20T23:59:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-21T00:00:00+00:00",
-          "kp_index": 0.0,
-          "estimated_kp": 0.0,
-          "kp": "0Z"
-        },
-        {
-          "time_tag": "2026-12-21T00:01:00+00:00",
-          "kp_index": 0.0,
-          "estimated_kp": 0.0,
-          "kp": "0Z"
-        },
-        {
-          "time_tag": "2026-12-21T00:02:00+00:00",
-          "kp_index": 0.0,
-          "estimated_kp": 0.0,
-          "kp": "0Z"
-        },
-        {
-          "time_tag": "2026-12-21T00:03:00+00:00",
-          "kp_index": 0.0,
-          "estimated_kp": 0.0,
-          "kp": "0Z"
-        },
-        {
-          "time_tag": "2026-12-21T00:04:00+00:00",
-          "kp_index": 0.0,
-          "estimated_kp": 0.0,
-          "kp": "0Z"
-        },
-        {
-          "time_tag": "2026-12-21T00:05:00+00:00",
-          "kp_index": 0.0,
-          "estimated_kp": 0.0,
-          "kp": "0Z"
-        },
-        {
-          "time_tag": "2026-12-21T00:06:00+00:00",
-          "kp_index": 0.0,
-          "estimated_kp": 0.0,
-          "kp": "0Z"
-        },
-        {
-          "time_tag": "2026-12-21T00:07:00+00:00",
-          "kp_index": 0.0,
-          "estimated_kp": 0.0,
-          "kp": "0Z"
-        },
-        {
-          "time_tag": "2026-12-21T00:08:00+00:00",
-          "kp_index": 0.0,
-          "estimated_kp": 0.33,
-          "kp": "0P"
-        },
-        {
-          "time_tag": "2026-12-21T00:09:00+00:00",
-          "kp_index": 0.0,
-          "estimated_kp": 0.33,
-          "kp": "0P"
-        },
-        {
-          "time_tag": "2026-12-21T00:10:00+00:00",
-          "kp_index": 0.0,
-          "estimated_kp": 0.33,
-          "kp": "0P"
-        },
-        {
-          "time_tag": "2026-12-21T00:11:00+00:00",
-          "kp_index": 0.0,
-          "estimated_kp": 0.33,
-          "kp": "0P"
-        },
-        {
-          "time_tag": "2026-12-21T00:12:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 0.67,
-          "kp": "1M"
-        },
-        {
-          "time_tag": "2026-12-21T00:13:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 0.67,
-          "kp": "1M"
-        },
-        {
-          "time_tag": "2026-12-21T00:14:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 0.67,
-          "kp": "1M"
-        },
-        {
-          "time_tag": "2026-12-21T00:15:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 0.67,
-          "kp": "1M"
-        },
-        {
-          "time_tag": "2026-12-21T00:16:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 0.67,
-          "kp": "1M"
-        },
-        {
-          "time_tag": "2026-12-21T00:17:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 0.67,
-          "kp": "1M"
-        },
-        {
-          "time_tag": "2026-12-21T00:18:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 0.67,
-          "kp": "1M"
-        },
-        {
-          "time_tag": "2026-12-21T00:19:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 0.67,
-          "kp": "1M"
-        },
-        {
-          "time_tag": "2026-12-21T00:20:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 0.67,
-          "kp": "1M"
-        },
-        {
-          "time_tag": "2026-12-21T00:21:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 0.67,
-          "kp": "1M"
-        },
-        {
-          "time_tag": "2026-12-21T00:22:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 0.67,
-          "kp": "1M"
-        },
-        {
-          "time_tag": "2026-12-21T00:23:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 0.67,
-          "kp": "1M"
-        },
-        {
-          "time_tag": "2026-12-21T00:24:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 0.67,
-          "kp": "1M"
-        },
-        {
-          "time_tag": "2026-12-21T00:25:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 0.67,
-          "kp": "1M"
-        },
-        {
-          "time_tag": "2026-12-21T00:26:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 0.67,
-          "kp": "1M"
-        },
-        {
-          "time_tag": "2026-12-21T00:27:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 1.0,
-          "kp": "1Z"
-        },
-        {
-          "time_tag": "2026-12-21T00:28:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 1.0,
-          "kp": "1Z"
-        },
-        {
-          "time_tag": "2026-12-21T00:29:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 1.0,
-          "kp": "1Z"
-        },
-        {
-          "time_tag": "2026-12-21T00:30:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 1.0,
-          "kp": "1Z"
-        },
-        {
-          "time_tag": "2026-12-21T00:31:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 1.0,
-          "kp": "1Z"
-        },
-        {
-          "time_tag": "2026-12-21T00:32:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 1.0,
-          "kp": "1Z"
-        },
-        {
-          "time_tag": "2026-12-21T00:33:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 1.0,
-          "kp": "1Z"
-        },
-        {
-          "time_tag": "2026-12-21T00:34:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 1.33,
-          "kp": "1P"
-        },
-        {
-          "time_tag": "2026-12-21T00:35:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 1.33,
-          "kp": "1P"
-        },
-        {
-          "time_tag": "2026-12-21T00:36:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 1.33,
-          "kp": "1P"
-        },
-        {
-          "time_tag": "2026-12-21T00:37:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 1.33,
-          "kp": "1P"
-        },
-        {
-          "time_tag": "2026-12-21T00:38:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 1.33,
-          "kp": "1P"
-        },
-        {
-          "time_tag": "2026-12-21T00:39:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 1.33,
-          "kp": "1P"
-        },
-        {
-          "time_tag": "2026-12-21T00:40:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 1.33,
-          "kp": "1P"
-        },
-        {
-          "time_tag": "2026-12-21T00:41:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 1.33,
-          "kp": "1P"
-        },
-        {
-          "time_tag": "2026-12-21T00:42:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 1.33,
-          "kp": "1P"
-        },
-        {
-          "time_tag": "2026-12-21T00:43:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 1.33,
-          "kp": "1P"
-        },
-        {
-          "time_tag": "2026-12-21T00:44:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 1.33,
-          "kp": "1P"
-        },
-        {
-          "time_tag": "2026-12-21T00:45:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 1.67,
-          "kp": "2M"
-        },
-        {
-          "time_tag": "2026-12-21T00:46:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 1.67,
-          "kp": "2M"
-        },
-        {
-          "time_tag": "2026-12-21T00:47:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 1.67,
-          "kp": "2M"
-        },
-        {
-          "time_tag": "2026-12-21T00:48:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 1.67,
-          "kp": "2M"
-        },
-        {
-          "time_tag": "2026-12-21T00:49:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 1.67,
-          "kp": "2M"
-        },
-        {
-          "time_tag": "2026-12-21T00:50:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 1.67,
-          "kp": "2M"
-        },
-        {
-          "time_tag": "2026-12-21T00:51:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 1.67,
-          "kp": "2M"
-        },
-        {
-          "time_tag": "2026-12-21T00:52:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 1.67,
-          "kp": "2M"
-        },
-        {
-          "time_tag": "2026-12-21T00:53:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 1.67,
-          "kp": "2M"
-        },
-        {
-          "time_tag": "2026-12-21T00:54:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 1.67,
-          "kp": "2M"
-        },
-        {
-          "time_tag": "2026-12-21T00:55:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 1.67,
-          "kp": "2M"
-        },
-        {
-          "time_tag": "2026-12-21T00:56:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 1.67,
-          "kp": "2M"
-        },
-        {
-          "time_tag": "2026-12-21T00:57:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 1.67,
-          "kp": "2M"
-        },
-        {
-          "time_tag": "2026-12-21T00:58:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 1.67,
-          "kp": "2M"
-        },
-        {
-          "time_tag": "2026-12-21T00:59:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 1.67,
-          "kp": "2M"
-        },
-        {
-          "time_tag": "2026-12-21T01:00:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 1.67,
-          "kp": "2M"
-        },
-        {
-          "time_tag": "2026-12-21T01:01:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 1.67,
-          "kp": "2M"
-        },
-        {
-          "time_tag": "2026-12-21T01:02:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 1.67,
-          "kp": "2M"
-        },
-        {
-          "time_tag": "2026-12-21T01:03:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.0,
-          "kp": "2Z"
-        },
-        {
-          "time_tag": "2026-12-21T01:04:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.0,
-          "kp": "2Z"
-        },
-        {
-          "time_tag": "2026-12-21T01:05:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.0,
-          "kp": "2Z"
-        },
-        {
-          "time_tag": "2026-12-21T01:06:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.0,
-          "kp": "2Z"
-        },
-        {
-          "time_tag": "2026-12-21T01:07:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.0,
-          "kp": "2Z"
-        },
-        {
-          "time_tag": "2026-12-21T01:08:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.0,
-          "kp": "2Z"
-        },
-        {
-          "time_tag": "2026-12-21T01:09:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.0,
-          "kp": "2Z"
-        },
-        {
-          "time_tag": "2026-12-21T01:10:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.0,
-          "kp": "2Z"
-        },
-        {
-          "time_tag": "2026-12-21T01:11:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.0,
-          "kp": "2Z"
-        },
-        {
-          "time_tag": "2026-12-21T01:12:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.0,
-          "kp": "2Z"
-        },
-        {
-          "time_tag": "2026-12-21T01:13:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.0,
-          "kp": "2Z"
-        },
-        {
-          "time_tag": "2026-12-21T01:14:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.0,
-          "kp": "2Z"
-        },
-        {
-          "time_tag": "2026-12-21T01:15:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.0,
-          "kp": "2Z"
-        },
-        {
-          "time_tag": "2026-12-21T01:16:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.0,
-          "kp": "2Z"
-        },
-        {
-          "time_tag": "2026-12-21T01:17:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.0,
-          "kp": "2Z"
-        },
-        {
-          "time_tag": "2026-12-21T01:18:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.0,
-          "kp": "2Z"
-        },
-        {
-          "time_tag": "2026-12-21T01:19:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.0,
-          "kp": "2Z"
-        },
-        {
-          "time_tag": "2026-12-21T01:20:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.0,
-          "kp": "2Z"
-        },
-        {
-          "time_tag": "2026-12-21T01:21:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.0,
-          "kp": "2Z"
-        },
-        {
-          "time_tag": "2026-12-21T01:22:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.0,
-          "kp": "2Z"
-        },
-        {
-          "time_tag": "2026-12-21T01:23:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.0,
-          "kp": "2Z"
-        },
-        {
-          "time_tag": "2026-12-21T01:24:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.0,
-          "kp": "2Z"
-        },
-        {
-          "time_tag": "2026-12-21T01:25:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.0,
-          "kp": "2Z"
-        },
-        {
-          "time_tag": "2026-12-21T01:26:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.0,
-          "kp": "2Z"
-        },
-        {
-          "time_tag": "2026-12-21T01:27:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.0,
-          "kp": "2Z"
-        },
-        {
-          "time_tag": "2026-12-21T01:28:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.0,
-          "kp": "2Z"
-        },
-        {
-          "time_tag": "2026-12-21T01:29:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.0,
-          "kp": "2Z"
-        },
-        {
-          "time_tag": "2026-12-21T01:30:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-21T01:31:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-21T01:32:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-21T01:33:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-21T01:34:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-21T01:35:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-21T01:36:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-21T01:37:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-21T01:38:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-21T01:39:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-21T01:40:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-21T01:41:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-21T01:42:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-21T01:43:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-21T01:44:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-21T01:45:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-21T01:46:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-21T01:47:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-21T01:48:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-21T01:49:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-21T01:50:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-21T01:51:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-21T01:52:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-21T01:53:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-21T01:54:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-21T01:55:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-21T01:56:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-21T01:57:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-21T01:58:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-21T01:59:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-21T02:00:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-21T02:01:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-21T02:02:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-21T02:03:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-21T02:04:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-21T02:05:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-21T02:06:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-21T02:07:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-21T02:08:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-21T02:09:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-21T02:10:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-21T02:11:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-21T02:12:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-21T02:13:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-21T02:14:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-21T02:15:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-21T02:16:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-21T02:17:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-21T02:18:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-21T02:19:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-21T02:20:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-21T02:21:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-21T02:22:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-21T02:23:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-21T02:24:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-21T02:25:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-21T02:26:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-21T02:27:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-21T02:28:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-21T02:29:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-21T02:30:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.0,
-          "kp": "2Z"
-        },
-        {
-          "time_tag": "2026-12-21T02:31:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.0,
-          "kp": "2Z"
-        },
-        {
-          "time_tag": "2026-12-21T02:32:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.0,
-          "kp": "2Z"
-        },
-        {
-          "time_tag": "2026-12-21T02:33:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.0,
-          "kp": "2Z"
-        },
-        {
-          "time_tag": "2026-12-21T02:34:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.0,
-          "kp": "2Z"
-        },
-        {
-          "time_tag": "2026-12-21T02:35:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.0,
-          "kp": "2Z"
-        },
-        {
-          "time_tag": "2026-12-21T02:36:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.0,
-          "kp": "2Z"
-        },
-        {
-          "time_tag": "2026-12-21T02:37:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.0,
-          "kp": "2Z"
-        },
-        {
-          "time_tag": "2026-12-21T02:38:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.0,
-          "kp": "2Z"
-        },
-        {
-          "time_tag": "2026-12-21T02:39:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.0,
-          "kp": "2Z"
-        },
-        {
-          "time_tag": "2026-12-21T02:40:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.0,
-          "kp": "2Z"
-        },
-        {
-          "time_tag": "2026-12-21T02:41:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.0,
-          "kp": "2Z"
-        },
-        {
-          "time_tag": "2026-12-21T02:42:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.0,
-          "kp": "2Z"
-        },
-        {
-          "time_tag": "2026-12-21T02:43:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.0,
-          "kp": "2Z"
-        },
-        {
-          "time_tag": "2026-12-21T02:44:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.0,
-          "kp": "2Z"
-        },
-        {
-          "time_tag": "2026-12-21T02:45:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.0,
-          "kp": "2Z"
-        },
-        {
-          "time_tag": "2026-12-21T02:46:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.0,
-          "kp": "2Z"
-        },
-        {
-          "time_tag": "2026-12-21T02:47:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.0,
-          "kp": "2Z"
-        },
-        {
-          "time_tag": "2026-12-21T02:48:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.0,
-          "kp": "2Z"
-        },
-        {
-          "time_tag": "2026-12-21T02:49:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.0,
-          "kp": "2Z"
-        },
-        {
-          "time_tag": "2026-12-21T02:50:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.0,
-          "kp": "2Z"
-        },
-        {
-          "time_tag": "2026-12-21T02:51:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.0,
-          "kp": "2Z"
-        },
-        {
-          "time_tag": "2026-12-21T02:52:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.0,
-          "kp": "2Z"
-        },
-        {
-          "time_tag": "2026-12-21T02:53:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.0,
-          "kp": "2Z"
-        },
-        {
-          "time_tag": "2026-12-21T02:54:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-21T02:55:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-21T02:56:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.0,
-          "kp": "2Z"
-        },
-        {
-          "time_tag": "2026-12-21T02:57:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-21T02:58:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-21T02:59:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.0,
-          "kp": "2Z"
-        },
-        {
-          "time_tag": "2026-12-21T03:00:00+00:00",
-          "kp_index": 0.0,
-          "estimated_kp": 0.0,
-          "kp": "0Z"
-        },
-        {
-          "time_tag": "2026-12-21T03:01:00+00:00",
-          "kp_index": 0.0,
-          "estimated_kp": 0.0,
-          "kp": "0Z"
-        },
-        {
-          "time_tag": "2026-12-21T03:02:00+00:00",
-          "kp_index": 0.0,
-          "estimated_kp": 0.0,
-          "kp": "0Z"
-        },
-        {
-          "time_tag": "2026-12-21T03:03:00+00:00",
-          "kp_index": 0.0,
-          "estimated_kp": 0.0,
-          "kp": "0Z"
-        },
-        {
-          "time_tag": "2026-12-21T03:04:00+00:00",
-          "kp_index": 0.0,
-          "estimated_kp": 0.0,
-          "kp": "0Z"
-        },
-        {
-          "time_tag": "2026-12-21T03:05:00+00:00",
-          "kp_index": 0.0,
-          "estimated_kp": 0.0,
-          "kp": "0Z"
-        },
-        {
-          "time_tag": "2026-12-21T03:06:00+00:00",
-          "kp_index": 0.0,
-          "estimated_kp": 0.0,
-          "kp": "0Z"
-        },
-        {
-          "time_tag": "2026-12-21T03:07:00+00:00",
-          "kp_index": 0.0,
-          "estimated_kp": 0.0,
-          "kp": "0Z"
-        },
-        {
-          "time_tag": "2026-12-21T03:08:00+00:00",
-          "kp_index": 0.0,
-          "estimated_kp": 0.0,
-          "kp": "0Z"
-        },
-        {
-          "time_tag": "2026-12-21T03:09:00+00:00",
-          "kp_index": 0.0,
-          "estimated_kp": 0.0,
-          "kp": "0Z"
-        },
-        {
-          "time_tag": "2026-12-21T03:10:00+00:00",
-          "kp_index": 0.0,
-          "estimated_kp": 0.0,
-          "kp": "0Z"
-        },
-        {
-          "time_tag": "2026-12-21T03:11:00+00:00",
-          "kp_index": 0.0,
-          "estimated_kp": 0.0,
-          "kp": "0Z"
-        },
-        {
-          "time_tag": "2026-12-21T03:12:00+00:00",
-          "kp_index": 0.0,
-          "estimated_kp": 0.33,
-          "kp": "0P"
-        },
-        {
-          "time_tag": "2026-12-21T03:13:00+00:00",
-          "kp_index": 0.0,
-          "estimated_kp": 0.33,
-          "kp": "0P"
-        },
-        {
-          "time_tag": "2026-12-21T03:14:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 0.67,
-          "kp": "1M"
-        },
-        {
-          "time_tag": "2026-12-21T03:15:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 0.67,
-          "kp": "1M"
-        },
-        {
-          "time_tag": "2026-12-21T03:16:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 0.67,
-          "kp": "1M"
-        },
-        {
-          "time_tag": "2026-12-21T03:17:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 0.67,
-          "kp": "1M"
-        },
-        {
-          "time_tag": "2026-12-21T03:18:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 0.67,
-          "kp": "1M"
-        },
-        {
-          "time_tag": "2026-12-21T03:19:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 0.67,
-          "kp": "1M"
-        },
-        {
-          "time_tag": "2026-12-21T03:20:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 0.67,
-          "kp": "1M"
-        },
-        {
-          "time_tag": "2026-12-21T03:21:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 0.67,
-          "kp": "1M"
-        },
-        {
-          "time_tag": "2026-12-21T03:22:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 0.67,
-          "kp": "1M"
-        },
-        {
-          "time_tag": "2026-12-21T03:23:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 0.67,
-          "kp": "1M"
-        },
-        {
-          "time_tag": "2026-12-21T03:24:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 0.67,
-          "kp": "1M"
-        },
-        {
-          "time_tag": "2026-12-21T03:25:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 0.67,
-          "kp": "1M"
-        },
-        {
-          "time_tag": "2026-12-21T03:26:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 0.67,
-          "kp": "1M"
-        },
-        {
-          "time_tag": "2026-12-21T03:27:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 0.67,
-          "kp": "1M"
-        },
-        {
-          "time_tag": "2026-12-21T03:28:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 0.67,
-          "kp": "1M"
-        },
-        {
-          "time_tag": "2026-12-21T03:29:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 0.67,
-          "kp": "1M"
-        },
-        {
-          "time_tag": "2026-12-21T03:30:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 0.67,
-          "kp": "1M"
-        },
-        {
-          "time_tag": "2026-12-21T03:31:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 0.67,
-          "kp": "1M"
-        },
-        {
-          "time_tag": "2026-12-21T03:32:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 0.67,
-          "kp": "1M"
-        },
-        {
-          "time_tag": "2026-12-21T03:33:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 0.67,
-          "kp": "1M"
-        },
-        {
-          "time_tag": "2026-12-21T03:34:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 0.67,
-          "kp": "1M"
-        },
-        {
-          "time_tag": "2026-12-21T03:35:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 0.67,
-          "kp": "1M"
-        },
-        {
-          "time_tag": "2026-12-21T03:36:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 0.67,
-          "kp": "1M"
-        },
-        {
-          "time_tag": "2026-12-21T03:37:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 0.67,
-          "kp": "1M"
-        },
-        {
-          "time_tag": "2026-12-21T03:38:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 0.67,
-          "kp": "1M"
-        },
-        {
-          "time_tag": "2026-12-21T03:39:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 0.67,
-          "kp": "1M"
-        },
-        {
-          "time_tag": "2026-12-21T03:40:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 1.33,
-          "kp": "1P"
-        },
-        {
-          "time_tag": "2026-12-21T03:41:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 1.33,
-          "kp": "1P"
-        },
-        {
-          "time_tag": "2026-12-21T03:42:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 1.33,
-          "kp": "1P"
-        },
-        {
-          "time_tag": "2026-12-21T03:43:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 1.33,
-          "kp": "1P"
-        },
-        {
-          "time_tag": "2026-12-21T03:44:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 1.33,
-          "kp": "1P"
-        },
-        {
-          "time_tag": "2026-12-21T03:45:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 1.33,
-          "kp": "1P"
-        },
         {
           "time_tag": "2026-12-21T03:46:00+00:00",
           "kp_index": 1.0,
@@ -7081,77 +5335,1823 @@
         {
           "time_tag": "2026-12-21T22:45:00+00:00",
           "kp_index": 1.0,
-          "estimated_kp": 0.67,
-          "kp": "1M"
+          "estimated_kp": 1.0,
+          "kp": "1Z"
         },
         {
           "time_tag": "2026-12-21T22:46:00+00:00",
           "kp_index": 1.0,
-          "estimated_kp": 0.67,
-          "kp": "1M"
+          "estimated_kp": 1.0,
+          "kp": "1Z"
         },
         {
           "time_tag": "2026-12-21T22:47:00+00:00",
           "kp_index": 1.0,
-          "estimated_kp": 0.67,
-          "kp": "1M"
+          "estimated_kp": 1.0,
+          "kp": "1Z"
         },
         {
           "time_tag": "2026-12-21T22:48:00+00:00",
           "kp_index": 1.0,
-          "estimated_kp": 0.67,
-          "kp": "1M"
+          "estimated_kp": 1.0,
+          "kp": "1Z"
         },
         {
           "time_tag": "2026-12-21T22:49:00+00:00",
           "kp_index": 1.0,
-          "estimated_kp": 0.67,
-          "kp": "1M"
+          "estimated_kp": 1.0,
+          "kp": "1Z"
         },
         {
           "time_tag": "2026-12-21T22:50:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.0,
+          "kp": "1Z"
+        },
+        {
+          "time_tag": "2026-12-21T22:51:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.0,
+          "kp": "1Z"
+        },
+        {
+          "time_tag": "2026-12-21T22:52:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.0,
+          "kp": "1Z"
+        },
+        {
+          "time_tag": "2026-12-21T22:53:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.0,
+          "kp": "1Z"
+        },
+        {
+          "time_tag": "2026-12-21T22:54:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.0,
+          "kp": "1Z"
+        },
+        {
+          "time_tag": "2026-12-21T22:55:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.0,
+          "kp": "1Z"
+        },
+        {
+          "time_tag": "2026-12-21T22:56:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.0,
+          "kp": "1Z"
+        },
+        {
+          "time_tag": "2026-12-21T22:57:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.0,
+          "kp": "1Z"
+        },
+        {
+          "time_tag": "2026-12-21T22:58:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.0,
+          "kp": "1Z"
+        },
+        {
+          "time_tag": "2026-12-21T22:59:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.0,
+          "kp": "1Z"
+        },
+        {
+          "time_tag": "2026-12-21T23:00:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.0,
+          "kp": "1Z"
+        },
+        {
+          "time_tag": "2026-12-21T23:01:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.0,
+          "kp": "1Z"
+        },
+        {
+          "time_tag": "2026-12-21T23:02:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.0,
+          "kp": "1Z"
+        },
+        {
+          "time_tag": "2026-12-21T23:03:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.0,
+          "kp": "1Z"
+        },
+        {
+          "time_tag": "2026-12-21T23:04:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.0,
+          "kp": "1Z"
+        },
+        {
+          "time_tag": "2026-12-21T23:05:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.0,
+          "kp": "1Z"
+        },
+        {
+          "time_tag": "2026-12-21T23:06:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.0,
+          "kp": "1Z"
+        },
+        {
+          "time_tag": "2026-12-21T23:07:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.0,
+          "kp": "1Z"
+        },
+        {
+          "time_tag": "2026-12-21T23:08:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.0,
+          "kp": "1Z"
+        },
+        {
+          "time_tag": "2026-12-21T23:09:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.0,
+          "kp": "1Z"
+        },
+        {
+          "time_tag": "2026-12-21T23:10:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.0,
+          "kp": "1Z"
+        },
+        {
+          "time_tag": "2026-12-21T23:11:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.0,
+          "kp": "1Z"
+        },
+        {
+          "time_tag": "2026-12-21T23:12:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.0,
+          "kp": "1Z"
+        },
+        {
+          "time_tag": "2026-12-21T23:13:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.0,
+          "kp": "1Z"
+        },
+        {
+          "time_tag": "2026-12-21T23:14:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.0,
+          "kp": "1Z"
+        },
+        {
+          "time_tag": "2026-12-21T23:15:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.0,
+          "kp": "1Z"
+        },
+        {
+          "time_tag": "2026-12-21T23:16:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.0,
+          "kp": "1Z"
+        },
+        {
+          "time_tag": "2026-12-21T23:17:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.0,
+          "kp": "1Z"
+        },
+        {
+          "time_tag": "2026-12-21T23:18:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.0,
+          "kp": "1Z"
+        },
+        {
+          "time_tag": "2026-12-21T23:19:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.0,
+          "kp": "1Z"
+        },
+        {
+          "time_tag": "2026-12-21T23:20:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.0,
+          "kp": "1Z"
+        },
+        {
+          "time_tag": "2026-12-21T23:21:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.0,
+          "kp": "1Z"
+        },
+        {
+          "time_tag": "2026-12-21T23:22:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.33,
+          "kp": "1P"
+        },
+        {
+          "time_tag": "2026-12-21T23:23:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.33,
+          "kp": "1P"
+        },
+        {
+          "time_tag": "2026-12-21T23:24:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.33,
+          "kp": "1P"
+        },
+        {
+          "time_tag": "2026-12-21T23:25:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.0,
+          "kp": "1Z"
+        },
+        {
+          "time_tag": "2026-12-21T23:26:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.0,
+          "kp": "1Z"
+        },
+        {
+          "time_tag": "2026-12-21T23:27:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.0,
+          "kp": "1Z"
+        },
+        {
+          "time_tag": "2026-12-21T23:28:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.0,
+          "kp": "1Z"
+        },
+        {
+          "time_tag": "2026-12-21T23:29:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.0,
+          "kp": "1Z"
+        },
+        {
+          "time_tag": "2026-12-21T23:30:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.0,
+          "kp": "1Z"
+        },
+        {
+          "time_tag": "2026-12-21T23:31:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.0,
+          "kp": "1Z"
+        },
+        {
+          "time_tag": "2026-12-21T23:32:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.0,
+          "kp": "1Z"
+        },
+        {
+          "time_tag": "2026-12-21T23:33:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.0,
+          "kp": "1Z"
+        },
+        {
+          "time_tag": "2026-12-21T23:34:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.0,
+          "kp": "1Z"
+        },
+        {
+          "time_tag": "2026-12-21T23:35:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.0,
+          "kp": "1Z"
+        },
+        {
+          "time_tag": "2026-12-21T23:36:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.0,
+          "kp": "1Z"
+        },
+        {
+          "time_tag": "2026-12-21T23:37:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.0,
+          "kp": "1Z"
+        },
+        {
+          "time_tag": "2026-12-21T23:38:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.0,
+          "kp": "1Z"
+        },
+        {
+          "time_tag": "2026-12-21T23:39:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.0,
+          "kp": "1Z"
+        },
+        {
+          "time_tag": "2026-12-21T23:40:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.0,
+          "kp": "1Z"
+        },
+        {
+          "time_tag": "2026-12-21T23:41:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.0,
+          "kp": "1Z"
+        },
+        {
+          "time_tag": "2026-12-21T23:42:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.0,
+          "kp": "1Z"
+        },
+        {
+          "time_tag": "2026-12-21T23:43:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.0,
+          "kp": "1Z"
+        },
+        {
+          "time_tag": "2026-12-21T23:44:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.0,
+          "kp": "1Z"
+        },
+        {
+          "time_tag": "2026-12-21T23:45:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.0,
+          "kp": "1Z"
+        },
+        {
+          "time_tag": "2026-12-21T23:46:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.0,
+          "kp": "1Z"
+        },
+        {
+          "time_tag": "2026-12-21T23:47:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.0,
+          "kp": "1Z"
+        },
+        {
+          "time_tag": "2026-12-21T23:48:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.0,
+          "kp": "1Z"
+        },
+        {
+          "time_tag": "2026-12-21T23:49:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.0,
+          "kp": "1Z"
+        },
+        {
+          "time_tag": "2026-12-21T23:50:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.0,
+          "kp": "1Z"
+        },
+        {
+          "time_tag": "2026-12-21T23:51:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.0,
+          "kp": "1Z"
+        },
+        {
+          "time_tag": "2026-12-21T23:52:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.0,
+          "kp": "1Z"
+        },
+        {
+          "time_tag": "2026-12-21T23:53:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.0,
+          "kp": "1Z"
+        },
+        {
+          "time_tag": "2026-12-21T23:54:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.0,
+          "kp": "1Z"
+        },
+        {
+          "time_tag": "2026-12-21T23:55:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.0,
+          "kp": "1Z"
+        },
+        {
+          "time_tag": "2026-12-21T23:56:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.0,
+          "kp": "1Z"
+        },
+        {
+          "time_tag": "2026-12-21T23:57:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.0,
+          "kp": "1Z"
+        },
+        {
+          "time_tag": "2026-12-21T23:58:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.33,
+          "kp": "1P"
+        },
+        {
+          "time_tag": "2026-12-21T23:59:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.33,
+          "kp": "1P"
+        },
+        {
+          "time_tag": "2026-12-22T00:00:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-22T00:01:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-22T00:02:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-22T00:03:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-22T00:04:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-22T00:05:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-22T00:06:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-22T00:07:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-22T00:08:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-22T00:09:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-22T00:10:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-22T00:11:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-22T00:12:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-22T00:13:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-22T00:14:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-22T00:15:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-22T00:16:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-22T00:17:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-22T00:18:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-22T00:19:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-22T00:20:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-22T00:21:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-22T00:22:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-22T00:23:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-22T00:24:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-22T00:25:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-22T00:26:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-22T00:27:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-22T00:28:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-22T00:29:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-22T00:30:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-22T00:31:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-22T00:32:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-22T00:33:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-22T00:34:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-22T00:35:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-22T00:36:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-22T00:37:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-22T00:38:00+00:00",
           "kp_index": 0.0,
           "estimated_kp": 0.33,
           "kp": "0P"
         },
         {
-          "time_tag": "2026-12-21T22:51:00+00:00",
+          "time_tag": "2026-12-22T00:39:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T00:40:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T00:41:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T00:42:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T00:43:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T00:44:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T00:45:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T00:46:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T00:47:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T00:48:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T00:49:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T00:50:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T00:51:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T00:52:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T00:53:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T00:54:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T00:55:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T00:56:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T00:57:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T00:58:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T00:59:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T01:00:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T01:01:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T01:02:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T01:03:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T01:04:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T01:05:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T01:06:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T01:07:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T01:08:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T01:09:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T01:10:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T01:11:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T01:12:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T01:13:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T01:14:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T01:15:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T01:16:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T01:17:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T01:18:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T01:19:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T01:20:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T01:21:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T01:22:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T01:23:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T01:24:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T01:25:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T01:26:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T01:27:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T01:28:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T01:29:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T01:30:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T01:31:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T01:32:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T01:33:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T01:34:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T01:35:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-22T01:36:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-22T01:37:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-22T01:38:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-22T01:39:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-22T01:40:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-22T01:41:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-22T01:42:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-22T01:43:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T01:44:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T01:45:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T01:46:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T01:47:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T01:48:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T01:49:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-22T01:50:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T01:51:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T01:52:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T01:53:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T01:54:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T01:55:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T01:56:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T01:57:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T01:58:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T01:59:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T02:00:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T02:01:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T02:02:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T02:03:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T02:04:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T02:05:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T02:06:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T02:07:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T02:08:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T02:09:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T02:10:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T02:11:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T02:12:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T02:13:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T02:14:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T02:15:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T02:16:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T02:17:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T02:18:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T02:19:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T02:20:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T02:21:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T02:22:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T02:23:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T02:24:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T02:25:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T02:26:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T02:27:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T02:28:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T02:29:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T02:30:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T02:31:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T02:32:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T02:33:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T02:34:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T02:35:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T02:36:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T02:37:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T02:38:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T02:39:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T02:40:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T02:41:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T02:42:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T02:43:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T02:44:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T02:45:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T02:46:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T02:47:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T02:48:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T02:49:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T02:50:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T02:51:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T02:52:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T02:53:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T02:54:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T02:55:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T02:56:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T02:57:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T02:58:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T02:59:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T03:00:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-22T03:01:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-22T03:02:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-22T03:03:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-22T03:04:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-22T03:05:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-22T03:06:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-22T03:07:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-22T03:08:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-22T03:09:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-22T03:10:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-22T03:11:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-22T03:12:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-22T03:13:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-22T03:14:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-22T03:15:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-22T03:16:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-22T03:17:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-22T03:18:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-22T03:19:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-22T03:20:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-22T03:21:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-22T03:22:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-22T03:23:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T03:24:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T03:25:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T03:26:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T03:27:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T03:28:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T03:29:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T03:30:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T03:31:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T03:32:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T03:33:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T03:34:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T03:35:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T03:36:00+00:00",
           "kp_index": 1.0,
           "estimated_kp": 0.67,
           "kp": "1M"
+        },
+        {
+          "time_tag": "2026-12-22T03:37:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 0.67,
+          "kp": "1M"
+        },
+        {
+          "time_tag": "2026-12-22T03:38:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T03:39:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T03:40:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T03:41:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-22T03:42:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
         }
       ],
       "source": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json",
-      "fetched_at": "2026-12-21T22:54:58.019842+00:00",
-      "observed_at": "2026-12-21T22:51:00+00:00",
+      "fetched_at": "2026-12-22T03:45:03.097040+00:00",
+      "observed_at": "2026-12-22T03:42:00+00:00",
       "stale": false,
       "coverage_hours": 23.933,
       "gap_count": 2,
-      "window_start": "2026-12-20T22:54:58.019842+00:00",
-      "window_end": "2026-12-21T22:54:58.019842+00:00"
+      "window_start": "2026-12-21T03:45:03.097040+00:00",
+      "window_end": "2026-12-22T03:45:03.097040+00:00"
     },
     "flares": {
       "data": [
         {
-          "time_tag": "2026-12-21T22:52:00+00:00",
+          "time_tag": "2026-12-22T03:41:00+00:00",
           "satellite": 18,
-          "current_class": "B1.8",
-          "current_ratio": 0.005353259615784737,
-          "current_int_xrlong": 0.0006266250275075436,
-          "begin_time": "2026-12-21T21:14:00+00:00",
-          "begin_class": "B1.6",
-          "max_time": "2026-12-21T21:28:00+00:00",
-          "max_class": "B3.4",
-          "max_xrlong": 3.488432867015945e-07,
-          "end_time": "2026-12-21T21:50:00+00:00",
-          "max_ratio_time": "2026-12-21T21:26:21Z",
-          "max_ratio": 1.1355874021514645,
-          "end_class": "B2.5"
+          "current_class": "B1.7",
+          "current_ratio": 0.02269730061576771,
+          "current_int_xrlong": 0.00031688620219938457,
+          "begin_time": "2026-12-22T01:21:00+00:00",
+          "begin_class": "B1.5",
+          "max_time": "2026-12-22T01:33:00+00:00",
+          "max_class": "B4.5",
+          "max_xrlong": 4.54559341278582e-07,
+          "end_time": "2026-12-22T01:38:00+00:00",
+          "max_ratio_time": "2026-12-22T01:32:35Z",
+          "max_ratio": 0.24446483764605573,
+          "end_class": "B3.0"
         }
       ],
       "source": "https://services.swpc.noaa.gov/json/goes/primary/xray-flares-latest.json",
-      "fetched_at": "2026-12-21T22:54:58.019842+00:00",
-      "observed_at": "2026-12-21T21:28:00+00:00",
+      "fetched_at": "2026-12-22T03:45:03.097040+00:00",
+      "observed_at": "2026-12-22T01:33:00+00:00",
       "stale": false
     },
     "flare_history": {
@@ -7407,11 +7407,25 @@
           "end_time": "2026-12-21T21:50:00+00:00",
           "end_class": "B2.5",
           "satellite": 18
+        },
+        {
+          "time_tag": "2026-12-22T01:21:00+00:00",
+          "begin_time": "2026-12-22T01:21:00+00:00",
+          "begin_class": "B1.5",
+          "max_time": "2026-12-22T01:33:00+00:00",
+          "max_class": "B4.5",
+          "max_xrlong": 4.54559341278582e-07,
+          "max_ratio": 0.24446483764605573,
+          "max_ratio_time": "2026-12-22T01:32:35Z",
+          "current_int_xrlong": 0.00031688620219938457,
+          "end_time": "2026-12-22T01:38:00+00:00",
+          "end_class": "B3.0",
+          "satellite": 18
         }
       ],
       "source": "https://services.swpc.noaa.gov/json/goes/primary/xray-flares-7-day.json",
-      "fetched_at": "2026-12-21T22:54:58.019842+00:00",
-      "observed_at": "2026-12-21T21:28:00+00:00",
+      "fetched_at": "2026-12-22T03:45:03.097040+00:00",
+      "observed_at": "2026-12-22T01:33:00+00:00",
       "stale": false
     },
     "alerts": {
@@ -7493,7 +7507,7 @@
         }
       ],
       "source": "https://services.swpc.noaa.gov/products/alerts.json",
-      "fetched_at": "2026-12-21T22:54:58.019842+00:00",
+      "fetched_at": "2026-12-22T03:45:03.097040+00:00",
       "observed_at": "2026-12-20T23:57:14.543000+00:00",
       "stale": false
     }
@@ -7502,15 +7516,15 @@
     "aia": {
       "source": "https://sdo.gsfc.nasa.gov/assets/img/latest/times0193.txt",
       "image_url": "https://sdo.gsfc.nasa.gov/assets/img/latest/latest_512_0193.jpg",
-      "observed_at": "2026-12-21T22:46:53+00:00",
-      "fetched_at": "2026-12-21T22:54:58.019842+00:00",
+      "observed_at": "2026-12-22T03:38:05+00:00",
+      "fetched_at": "2026-12-22T03:45:03.097040+00:00",
       "stale": false
     },
     "hmi": {
       "source": "https://sdo.gsfc.nasa.gov/assets/img/latest/hmitimes.txt",
       "image_url": "https://sdo.gsfc.nasa.gov/assets/img/latest/latest_512_HMII.jpg",
-      "observed_at": "2026-12-21T22:15:00+00:00",
-      "fetched_at": "2026-12-21T22:54:58.019842+00:00",
+      "observed_at": "2026-12-22T03:15:00+00:00",
+      "fetched_at": "2026-12-22T03:45:03.097040+00:00",
       "stale": false
     }
   },
@@ -7520,7 +7534,7 @@
         {
           "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
           "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Mon, 21 Dec 2026 22:52:24 GMT",
+          "pubDate": "Tue, 22 Dec 2026 01:35:15 GMT",
           "title_original": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
           "source_language": "en",
           "translation_status": "translated",
@@ -7577,7 +7591,17 @@
           "pubDate": "Mon, 21 Dec 2026 16:47:35 GMT",
           "title_original": "Greenland's PM says plan made in case he was seized by US",
           "source_language": "en",
-          "translation_status": "limited"
+          "translation_status": "translated",
+          "title_pt": "O primeiro-ministro da Groenlândia diz que havia um plano caso ele fosse sequestrado pelos EUA"
+        },
+        {
+          "title": "Why Canada is asking citizens to keep cash on hand",
+          "link": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Mon, 21 Dec 2026 23:02:47 GMT",
+          "title_original": "Why Canada is asking citizens to keep cash on hand",
+          "source_language": "en",
+          "translation_status": "translated",
+          "title_pt": "Por que o Canadá está pedindo aos cidadãos que tenham dinheiro em espécie à mão"
         },
         {
           "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
@@ -7585,7 +7609,8 @@
           "pubDate": "Mon, 21 Dec 2026 22:46:57 GMT",
           "title_original": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
           "source_language": "en",
-          "translation_status": "limited"
+          "translation_status": "translated",
+          "title_pt": "A OpenAI desativa modelo de IA após ele criar um mundo virtual para um \"casamento\""
         },
         {
           "title": "European investigators to help Serbia establish cause of deadly explosion",
@@ -7593,7 +7618,8 @@
           "pubDate": "Mon, 21 Dec 2026 13:08:30 GMT",
           "title_original": "European investigators to help Serbia establish cause of deadly explosion",
           "source_language": "en",
-          "translation_status": "limited"
+          "translation_status": "translated",
+          "title_pt": "Investigadores europeus ajudarão a Sérvia a determinar a causa da explosão fatal"
         },
         {
           "title": "Four Seasons singer Frankie Valli dies aged 92",
@@ -7634,22 +7660,136 @@
           "title_original": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
           "source_language": "en",
           "translation_status": "limited"
-        },
-        {
-          "title": "One Piece, Naruto and Bleach creators reveal updates at Jump Festa 2027",
-          "link": "https://www.bbc.co.uk/news/articles/c6rrrlx4nxxko?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Mon, 21 Dec 2026 12:15:31 GMT",
-          "title_original": "One Piece, Naruto and Bleach creators reveal updates at Jump Festa 2027",
-          "source_language": "en",
-          "translation_status": "limited"
         }
       ],
       "source": "https://feeds.bbci.co.uk/news/world/rss.xml",
-      "fetched_at": "2026-12-21T22:54:58.019842+00:00",
+      "fetched_at": "2026-12-22T03:45:03.097040+00:00",
       "stale": false
     },
     "Al Jazeera": {
       "items": [
+        {
+          "title": "Anthropic updates Claude ‘constitution’ to curb AI misuse",
+          "link": "https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse?traffic_source=rss",
+          "pubDate": "Tue, 22 Dec 2026 03:24:09 +0000",
+          "title_original": "Anthropic updates Claude ‘constitution’ to curb AI misuse",
+          "source_language": "en",
+          "translation_status": "translated",
+          "title_pt": "A Anthropic atualiza a \"constituição\" do Claude para coibir o uso indevido da IA"
+        },
+        {
+          "title": "UN Security Council recommends Catherine Pollard as interim chief",
+          "link": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief?traffic_source=rss",
+          "pubDate": "Tue, 22 Dec 2026 03:03:14 +0000",
+          "title_original": "UN Security Council recommends Catherine Pollard as interim chief",
+          "source_language": "en",
+          "translation_status": "translated",
+          "title_pt": "O Conselho de Segurança da ONU recomenda Catherine Pollard como chefe interina"
+        },
+        {
+          "title": "SpaceX catches Starship booster, part one of double catch",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/spacex-catches-starship-booster-part-one-of-double-catch?traffic_source=rss",
+          "pubDate": "Tue, 22 Dec 2026 02:33:04 +0000",
+          "title_original": "SpaceX catches Starship booster, part one of double catch",
+          "source_language": "en",
+          "translation_status": "translated",
+          "title_pt": "A SpaceX captura o propulsor da Starship, primeira parte da captura dupla"
+        },
+        {
+          "title": "Eisenkot leaves for first meeting with President Trump",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-leaves-for-first-meeting-with-president-trump?traffic_source=rss",
+          "pubDate": "Tue, 22 Dec 2026 02:26:20 +0000",
+          "title_original": "Eisenkot leaves for first meeting with President Trump",
+          "source_language": "en",
+          "translation_status": "translated",
+          "title_pt": "Eisenkot parte para a primeira reunião com o presidente Trump"
+        },
+        {
+          "title": "Kabila-led rebels reportedly seize key DR Congo town near Uvira",
+          "link": "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira?traffic_source=rss",
+          "pubDate": "Tue, 22 Dec 2026 02:17:27 +0000",
+          "title_original": "Kabila-led rebels reportedly seize key DR Congo town near Uvira",
+          "source_language": "en",
+          "translation_status": "translated",
+          "title_pt": "Rebeldes liderados por Kabila teriam tomado uma cidade importante da República Democrática do Congo, perto de Uvira"
+        },
+        {
+          "title": "Jailed Azerbaijani journalist dies in custody; prosecutors launch probe",
+          "link": "https://www.aljazeera.com/news/2026/12/22/jailed-azerbaijani-journalist-dies-in-custody-prosecutors-launch-probe?traffic_source=rss",
+          "pubDate": "Tue, 22 Dec 2026 02:00:14 +0000",
+          "title_original": "Jailed Azerbaijani journalist dies in custody; prosecutors launch probe",
+          "source_language": "en",
+          "translation_status": "translated",
+          "title_pt": "Jornalista azeri preso morre sob custódia; promotores abrem investigação"
+        },
+        {
+          "title": "Six-storey building collapses in Konya, Turkiye",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/six-storey-building-collapses-in-konya-turkiye?traffic_source=rss",
+          "pubDate": "Tue, 22 Dec 2026 01:31:01 +0000",
+          "title_original": "Six-storey building collapses in Konya, Turkiye",
+          "source_language": "en",
+          "translation_status": "translated",
+          "title_pt": "Prédio de seis andares desaba em Konya, Turquia"
+        },
+        {
+          "title": "Poland detains four suspected of Russia-linked arson plots",
+          "link": "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots?traffic_source=rss",
+          "pubDate": "Tue, 22 Dec 2026 01:12:23 +0000",
+          "title_original": "Poland detains four suspected of Russia-linked arson plots",
+          "source_language": "en",
+          "translation_status": "translated",
+          "title_pt": "Polônia prende quatro suspeitos de conspirar para cometer incêndios criminosos com vínculos com a Rússia"
+        },
+        {
+          "title": "Sirens sound as Kuwait comes under Iranian attack",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss",
+          "pubDate": "Tue, 22 Dec 2026 00:20:07 +0000",
+          "title_original": "Sirens sound as Kuwait comes under Iranian attack",
+          "source_language": "en",
+          "translation_status": "translated",
+          "title_pt": "Sirenes soam enquanto o Kuwait sofre um ataque iraniano"
+        },
+        {
+          "title": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
+          "link": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
+          "pubDate": "Tue, 22 Dec 2026 00:00:00 +0000",
+          "title_original": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
+          "source_language": "en",
+          "translation_status": "translated",
+          "title_pt": "Guerra no Irã ao vivo: Guarda Revolucionária Iraniana assume responsabilidade por ataque no Kuwait; 3 iranianos mortos em ataque no Iraque"
+        },
+        {
+          "title": "North Korea adopts new measures to strengthen nuclear arsenal",
+          "link": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal?traffic_source=rss",
+          "pubDate": "Mon, 21 Dec 2026 23:43:42 +0000",
+          "title_original": "North Korea adopts new measures to strengthen nuclear arsenal",
+          "source_language": "en",
+          "translation_status": "limited"
+        },
+        {
+          "title": "Who is Saddam Haftar, eastern Libya’s new military commander?",
+          "link": "https://www.aljazeera.com/news/2026/12/21/who-is-saddam-haftar-the-new-military-commander-of-east-libya?traffic_source=rss",
+          "pubDate": "Mon, 21 Dec 2026 23:42:12 +0000",
+          "title_original": "Who is Saddam Haftar, eastern Libya’s new military commander?",
+          "source_language": "en",
+          "translation_status": "limited"
+        },
+        {
+          "title": "Iraq condemns drone strike amid suspicion of assassination",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/iraq-condemns-drone-strike-amid-suspicion-of-assassination?traffic_source=rss",
+          "pubDate": "Mon, 21 Dec 2026 23:38:01 +0000",
+          "title_original": "Iraq condemns drone strike amid suspicion of assassination",
+          "source_language": "en",
+          "translation_status": "limited"
+        },
+        {
+          "title": "Iraq orders probe after ‘flagrant violation’ drone strike kills four",
+          "link": "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four?traffic_source=rss",
+          "pubDate": "Mon, 21 Dec 2026 23:35:31 +0000",
+          "title_original": "Iraq orders probe after ‘flagrant violation’ drone strike kills four",
+          "source_language": "en",
+          "translation_status": "limited"
+        },
         {
           "title": "Boat carrying ‘over a dozen migrants’ reaches San Diego beach",
           "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/boat-carrying-over-a-dozen-migrants-reaches-san-diego-beach?traffic_source=rss",
@@ -7658,131 +7798,23 @@
           "source_language": "en",
           "translation_status": "translated",
           "title_pt": "Barco transportando \"mais de uma dúzia de migrantes\" chega à praia de San Diego"
-        },
-        {
-          "title": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
-          "link": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss",
-          "pubDate": "Mon, 21 Dec 2026 21:55:59 +0000",
-          "title_original": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
-          "source_language": "en",
-          "translation_status": "translated",
-          "title_pt": "Câmara dos Deputados dos EUA vota para restringir as exportações de chips de IA para a China em meio ao escândalo da Nvidia"
-        },
-        {
-          "title": "Famine threatens South Sudan as millions face worsening hunger",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/famine-threatens-south-sudan-as-millions-face-worsening-hunger?traffic_source=rss",
-          "pubDate": "Mon, 21 Dec 2026 21:41:29 +0000",
-          "title_original": "Famine threatens South Sudan as millions face worsening hunger",
-          "source_language": "en",
-          "translation_status": "translated",
-          "title_pt": "A fome ameaça o Sudão do Sul, enquanto milhões de pessoas enfrentam uma situação de fome cada vez pior"
-        },
-        {
-          "title": "Venezuela’s jailed dissidents absent from Christmas celebrations",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/venezuelas-jailed-dissidents-absent-from-christmas-celebrations?traffic_source=rss",
-          "pubDate": "Mon, 21 Dec 2026 21:37:11 +0000",
-          "title_original": "Venezuela’s jailed dissidents absent from Christmas celebrations",
-          "source_language": "en",
-          "translation_status": "translated",
-          "title_pt": "Dissidentes venezuelanos presos estiveram ausentes das celebrações de Natal"
-        },
-        {
-          "title": "Manchester United go rock bottom of the Premier League",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/manchester-united-go-rock-bottom-of-the-premier-league?traffic_source=rss",
-          "pubDate": "Mon, 21 Dec 2026 21:28:35 +0000",
-          "title_original": "Manchester United go rock bottom of the Premier League",
-          "source_language": "en",
-          "translation_status": "translated",
-          "title_pt": "O Manchester United cai para a lanterna da Premier League"
-        },
-        {
-          "title": "Israel orders Palestinians near Jerusalem to demolish their own homes",
-          "link": "https://www.aljazeera.com/news/2026/12/21/israel-orders-palestinians-near-jerusalem-to-demolish-their-own-homes?traffic_source=rss",
-          "pubDate": "Mon, 21 Dec 2026 21:21:22 +0000",
-          "title_original": "Israel orders Palestinians near Jerusalem to demolish their own homes",
-          "source_language": "en",
-          "translation_status": "translated",
-          "title_pt": "Israel ordena que palestinos perto de Jerusalém立ち壊em suas próprias casas"
-        },
-        {
-          "title": "Four people killed in drone attack on Iraq highway",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/four-people-killed-in-drone-attack-on-iraq-highway?traffic_source=rss",
-          "pubDate": "Mon, 21 Dec 2026 21:05:29 +0000",
-          "title_original": "Four people killed in drone attack on Iraq highway",
-          "source_language": "en",
-          "translation_status": "limited"
-        },
-        {
-          "title": "British court sentences man to life for raping ex-wife in Pelicot-like case",
-          "link": "https://www.aljazeera.com/news/2026/12/21/british-court-sentences-man-to-life-for-raping-ex-wife-in-pelicot-like-case?traffic_source=rss",
-          "pubDate": "Mon, 21 Dec 2026 20:59:07 +0000",
-          "title_original": "British court sentences man to life for raping ex-wife in Pelicot-like case",
-          "source_language": "en",
-          "translation_status": "limited"
-        },
-        {
-          "title": "Egyptian music legend Mohamed Mounir dies at 72",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/egyptian-music-legend-mohamed-mounir-dies-at-72?traffic_source=rss",
-          "pubDate": "Mon, 21 Dec 2026 20:50:13 +0000",
-          "title_original": "Egyptian music legend Mohamed Mounir dies at 72",
-          "source_language": "en",
-          "translation_status": "limited"
-        },
-        {
-          "title": "Spain’s traffic authority hit by cyberattack, services disrupted",
-          "link": "https://www.aljazeera.com/news/2026/12/21/spains-traffic-authority-hit-by-cyberattack-services-disrupted?traffic_source=rss",
-          "pubDate": "Mon, 21 Dec 2026 20:27:31 +0000",
-          "title_original": "Spain’s traffic authority hit by cyberattack, services disrupted",
-          "source_language": "en",
-          "translation_status": "limited"
-        },
-        {
-          "title": "US issues travel restrictions on four members of UK-based Palestine Action",
-          "link": "https://www.aljazeera.com/news/2026/12/21/us-issues-travel-restrictions-on-four-members-of-uk-based-palestine-action?traffic_source=rss",
-          "pubDate": "Mon, 21 Dec 2026 20:00:50 +0000",
-          "title_original": "US issues travel restrictions on four members of UK-based Palestine Action",
-          "source_language": "en",
-          "translation_status": "limited"
-        },
-        {
-          "title": "Survivors return to Sudan town amid allegations of RSF water poisoning",
-          "link": "https://www.aljazeera.com/features/2026/12/21/survivors-return-to-sudan-town-amid-allegations-of-rsf-water-poisoning?traffic_source=rss",
-          "pubDate": "Mon, 21 Dec 2026 19:35:52 +0000",
-          "title_original": "Survivors return to Sudan town amid allegations of RSF water poisoning",
-          "source_language": "en",
-          "translation_status": "limited"
-        },
-        {
-          "title": "Will Benjamin Netanyahu be able to make a comeback?",
-          "link": "https://www.aljazeera.com/video/inside-story/2026/12/21/will-benjamin-netanyahu-be-able-to-make-a-comeback?traffic_source=rss",
-          "pubDate": "Mon, 21 Dec 2026 18:41:17 +0000",
-          "title_original": "Will Benjamin Netanyahu be able to make a comeback?",
-          "source_language": "en",
-          "translation_status": "limited"
-        },
-        {
-          "title": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
-          "link": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss",
-          "pubDate": "Mon, 21 Dec 2026 18:26:21 +0000",
-          "title_original": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
-          "source_language": "en",
-          "translation_status": "limited"
-        },
-        {
-          "title": "Sudan gold mine collapse kills at least 30 people",
-          "link": "https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people?traffic_source=rss",
-          "pubDate": "Mon, 21 Dec 2026 17:32:06 +0000",
-          "title_original": "Sudan gold mine collapse kills at least 30 people",
-          "source_language": "en",
-          "translation_status": "limited"
         }
       ],
       "source": "https://www.aljazeera.com/xml/rss/all.xml",
-      "fetched_at": "2026-12-21T22:54:58.019842+00:00",
+      "fetched_at": "2026-12-22T03:45:03.097040+00:00",
       "stale": false
     },
     "Deutsche Welle": {
       "items": [
+        {
+          "title": "US: House approves restrictions on chip exports",
+          "link": "https://www.dw.com/en/us-house-approves-restrictions-on-chip-exports/a-80273290?maca=en-rss-en-all-1573-xml-mrss",
+          "pubDate": "Mon, 21 Dec 2026 23:49:00 GMT",
+          "title_original": "US: House approves restrictions on chip exports",
+          "source_language": "en",
+          "translation_status": "translated",
+          "title_pt": "EUA: Câmara dos Representantes aprova restrições às exportações de chips"
+        },
         {
           "title": "Iraq: Kataib Hezbollah commander killed in drone strike — reports",
           "link": "https://www.dw.com/en/iraq-kataib-hezbollah-commander-killed-in-drone-strike-reports/a-80273048?maca=en-rss-en-all-1573-xml-mrss",
@@ -7843,7 +7875,8 @@
           "pubDate": "Mon, 21 Dec 2026 13:36:00 GMT",
           "title_original": "Why are Iran's top universities slipping in the rankings?",
           "source_language": "en",
-          "translation_status": "limited"
+          "translation_status": "translated",
+          "title_pt": "Por que as principais universidades do Irã estão caindo nos rankings?"
         },
         {
           "title": "Germany women's handball is on a run but lack vital league structures",
@@ -7851,7 +7884,8 @@
           "pubDate": "Mon, 21 Dec 2026 13:22:00 GMT",
           "title_original": "Germany women's handball is on a run but lack vital league structures",
           "source_language": "en",
-          "translation_status": "limited"
+          "translation_status": "translated",
+          "title_pt": "O handebol feminino da Alemanha está em ascensão, mas carece de estruturas de liga essenciais"
         },
         {
           "title": "Pope Leo urges action on clerical abuse in Christmas speech",
@@ -7859,7 +7893,8 @@
           "pubDate": "Mon, 21 Dec 2026 13:15:00 GMT",
           "title_original": "Pope Leo urges action on clerical abuse in Christmas speech",
           "source_language": "en",
-          "translation_status": "limited"
+          "translation_status": "translated",
+          "title_pt": "Papa Leão pede medidas contra o abuso clerical em discurso de Natal"
         },
         {
           "title": "EU investigators visit Serbia to review blasts at explosives factory",
@@ -7900,22 +7935,50 @@
           "title_original": "Germany news: One in 10 people have to work over Christmas",
           "source_language": "en",
           "translation_status": "limited"
-        },
-        {
-          "title": "Over 120 migrants found on Thai island in human trafficking probe",
-          "link": "https://www.dw.com/en/over-120-migrants-found-on-thai-island-in-human-trafficking-probe/a-80269129?maca=en-rss-en-all-1573-xml-mrss",
-          "pubDate": "Mon, 21 Dec 2026 09:00:00 GMT",
-          "title_original": "Over 120 migrants found on Thai island in human trafficking probe",
-          "source_language": "en",
-          "translation_status": "limited"
         }
       ],
       "source": "https://rss.dw.com/xml/rss-en-all",
-      "fetched_at": "2026-12-21T22:54:58.019842+00:00",
+      "fetched_at": "2026-12-22T03:45:03.097040+00:00",
       "stale": false
     },
     "France 24": {
       "items": [
+        {
+          "title": "Australia warns of growing cyberattack threat and increasingly sophisticated tactics",
+          "link": "https://www.france24.com/en/australia/20261222-australia-warns-of-growing-cyberattack-threat-and-increasingly-sophisticated-tactics",
+          "pubDate": "Tue, 22 Dec 2026 03:29:42 GMT",
+          "title_original": "Australia warns of growing cyberattack threat and increasingly sophisticated tactics",
+          "source_language": "en",
+          "translation_status": "translated",
+          "title_pt": "A Austrália alerta para a crescente ameaça de ciberataques e para táticas cada vez mais sofisticadas"
+        },
+        {
+          "title": "SpaceX launches Starship rocket, attempts first double catch of booster and spacecraft",
+          "link": "https://www.france24.com/en/americas/20261222-spacex-launches-starship-rocket-attempts-first-double-catch-of-booster-and-spacecraft",
+          "pubDate": "Tue, 22 Dec 2026 02:16:08 GMT",
+          "title_original": "SpaceX launches Starship rocket, attempts first double catch of booster and spacecraft",
+          "source_language": "en",
+          "translation_status": "translated",
+          "title_pt": "A SpaceX lança o foguete Starship e tenta a primeira captura dupla do propulsor e da espaçonave"
+        },
+        {
+          "title": "Israel's Eisenkot to meet Trump for first time, seeking reset in ties after Netanyahu",
+          "link": "https://www.france24.com/en/middle-east/20261222-israel-s-eisenkot-to-meet-trump-for-first-time-seeking-reset-in-ties-after-netanyahu",
+          "pubDate": "Tue, 22 Dec 2026 02:05:19 GMT",
+          "title_original": "Israel's Eisenkot to meet Trump for first time, seeking reset in ties after Netanyahu",
+          "source_language": "en",
+          "translation_status": "translated",
+          "title_pt": "Eisenkot, de Israel, se reunirá com Trump pela primeira vez, buscando restabelecer as relações após Netanyahu"
+        },
+        {
+          "title": "US lawmakers pass bill tightening AI chip exports to China",
+          "link": "https://www.france24.com/en/americas/20261222-us-lawmakers-pass-bill-tightening-ai-chip-exports-to-china",
+          "pubDate": "Tue, 22 Dec 2026 00:22:19 GMT",
+          "title_original": "US lawmakers pass bill tightening AI chip exports to China",
+          "source_language": "en",
+          "translation_status": "translated",
+          "title_pt": "Legisladores dos EUA aprovam projeto de lei que restringe as exportações de chips de IA para a China"
+        },
         {
           "title": "Security Council picks top official Pollard as interim UN chief",
           "link": "https://www.france24.com/en/video/20261221-security-council-picks-top-official-pollard-as-interim-un-chief",
@@ -8008,42 +8071,10 @@
           "title_original": "Macron calls for new force, Israeli withdrawal from Lebanon during UN peacekeeper visit",
           "source_language": "en",
           "translation_status": "limited"
-        },
-        {
-          "title": "French explorer braves -40°C, crossing Siberia by bike",
-          "link": "https://www.france24.com/en/video/20261221-french-explorer-braves-40%C2%B0c-crossing-siberia-by-bike",
-          "pubDate": "Mon, 21 Dec 2026 15:16:15 GMT",
-          "title_original": "French explorer braves -40°C, crossing Siberia by bike",
-          "source_language": "en",
-          "translation_status": "limited"
-        },
-        {
-          "title": "🔴 Ex-president Aoun among senior officials targeted as Lebanese judge issues indictment over 2020 Beirut port blast",
-          "link": "https://www.france24.com/en/middle-east/20261221-lebanon-arrests-ex-army-chief-three-senior-officials-over-2020-beirut-port-blast",
-          "pubDate": "Mon, 21 Dec 2026 15:11:15 GMT",
-          "title_original": "🔴 Ex-president Aoun among senior officials targeted as Lebanese judge issues indictment over 2020 Beirut port blast",
-          "source_language": "en",
-          "translation_status": "limited"
-        },
-        {
-          "title": "UK man who raped wife in Pelicot-like case given life sentence",
-          "link": "https://www.france24.com/en/europe/20261221-uk-man-who-raped-wife-in-pelicot-like-case-given-life-sentence",
-          "pubDate": "Mon, 21 Dec 2026 14:11:36 GMT",
-          "title_original": "UK man who raped wife in Pelicot-like case given life sentence",
-          "source_language": "en",
-          "translation_status": "limited"
-        },
-        {
-          "title": "Saddam Haftar takes over from his father as head of eastern Libya's military",
-          "link": "https://www.france24.com/en/middle-east/20261221-saddam-haftar-takes-over-from-his-father-as-head-of-eastern-libya-s-military",
-          "pubDate": "Mon, 21 Dec 2026 14:01:14 GMT",
-          "title_original": "Saddam Haftar takes over from his father as head of eastern Libya's military",
-          "source_language": "en",
-          "translation_status": "limited"
         }
       ],
       "source": "https://www.france24.com/en/rss",
-      "fetched_at": "2026-12-21T22:54:58.019842+00:00",
+      "fetched_at": "2026-12-22T03:45:03.097040+00:00",
       "stale": false
     },
     "The Guardian": {
@@ -8099,7 +8130,8 @@
           "pubDate": "Mon, 21 Dec 2026 16:32:03 GMT",
           "title_original": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
           "source_language": "en",
-          "translation_status": "limited"
+          "translation_status": "translated",
+          "title_pt": "O derramamento de substâncias tóxicas da mina da Anglo American em um rio chileno cria uma crise ambiental"
         },
         {
           "title": "Escalating US threats against Cuba raise fears of surprise attack",
@@ -8107,7 +8139,8 @@
           "pubDate": "Mon, 21 Dec 2026 10:00:31 GMT",
           "title_original": "Escalating US threats against Cuba raise fears of surprise attack",
           "source_language": "en",
-          "translation_status": "limited"
+          "translation_status": "translated",
+          "title_pt": "A escalada das ameaças dos EUA contra Cuba aumenta os temores de um ataque surpresa"
         },
         {
           "title": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
@@ -8115,7 +8148,8 @@
           "pubDate": "Sun, 20 Dec 2026 23:07:02 GMT",
           "title_original": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
           "source_language": "en",
-          "translation_status": "limited"
+          "translation_status": "translated",
+          "title_pt": "Trump foi processado por renomear o Lago Ontário como \"Lago América\" em um acesso de irritação"
         },
         {
           "title": "How did a doctor banned from practicing medicine in Canada get licensed in Florida?",
@@ -8123,7 +8157,8 @@
           "pubDate": "Sun, 20 Dec 2026 14:09:17 GMT",
           "title_original": "How did a doctor banned from practicing medicine in Canada get licensed in Florida?",
           "source_language": "en",
-          "translation_status": "limited"
+          "translation_status": "translated",
+          "title_pt": "Como um médico proibido de exercer a medicina no Canadá conseguiu uma licença na Flórida?"
         },
         {
           "title": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
@@ -8176,11 +8211,20 @@
         }
       ],
       "source": "https://www.theguardian.com/world/rss",
-      "fetched_at": "2026-12-21T22:54:58.019842+00:00",
+      "fetched_at": "2026-12-22T03:45:03.097040+00:00",
       "stale": false
     },
     "Euronews": {
       "items": [
+        {
+          "title": "EU 'regrets' US adoption of chip export restrictions as von der Leyen urges rethink",
+          "link": "https://www.euronews.com/2026/12/22/eu-regrets-us-adoption-of-chip-export-restrictions-as-von-der-leyen-urges-rethink",
+          "pubDate": "Tue, 22 Dec 2026 04:36:38 +0100",
+          "title_original": "EU 'regrets' US adoption of chip export restrictions as von der Leyen urges rethink",
+          "source_language": "en",
+          "translation_status": "translated",
+          "title_pt": "A UE \"lamenta\" a adoção de restrições à exportação de chips pelos EUA, enquanto von der Leyen pede que elas sejam repensadas"
+        },
         {
           "title": "Security Council recommends top official Catherine Pollard as caretaker UN chief",
           "link": "https://www.euronews.com/2026/12/21/security-council-recommends-top-official-catherine-pollard-as-caretaker-un-chief",
@@ -8232,7 +8276,8 @@
           "pubDate": "Mon, 21 Dec 2026 19:03:27 +0100",
           "title_original": "The end of days: Carthage Film Festival closes with wins for Syria's 'Yunan' and Algeria's 'Al-Arabi'",
           "source_language": "en",
-          "translation_status": "limited"
+          "translation_status": "translated",
+          "title_pt": "O fim dos dias: o Festival de Cinema de Cartago se encerra com vitórias para \"Yunan\", da Síria, e \"Al-Arabi\", da Argélia"
         },
         {
           "title": "IKEA customers' data exposed in 'breach' at third-party provider",
@@ -8240,7 +8285,8 @@
           "pubDate": "Mon, 21 Dec 2026 18:31:42 +0100",
           "title_original": "IKEA customers' data exposed in 'breach' at third-party provider",
           "source_language": "en",
-          "translation_status": "limited"
+          "translation_status": "translated",
+          "title_pt": "Dados de clientes da IKEA expostos em \"violação\" de um fornecedor terceirizado"
         },
         {
           "title": "Latest news bulletin | December 21st, 2026 – Evening",
@@ -8248,7 +8294,8 @@
           "pubDate": "Mon, 21 Dec 2026 18:00:26 +0100",
           "title_original": "Latest news bulletin | December 21st, 2026 – Evening",
           "source_language": "en",
-          "translation_status": "limited"
+          "translation_status": "translated",
+          "title_pt": "Último boletim de notícias | 21 de dezembro de 2026 – Noite"
         },
         {
           "title": "Beyond the fair: How Art Basel is shaping Qatar's art market",
@@ -8297,18 +8344,10 @@
           "title_original": "Men's health or marketing? Novo's football campaign sparks debate in Denmark",
           "source_language": "en",
           "translation_status": "limited"
-        },
-        {
-          "title": "French foreign minister briefly enters Gaza to help deliver aid",
-          "link": "https://www.euronews.com/2026/12/21/french-foreign-minister-briefly-enters-gaza-to-help-deliver-aid",
-          "pubDate": "Mon, 21 Dec 2026 16:14:16 +0100",
-          "title_original": "French foreign minister briefly enters Gaza to help deliver aid",
-          "source_language": "en",
-          "translation_status": "limited"
         }
       ],
       "source": "https://www.euronews.com/rss",
-      "fetched_at": "2026-12-21T22:54:58.019842+00:00",
+      "fetched_at": "2026-12-22T03:45:03.097040+00:00",
       "stale": false
     }
   },
@@ -8331,6 +8370,156 @@
     "provider": "MyMemory",
     "target_language": "pt-BR",
     "cache": {
+      "56a4265de4065f3bddabbb672bb772241da057507e310ce259f4195db1907e17": {
+        "original": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
+        "text": "Trump foi processado por renomear o Lago Ontário como \"Lago América\" em um acesso de irritação",
+        "at": "2026-12-22T03:45:03.097040+00:00"
+      },
+      "2e862dc7f0c2f79554daa67399efe435e32575d593675e64ecccfc6e43488f3b": {
+        "original": "How did a doctor banned from practicing medicine in Canada get licensed in Florida?",
+        "text": "Como um médico proibido de exercer a medicina no Canadá conseguiu uma licença na Flórida?",
+        "at": "2026-12-22T03:45:03.097040+00:00"
+      },
+      "606170977a2354e0c67a0671c56ecd5814bd08f975362d0729516ddedd6227cb": {
+        "original": "Anthropic updates Claude ‘constitution’ to curb AI misuse",
+        "text": "A Anthropic atualiza a \"constituição\" do Claude para coibir o uso indevido da IA",
+        "at": "2026-12-22T03:45:03.097040+00:00"
+      },
+      "628c688ec911f139e47eb26459276a43196d25607b36eac898ae262451a5f83a": {
+        "original": "US: House approves restrictions on chip exports",
+        "text": "EUA: Câmara dos Representantes aprova restrições às exportações de chips",
+        "at": "2026-12-22T03:45:03.097040+00:00"
+      },
+      "a1c5654989260f02bb5756829b64bccaf5248e6c324264e3a4c5bba46f721d07": {
+        "original": "Australia warns of growing cyberattack threat and increasingly sophisticated tactics",
+        "text": "A Austrália alerta para a crescente ameaça de ciberataques e para táticas cada vez mais sofisticadas",
+        "at": "2026-12-22T03:45:03.097040+00:00"
+      },
+      "3db92fe9d6b3050bc8dcba06f0a060fc323564cfd9480bc2008fff6649c93ff6": {
+        "original": "EU 'regrets' US adoption of chip export restrictions as von der Leyen urges rethink",
+        "text": "A UE \"lamenta\" a adoção de restrições à exportação de chips pelos EUA, enquanto von der Leyen pede que elas sejam repensadas",
+        "at": "2026-12-22T03:45:03.097040+00:00"
+      },
+      "ec1241cc6608d9327abed2ec6c5ce0de425a59c5d32d15c2e4ea01ab35d22768": {
+        "original": "UN Security Council recommends Catherine Pollard as interim chief",
+        "text": "O Conselho de Segurança da ONU recomenda Catherine Pollard como chefe interina",
+        "at": "2026-12-22T03:45:03.097040+00:00"
+      },
+      "4fdf900c6a53d1151d07728073bc1a43d9d125432c4dc23e98d9c601ea63de7d": {
+        "original": "SpaceX launches Starship rocket, attempts first double catch of booster and spacecraft",
+        "text": "A SpaceX lança o foguete Starship e tenta a primeira captura dupla do propulsor e da espaçonave",
+        "at": "2026-12-22T03:45:03.097040+00:00"
+      },
+      "563e749c4d671abb665eae2e111cdf5d0bc14103e5ef19d7b0021ea1b951941f": {
+        "original": "SpaceX catches Starship booster, part one of double catch",
+        "text": "A SpaceX captura o propulsor da Starship, primeira parte da captura dupla",
+        "at": "2026-12-22T03:45:03.097040+00:00"
+      },
+      "d5d1b9e8351316bf9511a5578ab2fe6914198cc754062076ae6dfb1fae5712de": {
+        "original": "Israel's Eisenkot to meet Trump for first time, seeking reset in ties after Netanyahu",
+        "text": "Eisenkot, de Israel, se reunirá com Trump pela primeira vez, buscando restabelecer as relações após Netanyahu",
+        "at": "2026-12-22T03:45:03.097040+00:00"
+      },
+      "ffa5bd4e632854eab602614b835d164e4f466b07a725f5ec91dc51f30ba7eb74": {
+        "original": "Eisenkot leaves for first meeting with President Trump",
+        "text": "Eisenkot parte para a primeira reunião com o presidente Trump",
+        "at": "2026-12-22T03:45:03.097040+00:00"
+      },
+      "467237948e33ff21e40c0ef8c22baab99019ff1ca00a3c528e97f4cf72532003": {
+        "original": "US lawmakers pass bill tightening AI chip exports to China",
+        "text": "Legisladores dos EUA aprovam projeto de lei que restringe as exportações de chips de IA para a China",
+        "at": "2026-12-22T03:45:03.097040+00:00"
+      },
+      "d34df73407ba4496b7dd31d814ab6fc15a7b3bd42d06b9976085248b5d7ac0ac": {
+        "original": "Kabila-led rebels reportedly seize key DR Congo town near Uvira",
+        "text": "Rebeldes liderados por Kabila teriam tomado uma cidade importante da República Democrática do Congo, perto de Uvira",
+        "at": "2026-12-22T03:45:03.097040+00:00"
+      },
+      "a455294868d34d0ad917e086d1b5a58e703d0606518fba0316455b8964987968": {
+        "original": "Jailed Azerbaijani journalist dies in custody; prosecutors launch probe",
+        "text": "Jornalista azeri preso morre sob custódia; promotores abrem investigação",
+        "at": "2026-12-22T03:45:03.097040+00:00"
+      },
+      "c03585077850c5575718d79c9cbd22c9b03f8529e415afe7de702fe00232691f": {
+        "original": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
+        "text": "O derramamento de substâncias tóxicas da mina da Anglo American em um rio chileno cria uma crise ambiental",
+        "at": "2026-12-22T03:45:03.097040+00:00"
+      },
+      "97cbed2704db0b3b6afcef4bd8a2ee6a98820e23692ff0c36ac1d767661e239a": {
+        "original": "Greenland's PM says plan made in case he was seized by US",
+        "text": "O primeiro-ministro da Groenlândia diz que havia um plano caso ele fosse sequestrado pelos EUA",
+        "at": "2026-12-22T03:45:03.097040+00:00"
+      },
+      "6e3a42420430576fedb43c9aeca616e11582ae0f47d551034dcb6d0c47858a27": {
+        "original": "Six-storey building collapses in Konya, Turkiye",
+        "text": "Prédio de seis andares desaba em Konya, Turquia",
+        "at": "2026-12-22T03:45:03.097040+00:00"
+      },
+      "afe9d541a01c44acbedd463d8984971fbbab70f5ae0f4219c6fcdf5723274d04": {
+        "original": "Escalating US threats against Cuba raise fears of surprise attack",
+        "text": "A escalada das ameaças dos EUA contra Cuba aumenta os temores de um ataque surpresa",
+        "at": "2026-12-22T03:45:03.097040+00:00"
+      },
+      "fcd16ac9890fad35e0c0d565567ba5f45b4418fc0c136754c1d69042e94d3030": {
+        "original": "The end of days: Carthage Film Festival closes with wins for Syria's 'Yunan' and Algeria's 'Al-Arabi'",
+        "text": "O fim dos dias: o Festival de Cinema de Cartago se encerra com vitórias para \"Yunan\", da Síria, e \"Al-Arabi\", da Argélia",
+        "at": "2026-12-22T03:45:03.097040+00:00"
+      },
+      "49345d097abe57861004549b9eb633a377811bc59915faa8996705cfde392f9c": {
+        "original": "Why Canada is asking citizens to keep cash on hand",
+        "text": "Por que o Canadá está pedindo aos cidadãos que tenham dinheiro em espécie à mão",
+        "at": "2026-12-22T03:45:03.097040+00:00"
+      },
+      "2516ce5a8f27f79829c008e1ab80c78b04525b7974958c677e451d6a37fc6f81": {
+        "original": "Poland detains four suspected of Russia-linked arson plots",
+        "text": "Polônia prende quatro suspeitos de conspirar para cometer incêndios criminosos com vínculos com a Rússia",
+        "at": "2026-12-22T03:45:03.097040+00:00"
+      },
+      "3d9fdc73cacf47f7a2fb415dfd3af492e21fec1af0fea506783433b53783dd9b": {
+        "original": "Why are Iran's top universities slipping in the rankings?",
+        "text": "Por que as principais universidades do Irã estão caindo nos rankings?",
+        "at": "2026-12-22T03:45:03.097040+00:00"
+      },
+      "c275d4c900bbf869c2f3183be51c4b29ccdb5e0a4eead9c78e5a6793428501b3": {
+        "original": "IKEA customers' data exposed in 'breach' at third-party provider",
+        "text": "Dados de clientes da IKEA expostos em \"violação\" de um fornecedor terceirizado",
+        "at": "2026-12-22T03:45:03.097040+00:00"
+      },
+      "fe3aefe957e717eb4d5954d49507d5c70d8f101987fc94182a438dab71ff504b": {
+        "original": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+        "text": "A OpenAI desativa modelo de IA após ele criar um mundo virtual para um \"casamento\"",
+        "at": "2026-12-22T03:45:03.097040+00:00"
+      },
+      "3b67a04789d58871733f7ed548fda4600bfe10749c3c4fd6a542c7b9a15c656e": {
+        "original": "Sirens sound as Kuwait comes under Iranian attack",
+        "text": "Sirenes soam enquanto o Kuwait sofre um ataque iraniano",
+        "at": "2026-12-22T03:45:03.097040+00:00"
+      },
+      "ee1e63f29e9c8deb8d2d2662b39f298839483af0f367a15591d376004cb9aa15": {
+        "original": "Germany women's handball is on a run but lack vital league structures",
+        "text": "O handebol feminino da Alemanha está em ascensão, mas carece de estruturas de liga essenciais",
+        "at": "2026-12-22T03:45:03.097040+00:00"
+      },
+      "c553f770817a54dd8dae6833f8f2803c455c9d62c4230ee6d7d8a8e2f1a50371": {
+        "original": "Latest news bulletin | December 21st, 2026 – Evening",
+        "text": "Último boletim de notícias | 21 de dezembro de 2026 – Noite",
+        "at": "2026-12-22T03:45:03.097040+00:00"
+      },
+      "777be3f203f57950a688d7a879c75e0e1364a17b2f28187987bb0dbf8e2504a8": {
+        "original": "European investigators to help Serbia establish cause of deadly explosion",
+        "text": "Investigadores europeus ajudarão a Sérvia a determinar a causa da explosão fatal",
+        "at": "2026-12-22T03:45:03.097040+00:00"
+      },
+      "946b16880dc4b4103551809f5f33b97f795db6cbe22e20fcf9028a40bf7b5e4f": {
+        "original": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
+        "text": "Guerra no Irã ao vivo: Guarda Revolucionária Iraniana assume responsabilidade por ataque no Kuwait; 3 iranianos mortos em ataque no Iraque",
+        "at": "2026-12-22T03:45:03.097040+00:00"
+      },
+      "ec282633ced371693eef184d9ce5f6b0a7e69b4fe6bfad450dcef15de3f3af0b": {
+        "original": "Pope Leo urges action on clerical abuse in Christmas speech",
+        "text": "Papa Leão pede medidas contra o abuso clerical em discurso de Natal",
+        "at": "2026-12-22T03:45:03.097040+00:00"
+      },
       "35b96ab0d2d38578279db5866a46d7b76de3cd51e1916a39b217469d7248e7f0": {
         "original": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
         "text": "O Congresso dos EUA aprova restrições à exportação de chips de IA após o escândalo da Nvidia",
@@ -8601,11 +8790,6 @@
         "at": "2026-12-21T00:38:48.253734+00:00",
         "retry_after": "2026-12-21T01:38:48.253734+00:00"
       },
-      "56a4265de4065f3bddabbb672bb772241da057507e310ce259f4195db1907e17": {
-        "original": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
-        "at": "2026-12-21T00:38:48.253734+00:00",
-        "retry_after": "2026-12-21T01:38:48.253734+00:00"
-      },
       "d268224fd72a6925ab4ac5b03c5e6c936028cb1bc0978cbf4e3850a89c442b3f": {
         "original": "Dushanbe World Judo Masters delivers a spectacular finale to 2026",
         "at": "2026-12-21T00:38:48.253734+00:00",
@@ -8618,11 +8802,6 @@
       },
       "6d20b5abcb92bf1b3194bfb3cbed197983840675e557cc3925e3ff75818f3084": {
         "original": "What will the end of the UN mission in Lebanon mean?",
-        "at": "2026-12-21T00:38:48.253734+00:00",
-        "retry_after": "2026-12-21T01:38:48.253734+00:00"
-      },
-      "2e862dc7f0c2f79554daa67399efe435e32575d593675e64ecccfc6e43488f3b": {
-        "original": "How did a doctor banned from practicing medicine in Canada get licensed in Florida?",
         "at": "2026-12-21T00:38:48.253734+00:00",
         "retry_after": "2026-12-21T01:38:48.253734+00:00"
       },
@@ -10279,126 +10458,6 @@
     },
     "usage": [
       {
-        "at": "2026-12-21T00:38:48.253734+00:00",
-        "chars": 47
-      },
-      {
-        "at": "2026-12-21T00:38:48.253734+00:00",
-        "chars": 66
-      },
-      {
-        "at": "2026-12-21T00:38:48.253734+00:00",
-        "chars": 63
-      },
-      {
-        "at": "2026-12-21T00:38:48.253734+00:00",
-        "chars": 70
-      },
-      {
-        "at": "2026-12-21T00:38:48.253734+00:00",
-        "chars": 73
-      },
-      {
-        "at": "2026-12-21T00:38:48.253734+00:00",
-        "chars": 57
-      },
-      {
-        "at": "2026-12-21T00:38:48.253734+00:00",
-        "chars": 68
-      },
-      {
-        "at": "2026-12-21T00:38:48.253734+00:00",
-        "chars": 67
-      },
-      {
-        "at": "2026-12-21T00:38:48.253734+00:00",
-        "chars": 55
-      },
-      {
-        "at": "2026-12-21T00:38:48.253734+00:00",
-        "chars": 68
-      },
-      {
-        "at": "2026-12-21T00:38:48.253734+00:00",
-        "chars": 79
-      },
-      {
-        "at": "2026-12-21T00:38:48.253734+00:00",
-        "chars": 61
-      },
-      {
-        "at": "2026-12-21T00:38:48.253734+00:00",
-        "chars": 69
-      },
-      {
-        "at": "2026-12-21T00:38:48.253734+00:00",
-        "chars": 64
-      },
-      {
-        "at": "2026-12-21T00:38:48.253734+00:00",
-        "chars": 71
-      },
-      {
-        "at": "2026-12-21T00:38:48.253734+00:00",
-        "chars": 74
-      },
-      {
-        "at": "2026-12-21T00:38:48.253734+00:00",
-        "chars": 69
-      },
-      {
-        "at": "2026-12-21T00:38:48.253734+00:00",
-        "chars": 70
-      },
-      {
-        "at": "2026-12-21T00:38:48.253734+00:00",
-        "chars": 65
-      },
-      {
-        "at": "2026-12-21T00:38:48.253734+00:00",
-        "chars": 48
-      },
-      {
-        "at": "2026-12-21T00:38:48.253734+00:00",
-        "chars": 52
-      },
-      {
-        "at": "2026-12-21T00:38:48.253734+00:00",
-        "chars": 83
-      },
-      {
-        "at": "2026-12-21T00:38:48.253734+00:00",
-        "chars": 93
-      },
-      {
-        "at": "2026-12-21T00:38:48.253734+00:00",
-        "chars": 65
-      },
-      {
-        "at": "2026-12-21T00:38:48.253734+00:00",
-        "chars": 69
-      },
-      {
-        "at": "2026-12-21T00:38:48.253734+00:00",
-        "chars": 71
-      },
-      {
-        "at": "2026-12-21T00:38:48.253734+00:00",
-        "chars": 66
-      },
-      {
-        "at": "2026-12-21T00:38:48.253734+00:00",
-        "chars": 62
-      },
-      {
-        "at": "2026-12-21T00:38:48.253734+00:00",
-        "chars": 95
-      },
-      {
-        "at": "2026-12-21T00:38:48.253734+00:00",
-        "chars": 61
-      },
-      {
         "at": "2026-12-21T06:25:49.277178+00:00",
         "chars": 60
       },
@@ -10544,6 +10603,126 @@
       },
       {
         "at": "2026-12-21T22:54:58.019842+00:00",
+        "chars": 59
+      },
+      {
+        "at": "2026-12-22T03:45:03.097040+00:00",
+        "chars": 57
+      },
+      {
+        "at": "2026-12-22T03:45:03.097040+00:00",
+        "chars": 47
+      },
+      {
+        "at": "2026-12-22T03:45:03.097040+00:00",
+        "chars": 84
+      },
+      {
+        "at": "2026-12-22T03:45:03.097040+00:00",
+        "chars": 83
+      },
+      {
+        "at": "2026-12-22T03:45:03.097040+00:00",
+        "chars": 65
+      },
+      {
+        "at": "2026-12-22T03:45:03.097040+00:00",
+        "chars": 86
+      },
+      {
+        "at": "2026-12-22T03:45:03.097040+00:00",
+        "chars": 57
+      },
+      {
+        "at": "2026-12-22T03:45:03.097040+00:00",
+        "chars": 85
+      },
+      {
+        "at": "2026-12-22T03:45:03.097040+00:00",
+        "chars": 54
+      },
+      {
+        "at": "2026-12-22T03:45:03.097040+00:00",
+        "chars": 58
+      },
+      {
+        "at": "2026-12-22T03:45:03.097040+00:00",
+        "chars": 63
+      },
+      {
+        "at": "2026-12-22T03:45:03.097040+00:00",
+        "chars": 71
+      },
+      {
+        "at": "2026-12-22T03:45:03.097040+00:00",
+        "chars": 81
+      },
+      {
+        "at": "2026-12-22T03:45:03.097040+00:00",
+        "chars": 57
+      },
+      {
+        "at": "2026-12-22T03:45:03.097040+00:00",
+        "chars": 47
+      },
+      {
+        "at": "2026-12-22T03:45:03.097040+00:00",
+        "chars": 65
+      },
+      {
+        "at": "2026-12-22T03:45:03.097040+00:00",
+        "chars": 101
+      },
+      {
+        "at": "2026-12-22T03:45:03.097040+00:00",
+        "chars": 50
+      },
+      {
+        "at": "2026-12-22T03:45:03.097040+00:00",
+        "chars": 58
+      },
+      {
+        "at": "2026-12-22T03:45:03.097040+00:00",
+        "chars": 57
+      },
+      {
+        "at": "2026-12-22T03:45:03.097040+00:00",
+        "chars": 70
+      },
+      {
+        "at": "2026-12-22T03:45:03.097040+00:00",
+        "chars": 64
+      },
+      {
+        "at": "2026-12-22T03:45:03.097040+00:00",
+        "chars": 71
+      },
+      {
+        "at": "2026-12-22T03:45:03.097040+00:00",
+        "chars": 49
+      },
+      {
+        "at": "2026-12-22T03:45:03.097040+00:00",
+        "chars": 69
+      },
+      {
+        "at": "2026-12-22T03:45:03.097040+00:00",
+        "chars": 83
+      },
+      {
+        "at": "2026-12-22T03:45:03.097040+00:00",
+        "chars": 52
+      },
+      {
+        "at": "2026-12-22T03:45:03.097040+00:00",
+        "chars": 73
+      },
+      {
+        "at": "2026-12-22T03:45:03.097040+00:00",
+        "chars": 74
+      },
+      {
+        "at": "2026-12-22T03:45:03.097040+00:00",
         "chars": 59
       }
     ],
