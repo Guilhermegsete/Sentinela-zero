@@ -1,6 +1,6 @@
 {
   "schema_version": "0.4.1",
-  "generated_at": "2026-12-24T15:53:36.555883+00:00",
+  "generated_at": "2026-12-24T21:12:36.838032+00:00",
   "solar": {
     "regions": {
       "data": [
@@ -8,17 +8,17 @@
           "observed_date": "2026-12-24",
           "region": 4597,
           "latitude": -9,
-          "longitude": 65,
-          "location": "S09E65",
-          "carrington_longitude": 188,
+          "longitude": 63,
+          "location": "S09E63",
+          "carrington_longitude": 191,
           "old_carrington_longitude": null,
-          "area": 60,
-          "spot_class": "Cao",
-          "extent": 4,
+          "area": 70,
+          "spot_class": "Hax",
+          "extent": 2,
           "number_spots": 2,
-          "mag_class": "B",
+          "mag_class": "A",
           "mag_string": null,
-          "status": null,
+          "status": "f",
           "c_xray_events": 1,
           "m_xray_events": 0,
           "x_xray_events": 0,
@@ -29,73 +29,11 @@
           "impulse_flares_3": 0,
           "impulse_flares_4": 0,
           "protons": 0,
-          "c_flare_probability": 20,
-          "m_flare_probability": 5,
+          "c_flare_probability": 10,
+          "m_flare_probability": 1,
           "x_flare_probability": 1,
           "proton_probability": 1,
           "first_date": "2026-12-24T05:06:27"
-        },
-        {
-          "observed_date": "2026-12-24",
-          "region": 4596,
-          "latitude": 4,
-          "longitude": 8,
-          "location": "N04E08",
-          "carrington_longitude": 246,
-          "old_carrington_longitude": 244,
-          "area": 10,
-          "spot_class": "Axx",
-          "extent": 1,
-          "number_spots": 1,
-          "mag_class": "A",
-          "mag_string": null,
-          "status": null,
-          "c_xray_events": 0,
-          "m_xray_events": 0,
-          "x_xray_events": 0,
-          "proton_events": null,
-          "s_flares": 0,
-          "impulse_flares_1": 0,
-          "impulse_flares_2": 0,
-          "impulse_flares_3": 0,
-          "impulse_flares_4": 0,
-          "protons": null,
-          "c_flare_probability": 1,
-          "m_flare_probability": 1,
-          "x_flare_probability": 1,
-          "proton_probability": 1,
-          "first_date": "2026-12-23T19:06:49"
-        },
-        {
-          "observed_date": "2026-12-24",
-          "region": 4593,
-          "latitude": -15,
-          "longitude": -63,
-          "location": "S15W63",
-          "carrington_longitude": 316,
-          "old_carrington_longitude": 316,
-          "area": 30,
-          "spot_class": "Cro",
-          "extent": 2,
-          "number_spots": 3,
-          "mag_class": "B",
-          "mag_string": null,
-          "status": null,
-          "c_xray_events": 0,
-          "m_xray_events": 0,
-          "x_xray_events": 0,
-          "proton_events": null,
-          "s_flares": 1,
-          "impulse_flares_1": 0,
-          "impulse_flares_2": 0,
-          "impulse_flares_3": 0,
-          "impulse_flares_4": 0,
-          "protons": 0,
-          "c_flare_probability": 15,
-          "m_flare_probability": 1,
-          "x_flare_probability": 1,
-          "proton_probability": 1,
-          "first_date": "2026-12-15T20:03:30"
         },
         {
           "observed_date": "2026-12-24",
@@ -134,7 +72,7 @@
           "latitude": 13,
           "longitude": -35,
           "location": "N13W35",
-          "carrington_longitude": 288,
+          "carrington_longitude": 289,
           "old_carrington_longitude": 288,
           "area": null,
           "spot_class": null,
@@ -142,7 +80,7 @@
           "number_spots": null,
           "mag_class": null,
           "mag_string": null,
-          "status": null,
+          "status": "f",
           "c_xray_events": 0,
           "m_xray_events": 0,
           "x_xray_events": 0,
@@ -158,1929 +96,77 @@
           "x_flare_probability": 1,
           "proton_probability": 1,
           "first_date": "2026-12-18T08:48:51"
+        },
+        {
+          "observed_date": "2026-12-24",
+          "region": 4593,
+          "latitude": -15,
+          "longitude": -62,
+          "location": "S15W62",
+          "carrington_longitude": 316,
+          "old_carrington_longitude": 316,
+          "area": 20,
+          "spot_class": "Hrx",
+          "extent": 1,
+          "number_spots": 2,
+          "mag_class": "A",
+          "mag_string": null,
+          "status": "f",
+          "c_xray_events": 0,
+          "m_xray_events": 0,
+          "x_xray_events": 0,
+          "proton_events": null,
+          "s_flares": 1,
+          "impulse_flares_1": 0,
+          "impulse_flares_2": 0,
+          "impulse_flares_3": 0,
+          "impulse_flares_4": 0,
+          "protons": 0,
+          "c_flare_probability": 5,
+          "m_flare_probability": 1,
+          "x_flare_probability": 1,
+          "proton_probability": 1,
+          "first_date": "2026-12-15T20:03:30"
+        },
+        {
+          "observed_date": "2026-12-24",
+          "region": 4596,
+          "latitude": 4,
+          "longitude": 8,
+          "location": "N04E08",
+          "carrington_longitude": 246,
+          "old_carrington_longitude": 244,
+          "area": null,
+          "spot_class": null,
+          "extent": null,
+          "number_spots": null,
+          "mag_class": null,
+          "mag_string": null,
+          "status": "f",
+          "c_xray_events": 0,
+          "m_xray_events": 0,
+          "x_xray_events": 0,
+          "proton_events": null,
+          "s_flares": 0,
+          "impulse_flares_1": 0,
+          "impulse_flares_2": 0,
+          "impulse_flares_3": 0,
+          "impulse_flares_4": 0,
+          "protons": null,
+          "c_flare_probability": 1,
+          "m_flare_probability": 1,
+          "x_flare_probability": 1,
+          "proton_probability": 1,
+          "first_date": "2026-12-23T19:06:49"
         }
       ],
       "source": "https://services.swpc.noaa.gov/json/solar_regions.json",
-      "fetched_at": "2026-12-24T15:53:36.555883+00:00",
+      "fetched_at": "2026-12-24T21:12:36.838032+00:00",
       "observed_at": "2026-12-24T00:00:00+00:00",
       "stale": false
     },
     "kp": {
       "data": [
-        {
-          "time_tag": "2026-12-23T15:54:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.0,
-          "kp": "2Z"
-        },
-        {
-          "time_tag": "2026-12-23T15:55:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-23T15:56:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-23T15:57:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-23T15:58:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-23T15:59:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-23T16:00:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-23T16:01:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-23T16:02:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-23T16:03:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-23T16:04:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-23T16:05:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-23T16:06:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-23T16:07:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-23T16:08:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-23T16:09:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-23T16:10:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-23T16:11:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-23T16:12:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-23T16:13:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-23T16:14:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-23T16:15:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-23T16:16:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-23T16:17:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-23T16:18:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-23T16:19:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-23T16:20:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-23T16:21:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-23T16:22:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-23T16:23:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-23T16:24:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-23T16:25:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-23T16:26:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-23T16:27:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-23T16:28:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-23T16:29:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-23T16:30:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-23T16:31:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-23T16:32:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-23T16:33:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-23T16:34:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-23T16:35:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-23T16:36:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-23T16:37:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-23T16:38:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-23T16:39:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-23T16:40:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-23T16:41:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-23T16:42:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-23T16:43:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-23T16:44:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 2.67,
-          "kp": "3M"
-        },
-        {
-          "time_tag": "2026-12-23T16:45:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 2.67,
-          "kp": "3M"
-        },
-        {
-          "time_tag": "2026-12-23T16:46:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 2.67,
-          "kp": "3M"
-        },
-        {
-          "time_tag": "2026-12-23T16:47:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 2.67,
-          "kp": "3M"
-        },
-        {
-          "time_tag": "2026-12-23T16:48:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 2.67,
-          "kp": "3M"
-        },
-        {
-          "time_tag": "2026-12-23T16:49:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.0,
-          "kp": "3Z"
-        },
-        {
-          "time_tag": "2026-12-23T16:50:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.0,
-          "kp": "3Z"
-        },
-        {
-          "time_tag": "2026-12-23T16:51:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.0,
-          "kp": "3Z"
-        },
-        {
-          "time_tag": "2026-12-23T16:52:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.0,
-          "kp": "3Z"
-        },
-        {
-          "time_tag": "2026-12-23T16:53:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.0,
-          "kp": "3Z"
-        },
-        {
-          "time_tag": "2026-12-23T16:54:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.0,
-          "kp": "3Z"
-        },
-        {
-          "time_tag": "2026-12-23T16:55:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.0,
-          "kp": "3Z"
-        },
-        {
-          "time_tag": "2026-12-23T16:56:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.0,
-          "kp": "3Z"
-        },
-        {
-          "time_tag": "2026-12-23T16:57:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.33,
-          "kp": "3P"
-        },
-        {
-          "time_tag": "2026-12-23T16:58:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.33,
-          "kp": "3P"
-        },
-        {
-          "time_tag": "2026-12-23T16:59:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.33,
-          "kp": "3P"
-        },
-        {
-          "time_tag": "2026-12-23T17:00:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.33,
-          "kp": "3P"
-        },
-        {
-          "time_tag": "2026-12-23T17:01:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.33,
-          "kp": "3P"
-        },
-        {
-          "time_tag": "2026-12-23T17:02:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T17:03:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T17:04:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T17:05:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T17:06:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 4.0,
-          "kp": "4Z"
-        },
-        {
-          "time_tag": "2026-12-23T17:07:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 4.33,
-          "kp": "4P"
-        },
-        {
-          "time_tag": "2026-12-23T17:08:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 4.33,
-          "kp": "4P"
-        },
-        {
-          "time_tag": "2026-12-23T17:09:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 4.33,
-          "kp": "4P"
-        },
-        {
-          "time_tag": "2026-12-23T17:10:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 4.33,
-          "kp": "4P"
-        },
-        {
-          "time_tag": "2026-12-23T17:11:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 4.33,
-          "kp": "4P"
-        },
-        {
-          "time_tag": "2026-12-23T17:12:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 4.33,
-          "kp": "4P"
-        },
-        {
-          "time_tag": "2026-12-23T17:13:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 4.33,
-          "kp": "4P"
-        },
-        {
-          "time_tag": "2026-12-23T17:14:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 4.33,
-          "kp": "4P"
-        },
-        {
-          "time_tag": "2026-12-23T17:15:00+00:00",
-          "kp_index": 5.0,
-          "estimated_kp": 4.67,
-          "kp": "5M"
-        },
-        {
-          "time_tag": "2026-12-23T17:16:00+00:00",
-          "kp_index": 5.0,
-          "estimated_kp": 4.67,
-          "kp": "5M"
-        },
-        {
-          "time_tag": "2026-12-23T17:17:00+00:00",
-          "kp_index": 5.0,
-          "estimated_kp": 4.67,
-          "kp": "5M"
-        },
-        {
-          "time_tag": "2026-12-23T17:18:00+00:00",
-          "kp_index": 5.0,
-          "estimated_kp": 4.67,
-          "kp": "5M"
-        },
-        {
-          "time_tag": "2026-12-23T17:19:00+00:00",
-          "kp_index": 5.0,
-          "estimated_kp": 4.67,
-          "kp": "5M"
-        },
-        {
-          "time_tag": "2026-12-23T17:20:00+00:00",
-          "kp_index": 5.0,
-          "estimated_kp": 4.67,
-          "kp": "5M"
-        },
-        {
-          "time_tag": "2026-12-23T17:21:00+00:00",
-          "kp_index": 5.0,
-          "estimated_kp": 4.67,
-          "kp": "5M"
-        },
-        {
-          "time_tag": "2026-12-23T17:22:00+00:00",
-          "kp_index": 5.0,
-          "estimated_kp": 4.67,
-          "kp": "5M"
-        },
-        {
-          "time_tag": "2026-12-23T17:23:00+00:00",
-          "kp_index": 5.0,
-          "estimated_kp": 4.67,
-          "kp": "5M"
-        },
-        {
-          "time_tag": "2026-12-23T17:24:00+00:00",
-          "kp_index": 5.0,
-          "estimated_kp": 4.67,
-          "kp": "5M"
-        },
-        {
-          "time_tag": "2026-12-23T17:25:00+00:00",
-          "kp_index": 5.0,
-          "estimated_kp": 4.67,
-          "kp": "5M"
-        },
-        {
-          "time_tag": "2026-12-23T17:26:00+00:00",
-          "kp_index": 5.0,
-          "estimated_kp": 4.67,
-          "kp": "5M"
-        },
-        {
-          "time_tag": "2026-12-23T17:27:00+00:00",
-          "kp_index": 5.0,
-          "estimated_kp": 4.67,
-          "kp": "5M"
-        },
-        {
-          "time_tag": "2026-12-23T17:28:00+00:00",
-          "kp_index": 5.0,
-          "estimated_kp": 4.67,
-          "kp": "5M"
-        },
-        {
-          "time_tag": "2026-12-23T17:29:00+00:00",
-          "kp_index": 5.0,
-          "estimated_kp": 4.67,
-          "kp": "5M"
-        },
-        {
-          "time_tag": "2026-12-23T17:30:00+00:00",
-          "kp_index": 5.0,
-          "estimated_kp": 4.67,
-          "kp": "5M"
-        },
-        {
-          "time_tag": "2026-12-23T17:31:00+00:00",
-          "kp_index": 5.0,
-          "estimated_kp": 4.67,
-          "kp": "5M"
-        },
-        {
-          "time_tag": "2026-12-23T17:32:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 4.33,
-          "kp": "4P"
-        },
-        {
-          "time_tag": "2026-12-23T17:33:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 4.33,
-          "kp": "4P"
-        },
-        {
-          "time_tag": "2026-12-23T17:34:00+00:00",
-          "kp_index": 5.0,
-          "estimated_kp": 4.67,
-          "kp": "5M"
-        },
-        {
-          "time_tag": "2026-12-23T17:35:00+00:00",
-          "kp_index": 5.0,
-          "estimated_kp": 4.67,
-          "kp": "5M"
-        },
-        {
-          "time_tag": "2026-12-23T17:36:00+00:00",
-          "kp_index": 5.0,
-          "estimated_kp": 4.67,
-          "kp": "5M"
-        },
-        {
-          "time_tag": "2026-12-23T17:37:00+00:00",
-          "kp_index": 5.0,
-          "estimated_kp": 4.67,
-          "kp": "5M"
-        },
-        {
-          "time_tag": "2026-12-23T17:38:00+00:00",
-          "kp_index": 5.0,
-          "estimated_kp": 4.67,
-          "kp": "5M"
-        },
-        {
-          "time_tag": "2026-12-23T17:39:00+00:00",
-          "kp_index": 5.0,
-          "estimated_kp": 4.67,
-          "kp": "5M"
-        },
-        {
-          "time_tag": "2026-12-23T17:40:00+00:00",
-          "kp_index": 5.0,
-          "estimated_kp": 4.67,
-          "kp": "5M"
-        },
-        {
-          "time_tag": "2026-12-23T17:41:00+00:00",
-          "kp_index": 5.0,
-          "estimated_kp": 4.67,
-          "kp": "5M"
-        },
-        {
-          "time_tag": "2026-12-23T17:42:00+00:00",
-          "kp_index": 5.0,
-          "estimated_kp": 4.67,
-          "kp": "5M"
-        },
-        {
-          "time_tag": "2026-12-23T17:43:00+00:00",
-          "kp_index": 5.0,
-          "estimated_kp": 4.67,
-          "kp": "5M"
-        },
-        {
-          "time_tag": "2026-12-23T17:44:00+00:00",
-          "kp_index": 5.0,
-          "estimated_kp": 4.67,
-          "kp": "5M"
-        },
-        {
-          "time_tag": "2026-12-23T17:45:00+00:00",
-          "kp_index": 5.0,
-          "estimated_kp": 4.67,
-          "kp": "5M"
-        },
-        {
-          "time_tag": "2026-12-23T17:46:00+00:00",
-          "kp_index": 5.0,
-          "estimated_kp": 4.67,
-          "kp": "5M"
-        },
-        {
-          "time_tag": "2026-12-23T17:47:00+00:00",
-          "kp_index": 5.0,
-          "estimated_kp": 4.67,
-          "kp": "5M"
-        },
-        {
-          "time_tag": "2026-12-23T17:48:00+00:00",
-          "kp_index": 5.0,
-          "estimated_kp": 4.67,
-          "kp": "5M"
-        },
-        {
-          "time_tag": "2026-12-23T17:49:00+00:00",
-          "kp_index": 5.0,
-          "estimated_kp": 4.67,
-          "kp": "5M"
-        },
-        {
-          "time_tag": "2026-12-23T17:50:00+00:00",
-          "kp_index": 5.0,
-          "estimated_kp": 4.67,
-          "kp": "5M"
-        },
-        {
-          "time_tag": "2026-12-23T17:51:00+00:00",
-          "kp_index": 5.0,
-          "estimated_kp": 4.67,
-          "kp": "5M"
-        },
-        {
-          "time_tag": "2026-12-23T17:52:00+00:00",
-          "kp_index": 5.0,
-          "estimated_kp": 4.67,
-          "kp": "5M"
-        },
-        {
-          "time_tag": "2026-12-23T17:53:00+00:00",
-          "kp_index": 5.0,
-          "estimated_kp": 4.67,
-          "kp": "5M"
-        },
-        {
-          "time_tag": "2026-12-23T17:54:00+00:00",
-          "kp_index": 5.0,
-          "estimated_kp": 4.67,
-          "kp": "5M"
-        },
-        {
-          "time_tag": "2026-12-23T17:55:00+00:00",
-          "kp_index": 5.0,
-          "estimated_kp": 4.67,
-          "kp": "5M"
-        },
-        {
-          "time_tag": "2026-12-23T17:56:00+00:00",
-          "kp_index": 5.0,
-          "estimated_kp": 4.67,
-          "kp": "5M"
-        },
-        {
-          "time_tag": "2026-12-23T17:57:00+00:00",
-          "kp_index": 5.0,
-          "estimated_kp": 4.67,
-          "kp": "5M"
-        },
-        {
-          "time_tag": "2026-12-23T17:58:00+00:00",
-          "kp_index": 5.0,
-          "estimated_kp": 4.67,
-          "kp": "5M"
-        },
-        {
-          "time_tag": "2026-12-23T17:59:00+00:00",
-          "kp_index": 5.0,
-          "estimated_kp": 4.67,
-          "kp": "5M"
-        },
-        {
-          "time_tag": "2026-12-23T18:00:00+00:00",
-          "kp_index": 0.0,
-          "estimated_kp": 0.0,
-          "kp": "0Z"
-        },
-        {
-          "time_tag": "2026-12-23T18:01:00+00:00",
-          "kp_index": 0.0,
-          "estimated_kp": 0.0,
-          "kp": "0Z"
-        },
-        {
-          "time_tag": "2026-12-23T18:02:00+00:00",
-          "kp_index": 0.0,
-          "estimated_kp": 0.33,
-          "kp": "0P"
-        },
-        {
-          "time_tag": "2026-12-23T18:03:00+00:00",
-          "kp_index": 0.0,
-          "estimated_kp": 0.33,
-          "kp": "0P"
-        },
-        {
-          "time_tag": "2026-12-23T18:04:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 0.67,
-          "kp": "1M"
-        },
-        {
-          "time_tag": "2026-12-23T18:05:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 1.0,
-          "kp": "1Z"
-        },
-        {
-          "time_tag": "2026-12-23T18:06:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 1.0,
-          "kp": "1Z"
-        },
-        {
-          "time_tag": "2026-12-23T18:07:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 1.0,
-          "kp": "1Z"
-        },
-        {
-          "time_tag": "2026-12-23T18:08:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 1.33,
-          "kp": "1P"
-        },
-        {
-          "time_tag": "2026-12-23T18:09:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 1.33,
-          "kp": "1P"
-        },
-        {
-          "time_tag": "2026-12-23T18:10:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 1.33,
-          "kp": "1P"
-        },
-        {
-          "time_tag": "2026-12-23T18:11:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 1.33,
-          "kp": "1P"
-        },
-        {
-          "time_tag": "2026-12-23T18:12:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 1.67,
-          "kp": "2M"
-        },
-        {
-          "time_tag": "2026-12-23T18:13:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 1.67,
-          "kp": "2M"
-        },
-        {
-          "time_tag": "2026-12-23T18:14:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.0,
-          "kp": "2Z"
-        },
-        {
-          "time_tag": "2026-12-23T18:15:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.0,
-          "kp": "2Z"
-        },
-        {
-          "time_tag": "2026-12-23T18:16:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.0,
-          "kp": "2Z"
-        },
-        {
-          "time_tag": "2026-12-23T18:17:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.0,
-          "kp": "2Z"
-        },
-        {
-          "time_tag": "2026-12-23T18:18:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.0,
-          "kp": "2Z"
-        },
-        {
-          "time_tag": "2026-12-23T18:19:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.0,
-          "kp": "2Z"
-        },
-        {
-          "time_tag": "2026-12-23T18:20:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.0,
-          "kp": "2Z"
-        },
-        {
-          "time_tag": "2026-12-23T18:21:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-23T18:22:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-23T18:23:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-23T18:24:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-23T18:25:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-23T18:26:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-23T18:27:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-23T18:28:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 2.67,
-          "kp": "3M"
-        },
-        {
-          "time_tag": "2026-12-23T18:29:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 2.67,
-          "kp": "3M"
-        },
-        {
-          "time_tag": "2026-12-23T18:30:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-23T18:31:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-23T18:32:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-23T18:33:00+00:00",
-          "kp_index": 2.0,
-          "estimated_kp": 2.33,
-          "kp": "2P"
-        },
-        {
-          "time_tag": "2026-12-23T18:34:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 2.67,
-          "kp": "3M"
-        },
-        {
-          "time_tag": "2026-12-23T18:35:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 2.67,
-          "kp": "3M"
-        },
-        {
-          "time_tag": "2026-12-23T18:36:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 2.67,
-          "kp": "3M"
-        },
-        {
-          "time_tag": "2026-12-23T18:37:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 2.67,
-          "kp": "3M"
-        },
-        {
-          "time_tag": "2026-12-23T18:38:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 2.67,
-          "kp": "3M"
-        },
-        {
-          "time_tag": "2026-12-23T18:39:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 2.67,
-          "kp": "3M"
-        },
-        {
-          "time_tag": "2026-12-23T18:40:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 2.67,
-          "kp": "3M"
-        },
-        {
-          "time_tag": "2026-12-23T18:41:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 2.67,
-          "kp": "3M"
-        },
-        {
-          "time_tag": "2026-12-23T18:42:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.0,
-          "kp": "3Z"
-        },
-        {
-          "time_tag": "2026-12-23T18:43:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.0,
-          "kp": "3Z"
-        },
-        {
-          "time_tag": "2026-12-23T18:44:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.0,
-          "kp": "3Z"
-        },
-        {
-          "time_tag": "2026-12-23T18:45:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.0,
-          "kp": "3Z"
-        },
-        {
-          "time_tag": "2026-12-23T18:46:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.0,
-          "kp": "3Z"
-        },
-        {
-          "time_tag": "2026-12-23T18:47:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.0,
-          "kp": "3Z"
-        },
-        {
-          "time_tag": "2026-12-23T18:48:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.0,
-          "kp": "3Z"
-        },
-        {
-          "time_tag": "2026-12-23T18:49:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.0,
-          "kp": "3Z"
-        },
-        {
-          "time_tag": "2026-12-23T18:50:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.0,
-          "kp": "3Z"
-        },
-        {
-          "time_tag": "2026-12-23T18:51:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.0,
-          "kp": "3Z"
-        },
-        {
-          "time_tag": "2026-12-23T18:52:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.0,
-          "kp": "3Z"
-        },
-        {
-          "time_tag": "2026-12-23T18:53:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.0,
-          "kp": "3Z"
-        },
-        {
-          "time_tag": "2026-12-23T18:54:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.0,
-          "kp": "3Z"
-        },
-        {
-          "time_tag": "2026-12-23T18:55:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.0,
-          "kp": "3Z"
-        },
-        {
-          "time_tag": "2026-12-23T18:56:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.0,
-          "kp": "3Z"
-        },
-        {
-          "time_tag": "2026-12-23T18:57:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.0,
-          "kp": "3Z"
-        },
-        {
-          "time_tag": "2026-12-23T18:58:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.0,
-          "kp": "3Z"
-        },
-        {
-          "time_tag": "2026-12-23T18:59:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.0,
-          "kp": "3Z"
-        },
-        {
-          "time_tag": "2026-12-23T19:00:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.0,
-          "kp": "3Z"
-        },
-        {
-          "time_tag": "2026-12-23T19:01:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.0,
-          "kp": "3Z"
-        },
-        {
-          "time_tag": "2026-12-23T19:02:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.0,
-          "kp": "3Z"
-        },
-        {
-          "time_tag": "2026-12-23T19:03:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.0,
-          "kp": "3Z"
-        },
-        {
-          "time_tag": "2026-12-23T19:04:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.0,
-          "kp": "3Z"
-        },
-        {
-          "time_tag": "2026-12-23T19:05:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.0,
-          "kp": "3Z"
-        },
-        {
-          "time_tag": "2026-12-23T19:06:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.0,
-          "kp": "3Z"
-        },
-        {
-          "time_tag": "2026-12-23T19:07:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.0,
-          "kp": "3Z"
-        },
-        {
-          "time_tag": "2026-12-23T19:08:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.0,
-          "kp": "3Z"
-        },
-        {
-          "time_tag": "2026-12-23T19:09:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.33,
-          "kp": "3P"
-        },
-        {
-          "time_tag": "2026-12-23T19:10:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.0,
-          "kp": "3Z"
-        },
-        {
-          "time_tag": "2026-12-23T19:11:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.0,
-          "kp": "3Z"
-        },
-        {
-          "time_tag": "2026-12-23T19:12:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.0,
-          "kp": "3Z"
-        },
-        {
-          "time_tag": "2026-12-23T19:13:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.0,
-          "kp": "3Z"
-        },
-        {
-          "time_tag": "2026-12-23T19:14:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.0,
-          "kp": "3Z"
-        },
-        {
-          "time_tag": "2026-12-23T19:15:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.0,
-          "kp": "3Z"
-        },
-        {
-          "time_tag": "2026-12-23T19:16:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.33,
-          "kp": "3P"
-        },
-        {
-          "time_tag": "2026-12-23T19:17:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.0,
-          "kp": "3Z"
-        },
-        {
-          "time_tag": "2026-12-23T19:18:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.33,
-          "kp": "3P"
-        },
-        {
-          "time_tag": "2026-12-23T19:19:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.0,
-          "kp": "3Z"
-        },
-        {
-          "time_tag": "2026-12-23T19:20:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.0,
-          "kp": "3Z"
-        },
-        {
-          "time_tag": "2026-12-23T19:21:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.0,
-          "kp": "3Z"
-        },
-        {
-          "time_tag": "2026-12-23T19:22:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.33,
-          "kp": "3P"
-        },
-        {
-          "time_tag": "2026-12-23T19:23:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.33,
-          "kp": "3P"
-        },
-        {
-          "time_tag": "2026-12-23T19:24:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.33,
-          "kp": "3P"
-        },
-        {
-          "time_tag": "2026-12-23T19:25:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.33,
-          "kp": "3P"
-        },
-        {
-          "time_tag": "2026-12-23T19:26:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.33,
-          "kp": "3P"
-        },
-        {
-          "time_tag": "2026-12-23T19:27:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.33,
-          "kp": "3P"
-        },
-        {
-          "time_tag": "2026-12-23T19:28:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.33,
-          "kp": "3P"
-        },
-        {
-          "time_tag": "2026-12-23T19:29:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.33,
-          "kp": "3P"
-        },
-        {
-          "time_tag": "2026-12-23T19:30:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.33,
-          "kp": "3P"
-        },
-        {
-          "time_tag": "2026-12-23T19:31:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.33,
-          "kp": "3P"
-        },
-        {
-          "time_tag": "2026-12-23T19:32:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.33,
-          "kp": "3P"
-        },
-        {
-          "time_tag": "2026-12-23T19:33:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.33,
-          "kp": "3P"
-        },
-        {
-          "time_tag": "2026-12-23T19:34:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.33,
-          "kp": "3P"
-        },
-        {
-          "time_tag": "2026-12-23T19:35:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.33,
-          "kp": "3P"
-        },
-        {
-          "time_tag": "2026-12-23T19:36:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.33,
-          "kp": "3P"
-        },
-        {
-          "time_tag": "2026-12-23T19:37:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T19:38:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T19:39:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T19:40:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T19:41:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T19:42:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T19:43:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T19:44:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T19:45:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T19:46:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T19:47:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T19:48:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T19:49:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.33,
-          "kp": "3P"
-        },
-        {
-          "time_tag": "2026-12-23T19:50:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T19:51:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.33,
-          "kp": "3P"
-        },
-        {
-          "time_tag": "2026-12-23T19:52:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.33,
-          "kp": "3P"
-        },
-        {
-          "time_tag": "2026-12-23T19:53:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.33,
-          "kp": "3P"
-        },
-        {
-          "time_tag": "2026-12-23T19:54:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T19:55:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T19:56:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T19:57:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T19:58:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T19:59:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T20:00:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.33,
-          "kp": "3P"
-        },
-        {
-          "time_tag": "2026-12-23T20:01:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.33,
-          "kp": "3P"
-        },
-        {
-          "time_tag": "2026-12-23T20:02:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.33,
-          "kp": "3P"
-        },
-        {
-          "time_tag": "2026-12-23T20:03:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T20:04:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T20:05:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T20:06:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T20:07:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T20:08:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T20:09:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T20:10:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T20:11:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T20:12:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.33,
-          "kp": "3P"
-        },
-        {
-          "time_tag": "2026-12-23T20:13:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T20:14:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T20:15:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T20:16:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T20:17:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T20:18:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T20:19:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T20:20:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T20:21:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T20:22:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T20:23:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T20:24:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T20:25:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T20:26:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.33,
-          "kp": "3P"
-        },
-        {
-          "time_tag": "2026-12-23T20:27:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.33,
-          "kp": "3P"
-        },
-        {
-          "time_tag": "2026-12-23T20:28:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T20:29:00+00:00",
-          "kp_index": 3.0,
-          "estimated_kp": 3.33,
-          "kp": "3P"
-        },
-        {
-          "time_tag": "2026-12-23T20:30:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T20:31:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T20:32:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T20:33:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T20:34:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T20:35:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T20:36:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T20:37:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T20:38:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T20:39:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T20:40:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T20:41:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T20:42:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T20:43:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T20:44:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T20:45:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T20:46:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T20:47:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T20:48:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T20:49:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T20:50:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T20:51:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T20:52:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T20:53:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T20:54:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T20:55:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T20:56:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T20:57:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T20:58:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T20:59:00+00:00",
-          "kp_index": 4.0,
-          "estimated_kp": 3.67,
-          "kp": "4M"
-        },
-        {
-          "time_tag": "2026-12-23T21:00:00+00:00",
-          "kp_index": 0.0,
-          "estimated_kp": 0.0,
-          "kp": "0Z"
-        },
-        {
-          "time_tag": "2026-12-23T21:01:00+00:00",
-          "kp_index": 0.0,
-          "estimated_kp": 0.0,
-          "kp": "0Z"
-        },
-        {
-          "time_tag": "2026-12-23T21:02:00+00:00",
-          "kp_index": 0.0,
-          "estimated_kp": 0.0,
-          "kp": "0Z"
-        },
-        {
-          "time_tag": "2026-12-23T21:03:00+00:00",
-          "kp_index": 0.0,
-          "estimated_kp": 0.0,
-          "kp": "0Z"
-        },
-        {
-          "time_tag": "2026-12-23T21:04:00+00:00",
-          "kp_index": 0.0,
-          "estimated_kp": 0.0,
-          "kp": "0Z"
-        },
-        {
-          "time_tag": "2026-12-23T21:05:00+00:00",
-          "kp_index": 0.0,
-          "estimated_kp": 0.33,
-          "kp": "0P"
-        },
-        {
-          "time_tag": "2026-12-23T21:06:00+00:00",
-          "kp_index": 0.0,
-          "estimated_kp": 0.33,
-          "kp": "0P"
-        },
-        {
-          "time_tag": "2026-12-23T21:07:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 0.67,
-          "kp": "1M"
-        },
-        {
-          "time_tag": "2026-12-23T21:08:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 0.67,
-          "kp": "1M"
-        },
-        {
-          "time_tag": "2026-12-23T21:09:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 0.67,
-          "kp": "1M"
-        },
-        {
-          "time_tag": "2026-12-23T21:10:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 0.67,
-          "kp": "1M"
-        },
-        {
-          "time_tag": "2026-12-23T21:11:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 0.67,
-          "kp": "1M"
-        },
-        {
-          "time_tag": "2026-12-23T21:12:00+00:00",
-          "kp_index": 1.0,
-          "estimated_kp": 1.0,
-          "kp": "1Z"
-        },
         {
           "time_tag": "2026-12-23T21:13:00+00:00",
           "kp_index": 1.0,
@@ -8047,33 +6133,1959 @@
         },
         {
           "time_tag": "2026-12-24T15:47:00+00:00",
+          "kp_index": 3.0,
+          "estimated_kp": 3.33,
+          "kp": "3P"
+        },
+        {
+          "time_tag": "2026-12-24T15:48:00+00:00",
+          "kp_index": 3.0,
+          "estimated_kp": 3.33,
+          "kp": "3P"
+        },
+        {
+          "time_tag": "2026-12-24T15:49:00+00:00",
+          "kp_index": 3.0,
+          "estimated_kp": 3.33,
+          "kp": "3P"
+        },
+        {
+          "time_tag": "2026-12-24T15:50:00+00:00",
+          "kp_index": 3.0,
+          "estimated_kp": 3.33,
+          "kp": "3P"
+        },
+        {
+          "time_tag": "2026-12-24T15:51:00+00:00",
+          "kp_index": 3.0,
+          "estimated_kp": 3.33,
+          "kp": "3P"
+        },
+        {
+          "time_tag": "2026-12-24T15:52:00+00:00",
+          "kp_index": 3.0,
+          "estimated_kp": 3.33,
+          "kp": "3P"
+        },
+        {
+          "time_tag": "2026-12-24T15:53:00+00:00",
+          "kp_index": 3.0,
+          "estimated_kp": 3.33,
+          "kp": "3P"
+        },
+        {
+          "time_tag": "2026-12-24T15:54:00+00:00",
+          "kp_index": 3.0,
+          "estimated_kp": 3.33,
+          "kp": "3P"
+        },
+        {
+          "time_tag": "2026-12-24T15:55:00+00:00",
+          "kp_index": 3.0,
+          "estimated_kp": 3.33,
+          "kp": "3P"
+        },
+        {
+          "time_tag": "2026-12-24T15:56:00+00:00",
+          "kp_index": 3.0,
+          "estimated_kp": 3.33,
+          "kp": "3P"
+        },
+        {
+          "time_tag": "2026-12-24T15:57:00+00:00",
+          "kp_index": 3.0,
+          "estimated_kp": 3.33,
+          "kp": "3P"
+        },
+        {
+          "time_tag": "2026-12-24T15:58:00+00:00",
+          "kp_index": 3.0,
+          "estimated_kp": 3.33,
+          "kp": "3P"
+        },
+        {
+          "time_tag": "2026-12-24T15:59:00+00:00",
+          "kp_index": 3.0,
+          "estimated_kp": 3.33,
+          "kp": "3P"
+        },
+        {
+          "time_tag": "2026-12-24T16:00:00+00:00",
+          "kp_index": 3.0,
+          "estimated_kp": 3.33,
+          "kp": "3P"
+        },
+        {
+          "time_tag": "2026-12-24T16:01:00+00:00",
+          "kp_index": 3.0,
+          "estimated_kp": 3.33,
+          "kp": "3P"
+        },
+        {
+          "time_tag": "2026-12-24T16:02:00+00:00",
+          "kp_index": 3.0,
+          "estimated_kp": 3.33,
+          "kp": "3P"
+        },
+        {
+          "time_tag": "2026-12-24T16:03:00+00:00",
+          "kp_index": 3.0,
+          "estimated_kp": 3.33,
+          "kp": "3P"
+        },
+        {
+          "time_tag": "2026-12-24T16:04:00+00:00",
+          "kp_index": 3.0,
+          "estimated_kp": 3.33,
+          "kp": "3P"
+        },
+        {
+          "time_tag": "2026-12-24T16:05:00+00:00",
+          "kp_index": 3.0,
+          "estimated_kp": 3.33,
+          "kp": "3P"
+        },
+        {
+          "time_tag": "2026-12-24T16:06:00+00:00",
+          "kp_index": 3.0,
+          "estimated_kp": 3.33,
+          "kp": "3P"
+        },
+        {
+          "time_tag": "2026-12-24T16:07:00+00:00",
+          "kp_index": 3.0,
+          "estimated_kp": 3.33,
+          "kp": "3P"
+        },
+        {
+          "time_tag": "2026-12-24T16:08:00+00:00",
+          "kp_index": 3.0,
+          "estimated_kp": 3.33,
+          "kp": "3P"
+        },
+        {
+          "time_tag": "2026-12-24T16:09:00+00:00",
+          "kp_index": 3.0,
+          "estimated_kp": 3.33,
+          "kp": "3P"
+        },
+        {
+          "time_tag": "2026-12-24T16:10:00+00:00",
+          "kp_index": 3.0,
+          "estimated_kp": 3.33,
+          "kp": "3P"
+        },
+        {
+          "time_tag": "2026-12-24T16:11:00+00:00",
+          "kp_index": 3.0,
+          "estimated_kp": 3.33,
+          "kp": "3P"
+        },
+        {
+          "time_tag": "2026-12-24T16:12:00+00:00",
+          "kp_index": 3.0,
+          "estimated_kp": 3.33,
+          "kp": "3P"
+        },
+        {
+          "time_tag": "2026-12-24T16:13:00+00:00",
+          "kp_index": 3.0,
+          "estimated_kp": 3.33,
+          "kp": "3P"
+        },
+        {
+          "time_tag": "2026-12-24T16:14:00+00:00",
+          "kp_index": 3.0,
+          "estimated_kp": 3.33,
+          "kp": "3P"
+        },
+        {
+          "time_tag": "2026-12-24T16:15:00+00:00",
+          "kp_index": 3.0,
+          "estimated_kp": 3.33,
+          "kp": "3P"
+        },
+        {
+          "time_tag": "2026-12-24T16:16:00+00:00",
+          "kp_index": 3.0,
+          "estimated_kp": 3.33,
+          "kp": "3P"
+        },
+        {
+          "time_tag": "2026-12-24T16:17:00+00:00",
+          "kp_index": 3.0,
+          "estimated_kp": 3.33,
+          "kp": "3P"
+        },
+        {
+          "time_tag": "2026-12-24T16:18:00+00:00",
+          "kp_index": 3.0,
+          "estimated_kp": 3.33,
+          "kp": "3P"
+        },
+        {
+          "time_tag": "2026-12-24T16:19:00+00:00",
           "kp_index": 4.0,
           "estimated_kp": 3.67,
           "kp": "4M"
         },
         {
-          "time_tag": "2026-12-24T15:48:00+00:00",
+          "time_tag": "2026-12-24T16:20:00+00:00",
           "kp_index": 4.0,
           "estimated_kp": 3.67,
           "kp": "4M"
+        },
+        {
+          "time_tag": "2026-12-24T16:21:00+00:00",
+          "kp_index": 4.0,
+          "estimated_kp": 3.67,
+          "kp": "4M"
+        },
+        {
+          "time_tag": "2026-12-24T16:22:00+00:00",
+          "kp_index": 4.0,
+          "estimated_kp": 3.67,
+          "kp": "4M"
+        },
+        {
+          "time_tag": "2026-12-24T16:23:00+00:00",
+          "kp_index": 4.0,
+          "estimated_kp": 3.67,
+          "kp": "4M"
+        },
+        {
+          "time_tag": "2026-12-24T16:24:00+00:00",
+          "kp_index": 4.0,
+          "estimated_kp": 3.67,
+          "kp": "4M"
+        },
+        {
+          "time_tag": "2026-12-24T16:25:00+00:00",
+          "kp_index": 4.0,
+          "estimated_kp": 3.67,
+          "kp": "4M"
+        },
+        {
+          "time_tag": "2026-12-24T16:26:00+00:00",
+          "kp_index": 4.0,
+          "estimated_kp": 3.67,
+          "kp": "4M"
+        },
+        {
+          "time_tag": "2026-12-24T16:27:00+00:00",
+          "kp_index": 4.0,
+          "estimated_kp": 3.67,
+          "kp": "4M"
+        },
+        {
+          "time_tag": "2026-12-24T16:28:00+00:00",
+          "kp_index": 4.0,
+          "estimated_kp": 3.67,
+          "kp": "4M"
+        },
+        {
+          "time_tag": "2026-12-24T16:29:00+00:00",
+          "kp_index": 4.0,
+          "estimated_kp": 3.67,
+          "kp": "4M"
+        },
+        {
+          "time_tag": "2026-12-24T16:30:00+00:00",
+          "kp_index": 4.0,
+          "estimated_kp": 3.67,
+          "kp": "4M"
+        },
+        {
+          "time_tag": "2026-12-24T16:31:00+00:00",
+          "kp_index": 4.0,
+          "estimated_kp": 3.67,
+          "kp": "4M"
+        },
+        {
+          "time_tag": "2026-12-24T16:32:00+00:00",
+          "kp_index": 4.0,
+          "estimated_kp": 3.67,
+          "kp": "4M"
+        },
+        {
+          "time_tag": "2026-12-24T16:33:00+00:00",
+          "kp_index": 4.0,
+          "estimated_kp": 3.67,
+          "kp": "4M"
+        },
+        {
+          "time_tag": "2026-12-24T16:34:00+00:00",
+          "kp_index": 4.0,
+          "estimated_kp": 3.67,
+          "kp": "4M"
+        },
+        {
+          "time_tag": "2026-12-24T16:35:00+00:00",
+          "kp_index": 4.0,
+          "estimated_kp": 3.67,
+          "kp": "4M"
+        },
+        {
+          "time_tag": "2026-12-24T16:36:00+00:00",
+          "kp_index": 4.0,
+          "estimated_kp": 3.67,
+          "kp": "4M"
+        },
+        {
+          "time_tag": "2026-12-24T16:37:00+00:00",
+          "kp_index": 4.0,
+          "estimated_kp": 3.67,
+          "kp": "4M"
+        },
+        {
+          "time_tag": "2026-12-24T16:38:00+00:00",
+          "kp_index": 4.0,
+          "estimated_kp": 3.67,
+          "kp": "4M"
+        },
+        {
+          "time_tag": "2026-12-24T16:39:00+00:00",
+          "kp_index": 4.0,
+          "estimated_kp": 3.67,
+          "kp": "4M"
+        },
+        {
+          "time_tag": "2026-12-24T16:40:00+00:00",
+          "kp_index": 4.0,
+          "estimated_kp": 3.67,
+          "kp": "4M"
+        },
+        {
+          "time_tag": "2026-12-24T16:41:00+00:00",
+          "kp_index": 4.0,
+          "estimated_kp": 3.67,
+          "kp": "4M"
+        },
+        {
+          "time_tag": "2026-12-24T16:42:00+00:00",
+          "kp_index": 4.0,
+          "estimated_kp": 3.67,
+          "kp": "4M"
+        },
+        {
+          "time_tag": "2026-12-24T16:43:00+00:00",
+          "kp_index": 4.0,
+          "estimated_kp": 3.67,
+          "kp": "4M"
+        },
+        {
+          "time_tag": "2026-12-24T16:44:00+00:00",
+          "kp_index": 4.0,
+          "estimated_kp": 3.67,
+          "kp": "4M"
+        },
+        {
+          "time_tag": "2026-12-24T16:45:00+00:00",
+          "kp_index": 4.0,
+          "estimated_kp": 3.67,
+          "kp": "4M"
+        },
+        {
+          "time_tag": "2026-12-24T16:46:00+00:00",
+          "kp_index": 4.0,
+          "estimated_kp": 3.67,
+          "kp": "4M"
+        },
+        {
+          "time_tag": "2026-12-24T16:47:00+00:00",
+          "kp_index": 4.0,
+          "estimated_kp": 3.67,
+          "kp": "4M"
+        },
+        {
+          "time_tag": "2026-12-24T16:48:00+00:00",
+          "kp_index": 4.0,
+          "estimated_kp": 3.67,
+          "kp": "4M"
+        },
+        {
+          "time_tag": "2026-12-24T16:49:00+00:00",
+          "kp_index": 4.0,
+          "estimated_kp": 3.67,
+          "kp": "4M"
+        },
+        {
+          "time_tag": "2026-12-24T16:50:00+00:00",
+          "kp_index": 4.0,
+          "estimated_kp": 3.67,
+          "kp": "4M"
+        },
+        {
+          "time_tag": "2026-12-24T16:51:00+00:00",
+          "kp_index": 4.0,
+          "estimated_kp": 3.67,
+          "kp": "4M"
+        },
+        {
+          "time_tag": "2026-12-24T16:52:00+00:00",
+          "kp_index": 4.0,
+          "estimated_kp": 3.67,
+          "kp": "4M"
+        },
+        {
+          "time_tag": "2026-12-24T16:53:00+00:00",
+          "kp_index": 4.0,
+          "estimated_kp": 3.67,
+          "kp": "4M"
+        },
+        {
+          "time_tag": "2026-12-24T16:54:00+00:00",
+          "kp_index": 4.0,
+          "estimated_kp": 3.67,
+          "kp": "4M"
+        },
+        {
+          "time_tag": "2026-12-24T16:55:00+00:00",
+          "kp_index": 4.0,
+          "estimated_kp": 3.67,
+          "kp": "4M"
+        },
+        {
+          "time_tag": "2026-12-24T16:56:00+00:00",
+          "kp_index": 4.0,
+          "estimated_kp": 3.67,
+          "kp": "4M"
+        },
+        {
+          "time_tag": "2026-12-24T16:57:00+00:00",
+          "kp_index": 4.0,
+          "estimated_kp": 3.67,
+          "kp": "4M"
+        },
+        {
+          "time_tag": "2026-12-24T16:58:00+00:00",
+          "kp_index": 4.0,
+          "estimated_kp": 3.67,
+          "kp": "4M"
+        },
+        {
+          "time_tag": "2026-12-24T16:59:00+00:00",
+          "kp_index": 4.0,
+          "estimated_kp": 3.67,
+          "kp": "4M"
+        },
+        {
+          "time_tag": "2026-12-24T17:00:00+00:00",
+          "kp_index": 4.0,
+          "estimated_kp": 4.0,
+          "kp": "4Z"
+        },
+        {
+          "time_tag": "2026-12-24T17:01:00+00:00",
+          "kp_index": 4.0,
+          "estimated_kp": 4.0,
+          "kp": "4Z"
+        },
+        {
+          "time_tag": "2026-12-24T17:02:00+00:00",
+          "kp_index": 4.0,
+          "estimated_kp": 4.0,
+          "kp": "4Z"
+        },
+        {
+          "time_tag": "2026-12-24T17:03:00+00:00",
+          "kp_index": 4.0,
+          "estimated_kp": 4.0,
+          "kp": "4Z"
+        },
+        {
+          "time_tag": "2026-12-24T17:04:00+00:00",
+          "kp_index": 4.0,
+          "estimated_kp": 4.0,
+          "kp": "4Z"
+        },
+        {
+          "time_tag": "2026-12-24T17:05:00+00:00",
+          "kp_index": 4.0,
+          "estimated_kp": 4.0,
+          "kp": "4Z"
+        },
+        {
+          "time_tag": "2026-12-24T17:06:00+00:00",
+          "kp_index": 4.0,
+          "estimated_kp": 4.0,
+          "kp": "4Z"
+        },
+        {
+          "time_tag": "2026-12-24T17:07:00+00:00",
+          "kp_index": 4.0,
+          "estimated_kp": 4.0,
+          "kp": "4Z"
+        },
+        {
+          "time_tag": "2026-12-24T17:08:00+00:00",
+          "kp_index": 4.0,
+          "estimated_kp": 4.0,
+          "kp": "4Z"
+        },
+        {
+          "time_tag": "2026-12-24T17:09:00+00:00",
+          "kp_index": 4.0,
+          "estimated_kp": 4.33,
+          "kp": "4P"
+        },
+        {
+          "time_tag": "2026-12-24T17:10:00+00:00",
+          "kp_index": 4.0,
+          "estimated_kp": 4.33,
+          "kp": "4P"
+        },
+        {
+          "time_tag": "2026-12-24T17:11:00+00:00",
+          "kp_index": 4.0,
+          "estimated_kp": 4.33,
+          "kp": "4P"
+        },
+        {
+          "time_tag": "2026-12-24T17:12:00+00:00",
+          "kp_index": 4.0,
+          "estimated_kp": 4.33,
+          "kp": "4P"
+        },
+        {
+          "time_tag": "2026-12-24T17:13:00+00:00",
+          "kp_index": 4.0,
+          "estimated_kp": 4.33,
+          "kp": "4P"
+        },
+        {
+          "time_tag": "2026-12-24T17:14:00+00:00",
+          "kp_index": 4.0,
+          "estimated_kp": 4.33,
+          "kp": "4P"
+        },
+        {
+          "time_tag": "2026-12-24T17:15:00+00:00",
+          "kp_index": 4.0,
+          "estimated_kp": 4.33,
+          "kp": "4P"
+        },
+        {
+          "time_tag": "2026-12-24T17:16:00+00:00",
+          "kp_index": 4.0,
+          "estimated_kp": 4.33,
+          "kp": "4P"
+        },
+        {
+          "time_tag": "2026-12-24T17:17:00+00:00",
+          "kp_index": 4.0,
+          "estimated_kp": 4.33,
+          "kp": "4P"
+        },
+        {
+          "time_tag": "2026-12-24T17:18:00+00:00",
+          "kp_index": 4.0,
+          "estimated_kp": 4.33,
+          "kp": "4P"
+        },
+        {
+          "time_tag": "2026-12-24T17:19:00+00:00",
+          "kp_index": 4.0,
+          "estimated_kp": 4.33,
+          "kp": "4P"
+        },
+        {
+          "time_tag": "2026-12-24T17:20:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 4.67,
+          "kp": "5M"
+        },
+        {
+          "time_tag": "2026-12-24T17:21:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 4.67,
+          "kp": "5M"
+        },
+        {
+          "time_tag": "2026-12-24T17:22:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 4.67,
+          "kp": "5M"
+        },
+        {
+          "time_tag": "2026-12-24T17:23:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.0,
+          "kp": "5Z"
+        },
+        {
+          "time_tag": "2026-12-24T17:24:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.0,
+          "kp": "5Z"
+        },
+        {
+          "time_tag": "2026-12-24T17:25:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.0,
+          "kp": "5Z"
+        },
+        {
+          "time_tag": "2026-12-24T17:26:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.0,
+          "kp": "5Z"
+        },
+        {
+          "time_tag": "2026-12-24T17:27:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.0,
+          "kp": "5Z"
+        },
+        {
+          "time_tag": "2026-12-24T17:28:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.0,
+          "kp": "5Z"
+        },
+        {
+          "time_tag": "2026-12-24T17:29:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.0,
+          "kp": "5Z"
+        },
+        {
+          "time_tag": "2026-12-24T17:30:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.0,
+          "kp": "5Z"
+        },
+        {
+          "time_tag": "2026-12-24T17:31:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.0,
+          "kp": "5Z"
+        },
+        {
+          "time_tag": "2026-12-24T17:32:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T17:33:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T17:34:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T17:35:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T17:36:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T17:37:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T17:38:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T17:39:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T17:40:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T17:41:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T17:42:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T17:43:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T17:44:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T17:45:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T17:46:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T17:47:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T17:48:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T17:49:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T17:50:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T17:51:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T17:52:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T17:53:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T17:54:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T17:55:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T17:56:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T17:57:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T17:58:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T17:59:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T18:00:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-24T18:01:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-24T18:02:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-24T18:03:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.0,
+          "kp": "1Z"
+        },
+        {
+          "time_tag": "2026-12-24T18:04:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.33,
+          "kp": "1P"
+        },
+        {
+          "time_tag": "2026-12-24T18:05:00+00:00",
+          "kp_index": 2.0,
+          "estimated_kp": 2.0,
+          "kp": "2Z"
+        },
+        {
+          "time_tag": "2026-12-24T18:06:00+00:00",
+          "kp_index": 2.0,
+          "estimated_kp": 2.33,
+          "kp": "2P"
+        },
+        {
+          "time_tag": "2026-12-24T18:07:00+00:00",
+          "kp_index": 3.0,
+          "estimated_kp": 2.67,
+          "kp": "3M"
+        },
+        {
+          "time_tag": "2026-12-24T18:08:00+00:00",
+          "kp_index": 3.0,
+          "estimated_kp": 2.67,
+          "kp": "3M"
+        },
+        {
+          "time_tag": "2026-12-24T18:09:00+00:00",
+          "kp_index": 3.0,
+          "estimated_kp": 2.67,
+          "kp": "3M"
+        },
+        {
+          "time_tag": "2026-12-24T18:10:00+00:00",
+          "kp_index": 3.0,
+          "estimated_kp": 2.67,
+          "kp": "3M"
+        },
+        {
+          "time_tag": "2026-12-24T18:11:00+00:00",
+          "kp_index": 3.0,
+          "estimated_kp": 3.0,
+          "kp": "3Z"
+        },
+        {
+          "time_tag": "2026-12-24T18:12:00+00:00",
+          "kp_index": 3.0,
+          "estimated_kp": 3.0,
+          "kp": "3Z"
+        },
+        {
+          "time_tag": "2026-12-24T18:13:00+00:00",
+          "kp_index": 3.0,
+          "estimated_kp": 3.0,
+          "kp": "3Z"
+        },
+        {
+          "time_tag": "2026-12-24T18:14:00+00:00",
+          "kp_index": 3.0,
+          "estimated_kp": 3.0,
+          "kp": "3Z"
+        },
+        {
+          "time_tag": "2026-12-24T18:15:00+00:00",
+          "kp_index": 3.0,
+          "estimated_kp": 3.0,
+          "kp": "3Z"
+        },
+        {
+          "time_tag": "2026-12-24T18:16:00+00:00",
+          "kp_index": 3.0,
+          "estimated_kp": 3.0,
+          "kp": "3Z"
+        },
+        {
+          "time_tag": "2026-12-24T18:17:00+00:00",
+          "kp_index": 3.0,
+          "estimated_kp": 3.0,
+          "kp": "3Z"
+        },
+        {
+          "time_tag": "2026-12-24T18:18:00+00:00",
+          "kp_index": 3.0,
+          "estimated_kp": 3.0,
+          "kp": "3Z"
+        },
+        {
+          "time_tag": "2026-12-24T18:19:00+00:00",
+          "kp_index": 3.0,
+          "estimated_kp": 3.0,
+          "kp": "3Z"
+        },
+        {
+          "time_tag": "2026-12-24T18:20:00+00:00",
+          "kp_index": 3.0,
+          "estimated_kp": 3.33,
+          "kp": "3P"
+        },
+        {
+          "time_tag": "2026-12-24T18:21:00+00:00",
+          "kp_index": 3.0,
+          "estimated_kp": 3.33,
+          "kp": "3P"
+        },
+        {
+          "time_tag": "2026-12-24T18:22:00+00:00",
+          "kp_index": 4.0,
+          "estimated_kp": 3.67,
+          "kp": "4M"
+        },
+        {
+          "time_tag": "2026-12-24T18:23:00+00:00",
+          "kp_index": 4.0,
+          "estimated_kp": 4.0,
+          "kp": "4Z"
+        },
+        {
+          "time_tag": "2026-12-24T18:24:00+00:00",
+          "kp_index": 4.0,
+          "estimated_kp": 4.0,
+          "kp": "4Z"
+        },
+        {
+          "time_tag": "2026-12-24T18:25:00+00:00",
+          "kp_index": 4.0,
+          "estimated_kp": 4.0,
+          "kp": "4Z"
+        },
+        {
+          "time_tag": "2026-12-24T18:26:00+00:00",
+          "kp_index": 4.0,
+          "estimated_kp": 4.0,
+          "kp": "4Z"
+        },
+        {
+          "time_tag": "2026-12-24T18:27:00+00:00",
+          "kp_index": 4.0,
+          "estimated_kp": 4.0,
+          "kp": "4Z"
+        },
+        {
+          "time_tag": "2026-12-24T18:28:00+00:00",
+          "kp_index": 4.0,
+          "estimated_kp": 4.33,
+          "kp": "4P"
+        },
+        {
+          "time_tag": "2026-12-24T18:29:00+00:00",
+          "kp_index": 4.0,
+          "estimated_kp": 4.33,
+          "kp": "4P"
+        },
+        {
+          "time_tag": "2026-12-24T18:30:00+00:00",
+          "kp_index": 4.0,
+          "estimated_kp": 4.33,
+          "kp": "4P"
+        },
+        {
+          "time_tag": "2026-12-24T18:31:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 4.67,
+          "kp": "5M"
+        },
+        {
+          "time_tag": "2026-12-24T18:32:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 4.67,
+          "kp": "5M"
+        },
+        {
+          "time_tag": "2026-12-24T18:33:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.0,
+          "kp": "5Z"
+        },
+        {
+          "time_tag": "2026-12-24T18:34:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.0,
+          "kp": "5Z"
+        },
+        {
+          "time_tag": "2026-12-24T18:35:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.0,
+          "kp": "5Z"
+        },
+        {
+          "time_tag": "2026-12-24T18:36:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.0,
+          "kp": "5Z"
+        },
+        {
+          "time_tag": "2026-12-24T18:37:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.0,
+          "kp": "5Z"
+        },
+        {
+          "time_tag": "2026-12-24T18:38:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.0,
+          "kp": "5Z"
+        },
+        {
+          "time_tag": "2026-12-24T18:39:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.0,
+          "kp": "5Z"
+        },
+        {
+          "time_tag": "2026-12-24T18:40:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.0,
+          "kp": "5Z"
+        },
+        {
+          "time_tag": "2026-12-24T18:41:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.0,
+          "kp": "5Z"
+        },
+        {
+          "time_tag": "2026-12-24T18:42:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.0,
+          "kp": "5Z"
+        },
+        {
+          "time_tag": "2026-12-24T18:43:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.0,
+          "kp": "5Z"
+        },
+        {
+          "time_tag": "2026-12-24T18:44:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.0,
+          "kp": "5Z"
+        },
+        {
+          "time_tag": "2026-12-24T18:45:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.0,
+          "kp": "5Z"
+        },
+        {
+          "time_tag": "2026-12-24T18:46:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.0,
+          "kp": "5Z"
+        },
+        {
+          "time_tag": "2026-12-24T18:47:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.0,
+          "kp": "5Z"
+        },
+        {
+          "time_tag": "2026-12-24T18:48:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.0,
+          "kp": "5Z"
+        },
+        {
+          "time_tag": "2026-12-24T18:49:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.0,
+          "kp": "5Z"
+        },
+        {
+          "time_tag": "2026-12-24T18:50:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.0,
+          "kp": "5Z"
+        },
+        {
+          "time_tag": "2026-12-24T18:51:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.0,
+          "kp": "5Z"
+        },
+        {
+          "time_tag": "2026-12-24T18:52:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.0,
+          "kp": "5Z"
+        },
+        {
+          "time_tag": "2026-12-24T18:53:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.0,
+          "kp": "5Z"
+        },
+        {
+          "time_tag": "2026-12-24T18:54:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.0,
+          "kp": "5Z"
+        },
+        {
+          "time_tag": "2026-12-24T18:55:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.0,
+          "kp": "5Z"
+        },
+        {
+          "time_tag": "2026-12-24T18:56:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T18:57:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T18:58:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T18:59:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.0,
+          "kp": "5Z"
+        },
+        {
+          "time_tag": "2026-12-24T19:00:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T19:01:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T19:02:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.0,
+          "kp": "5Z"
+        },
+        {
+          "time_tag": "2026-12-24T19:03:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.0,
+          "kp": "5Z"
+        },
+        {
+          "time_tag": "2026-12-24T19:04:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.0,
+          "kp": "5Z"
+        },
+        {
+          "time_tag": "2026-12-24T19:05:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.0,
+          "kp": "5Z"
+        },
+        {
+          "time_tag": "2026-12-24T19:06:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T19:07:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.0,
+          "kp": "5Z"
+        },
+        {
+          "time_tag": "2026-12-24T19:08:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.0,
+          "kp": "5Z"
+        },
+        {
+          "time_tag": "2026-12-24T19:09:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T19:10:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.0,
+          "kp": "5Z"
+        },
+        {
+          "time_tag": "2026-12-24T19:11:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.0,
+          "kp": "5Z"
+        },
+        {
+          "time_tag": "2026-12-24T19:12:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T19:13:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T19:14:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T19:15:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T19:16:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T19:17:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T19:18:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T19:19:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T19:20:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T19:21:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T19:22:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T19:23:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T19:24:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T19:25:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T19:26:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T19:27:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T19:28:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T19:29:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T19:30:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T19:31:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T19:32:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T19:33:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T19:34:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T19:35:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T19:36:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T19:37:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T19:38:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T19:39:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T19:40:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T19:41:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T19:42:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T19:43:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T19:44:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T19:45:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T19:46:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T19:47:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T19:48:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T19:49:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T19:50:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T19:51:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T19:52:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T19:53:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T19:54:00+00:00",
+          "kp_index": 6.0,
+          "estimated_kp": 5.67,
+          "kp": "6M"
+        },
+        {
+          "time_tag": "2026-12-24T19:55:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T19:56:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T19:57:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T19:58:00+00:00",
+          "kp_index": 6.0,
+          "estimated_kp": 5.67,
+          "kp": "6M"
+        },
+        {
+          "time_tag": "2026-12-24T19:59:00+00:00",
+          "kp_index": 6.0,
+          "estimated_kp": 5.67,
+          "kp": "6M"
+        },
+        {
+          "time_tag": "2026-12-24T20:00:00+00:00",
+          "kp_index": 6.0,
+          "estimated_kp": 5.67,
+          "kp": "6M"
+        },
+        {
+          "time_tag": "2026-12-24T20:01:00+00:00",
+          "kp_index": 6.0,
+          "estimated_kp": 5.67,
+          "kp": "6M"
+        },
+        {
+          "time_tag": "2026-12-24T20:02:00+00:00",
+          "kp_index": 6.0,
+          "estimated_kp": 5.67,
+          "kp": "6M"
+        },
+        {
+          "time_tag": "2026-12-24T20:03:00+00:00",
+          "kp_index": 6.0,
+          "estimated_kp": 5.67,
+          "kp": "6M"
+        },
+        {
+          "time_tag": "2026-12-24T20:04:00+00:00",
+          "kp_index": 6.0,
+          "estimated_kp": 5.67,
+          "kp": "6M"
+        },
+        {
+          "time_tag": "2026-12-24T20:05:00+00:00",
+          "kp_index": 6.0,
+          "estimated_kp": 5.67,
+          "kp": "6M"
+        },
+        {
+          "time_tag": "2026-12-24T20:06:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T20:07:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T20:08:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T20:09:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T20:10:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T20:11:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T20:12:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T20:13:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T20:14:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T20:15:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T20:16:00+00:00",
+          "kp_index": 6.0,
+          "estimated_kp": 5.67,
+          "kp": "6M"
+        },
+        {
+          "time_tag": "2026-12-24T20:17:00+00:00",
+          "kp_index": 6.0,
+          "estimated_kp": 5.67,
+          "kp": "6M"
+        },
+        {
+          "time_tag": "2026-12-24T20:18:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T20:19:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T20:20:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T20:21:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T20:22:00+00:00",
+          "kp_index": 6.0,
+          "estimated_kp": 5.67,
+          "kp": "6M"
+        },
+        {
+          "time_tag": "2026-12-24T20:23:00+00:00",
+          "kp_index": 6.0,
+          "estimated_kp": 5.67,
+          "kp": "6M"
+        },
+        {
+          "time_tag": "2026-12-24T20:24:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T20:25:00+00:00",
+          "kp_index": 6.0,
+          "estimated_kp": 5.67,
+          "kp": "6M"
+        },
+        {
+          "time_tag": "2026-12-24T20:26:00+00:00",
+          "kp_index": 6.0,
+          "estimated_kp": 5.67,
+          "kp": "6M"
+        },
+        {
+          "time_tag": "2026-12-24T20:27:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T20:28:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T20:29:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T20:30:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T20:31:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T20:32:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T20:33:00+00:00",
+          "kp_index": 5.0,
+          "estimated_kp": 5.33,
+          "kp": "5P"
+        },
+        {
+          "time_tag": "2026-12-24T20:34:00+00:00",
+          "kp_index": 6.0,
+          "estimated_kp": 5.67,
+          "kp": "6M"
+        },
+        {
+          "time_tag": "2026-12-24T20:35:00+00:00",
+          "kp_index": 6.0,
+          "estimated_kp": 5.67,
+          "kp": "6M"
+        },
+        {
+          "time_tag": "2026-12-24T20:36:00+00:00",
+          "kp_index": 6.0,
+          "estimated_kp": 5.67,
+          "kp": "6M"
+        },
+        {
+          "time_tag": "2026-12-24T20:37:00+00:00",
+          "kp_index": 6.0,
+          "estimated_kp": 5.67,
+          "kp": "6M"
+        },
+        {
+          "time_tag": "2026-12-24T20:38:00+00:00",
+          "kp_index": 6.0,
+          "estimated_kp": 5.67,
+          "kp": "6M"
+        },
+        {
+          "time_tag": "2026-12-24T20:39:00+00:00",
+          "kp_index": 6.0,
+          "estimated_kp": 5.67,
+          "kp": "6M"
+        },
+        {
+          "time_tag": "2026-12-24T20:40:00+00:00",
+          "kp_index": 6.0,
+          "estimated_kp": 5.67,
+          "kp": "6M"
+        },
+        {
+          "time_tag": "2026-12-24T20:41:00+00:00",
+          "kp_index": 6.0,
+          "estimated_kp": 5.67,
+          "kp": "6M"
+        },
+        {
+          "time_tag": "2026-12-24T20:42:00+00:00",
+          "kp_index": 6.0,
+          "estimated_kp": 5.67,
+          "kp": "6M"
+        },
+        {
+          "time_tag": "2026-12-24T20:43:00+00:00",
+          "kp_index": 6.0,
+          "estimated_kp": 5.67,
+          "kp": "6M"
+        },
+        {
+          "time_tag": "2026-12-24T20:44:00+00:00",
+          "kp_index": 6.0,
+          "estimated_kp": 5.67,
+          "kp": "6M"
+        },
+        {
+          "time_tag": "2026-12-24T20:45:00+00:00",
+          "kp_index": 6.0,
+          "estimated_kp": 5.67,
+          "kp": "6M"
+        },
+        {
+          "time_tag": "2026-12-24T20:46:00+00:00",
+          "kp_index": 6.0,
+          "estimated_kp": 5.67,
+          "kp": "6M"
+        },
+        {
+          "time_tag": "2026-12-24T20:47:00+00:00",
+          "kp_index": 6.0,
+          "estimated_kp": 5.67,
+          "kp": "6M"
+        },
+        {
+          "time_tag": "2026-12-24T20:48:00+00:00",
+          "kp_index": 6.0,
+          "estimated_kp": 5.67,
+          "kp": "6M"
+        },
+        {
+          "time_tag": "2026-12-24T20:49:00+00:00",
+          "kp_index": 6.0,
+          "estimated_kp": 5.67,
+          "kp": "6M"
+        },
+        {
+          "time_tag": "2026-12-24T20:50:00+00:00",
+          "kp_index": 6.0,
+          "estimated_kp": 5.67,
+          "kp": "6M"
+        },
+        {
+          "time_tag": "2026-12-24T20:51:00+00:00",
+          "kp_index": 6.0,
+          "estimated_kp": 5.67,
+          "kp": "6M"
+        },
+        {
+          "time_tag": "2026-12-24T20:52:00+00:00",
+          "kp_index": 6.0,
+          "estimated_kp": 5.67,
+          "kp": "6M"
+        },
+        {
+          "time_tag": "2026-12-24T20:53:00+00:00",
+          "kp_index": 6.0,
+          "estimated_kp": 5.67,
+          "kp": "6M"
+        },
+        {
+          "time_tag": "2026-12-24T20:54:00+00:00",
+          "kp_index": 6.0,
+          "estimated_kp": 5.67,
+          "kp": "6M"
+        },
+        {
+          "time_tag": "2026-12-24T20:55:00+00:00",
+          "kp_index": 6.0,
+          "estimated_kp": 5.67,
+          "kp": "6M"
+        },
+        {
+          "time_tag": "2026-12-24T20:56:00+00:00",
+          "kp_index": 6.0,
+          "estimated_kp": 5.67,
+          "kp": "6M"
+        },
+        {
+          "time_tag": "2026-12-24T20:57:00+00:00",
+          "kp_index": 6.0,
+          "estimated_kp": 5.67,
+          "kp": "6M"
+        },
+        {
+          "time_tag": "2026-12-24T20:58:00+00:00",
+          "kp_index": 6.0,
+          "estimated_kp": 5.67,
+          "kp": "6M"
+        },
+        {
+          "time_tag": "2026-12-24T20:59:00+00:00",
+          "kp_index": 6.0,
+          "estimated_kp": 5.67,
+          "kp": "6M"
+        },
+        {
+          "time_tag": "2026-12-24T21:00:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.0,
+          "kp": "0Z"
+        },
+        {
+          "time_tag": "2026-12-24T21:01:00+00:00",
+          "kp_index": 0.0,
+          "estimated_kp": 0.33,
+          "kp": "0P"
+        },
+        {
+          "time_tag": "2026-12-24T21:02:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 0.67,
+          "kp": "1M"
+        },
+        {
+          "time_tag": "2026-12-24T21:03:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.0,
+          "kp": "1Z"
+        },
+        {
+          "time_tag": "2026-12-24T21:04:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.33,
+          "kp": "1P"
+        },
+        {
+          "time_tag": "2026-12-24T21:05:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.33,
+          "kp": "1P"
+        },
+        {
+          "time_tag": "2026-12-24T21:06:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.0,
+          "kp": "1Z"
+        },
+        {
+          "time_tag": "2026-12-24T21:07:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.33,
+          "kp": "1P"
+        },
+        {
+          "time_tag": "2026-12-24T21:08:00+00:00",
+          "kp_index": 1.0,
+          "estimated_kp": 1.33,
+          "kp": "1P"
+        },
+        {
+          "time_tag": "2026-12-24T21:09:00+00:00",
+          "kp_index": 2.0,
+          "estimated_kp": 2.33,
+          "kp": "2P"
         }
       ],
       "source": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json",
-      "fetched_at": "2026-12-24T15:53:36.555883+00:00",
-      "observed_at": "2026-12-24T15:48:00+00:00",
+      "fetched_at": "2026-12-24T21:12:36.838032+00:00",
+      "observed_at": "2026-12-24T21:09:00+00:00",
       "stale": false,
-      "coverage_hours": 23.9,
+      "coverage_hours": 23.933,
       "gap_count": 2,
-      "window_start": "2026-12-23T15:53:36.555883+00:00",
-      "window_end": "2026-12-24T15:53:36.555883+00:00"
+      "window_start": "2026-12-23T21:12:36.838032+00:00",
+      "window_end": "2026-12-24T21:12:36.838032+00:00"
     },
     "flares": {
       "data": [
         {
-          "time_tag": "2026-12-24T15:50:00+00:00",
+          "time_tag": "2026-12-24T21:09:00+00:00",
           "satellite": 18,
-          "current_class": "B3.9",
-          "current_ratio": 0.02901489564844411,
+          "current_class": "B5.5",
+          "current_ratio": 0.008597695998415643,
           "current_int_xrlong": 0.0018217063043266535,
           "begin_time": "2026-12-24T10:51:00+00:00",
           "begin_class": "B2.6",
@@ -8087,26 +8099,12 @@
         }
       ],
       "source": "https://services.swpc.noaa.gov/json/goes/primary/xray-flares-latest.json",
-      "fetched_at": "2026-12-24T15:53:36.555883+00:00",
+      "fetched_at": "2026-12-24T21:12:36.838032+00:00",
       "observed_at": "2026-12-24T11:08:00+00:00",
       "stale": false
     },
     "flare_history": {
       "data": [
-        {
-          "time_tag": "2026-12-17T19:39:00+00:00",
-          "begin_time": "2026-12-17T19:39:00+00:00",
-          "begin_class": "B1.5",
-          "max_time": "2026-12-17T19:45:00+00:00",
-          "max_class": "B4.4",
-          "max_xrlong": 4.4288157141636475e-07,
-          "max_ratio": null,
-          "max_ratio_time": null,
-          "current_int_xrlong": 0.00016433502605650574,
-          "end_time": "2026-12-17T19:47:00+00:00",
-          "end_class": "B2.3",
-          "satellite": 18
-        },
         {
           "time_tag": "2026-12-17T23:03:00+00:00",
           "begin_time": "2026-12-17T23:03:00+00:00",
@@ -8417,12 +8415,52 @@
         }
       ],
       "source": "https://services.swpc.noaa.gov/json/goes/primary/xray-flares-7-day.json",
-      "fetched_at": "2026-12-24T15:53:36.555883+00:00",
+      "fetched_at": "2026-12-24T21:12:36.838032+00:00",
       "observed_at": "2026-12-24T11:08:00+00:00",
       "stale": false
     },
     "alerts": {
       "data": [
+        {
+          "product_id": "K06A",
+          "issue_datetime": "2026-12-24 20:46:40.557",
+          "message": "Space Weather Message Code: ALTK06\r\nSerial Number: 731\r\nIssue Time: 2026 Dec 24 2046 UTC\r\n\r\nALERT: Geomagnetic K-index of 6 \nThreshold Reached: 2026 Dec 24 2040 UTC\nSynoptic Period: 1800-2100\nActive Warning: YES\nNoaa Scale: G2 - Moderate\nComment: \r\n\r\nNOAA Scale: G2 - Moderate\r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 55 degrees Geomagnetic Latitude.\r\nInduced Currents - Power grid fluctuations can occur. High-latitude power systems may experience voltage alarms.\r\nSpacecraft - Satellite orientation irregularities may occur; increased drag on low Earth-orbit satellites is possible.\r\nRadio - HF (high frequency) radio propagation can fade at higher latitudes.\r\nAurora - Aurora may be seen as low as New York to Wisconsin to Washington state."
+        },
+        {
+          "product_id": "K05A",
+          "issue_datetime": "2026-12-24 18:41:44.833",
+          "message": "Space Weather Message Code: ALTK05\r\nSerial Number: 2070\r\nIssue Time: 2026 Dec 24 1841 UTC\r\n\r\nALERT: Geomagnetic K-index of 5 \nThreshold Reached: 2026 Dec 24 1833 UTC\nSynoptic Period: 1800-2100\nActive Warning: YES\nNoaa Scale: G1 - Minor\nComment: \r\n\r\nNOAA Scale: G1 - Minor\r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 60 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nSpacecraft - Minor impact on satellite operations possible.\r\nAurora - Aurora may be visible at high latitudes, i.e., northern tier of the U.S. such as northern Michigan and Maine."
+        },
+        {
+          "product_id": "EF3A",
+          "issue_datetime": "2026-12-24 18:36:52.813",
+          "message": "Space Weather Message Code: ALTEF3\r\nSerial Number: 3791\r\nIssue Time: 2026 Dec 24 1836 UTC\r\n\r\nALERT: Electron 2MeV Integral Flux exceeded 1,000pfu \nThreshold Reached: 2026 Dec 24 1830 UTC\nStation: GOES-19\nComment: "
+        },
+        {
+          "product_id": "K06W",
+          "issue_datetime": "2026-12-24 17:47:41.247",
+          "message": "Space Weather Message Code: WARK06\r\nSerial Number: 675\r\nIssue Time: 2026 Dec 24 1747 UTC\r\n\r\nWARNING: Geomagnetic K-index of 6 expected \nValid From: 2026 Dec 24 1746 UTC\nValid To: 2026 Dec 24 2359 UTC\nWarning Conditions: Onset\nNoaa Scale: G2 - Moderate\nComment: \r\n\r\nNOAA Scale: G2 - Moderate\r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 55 degrees Geomagnetic Latitude.\r\nInduced Currents - Power grid fluctuations can occur. High-latitude power systems may experience voltage alarms.\r\nSpacecraft - Satellite orientation irregularities may occur; increased drag on low Earth-orbit satellites is possible.\r\nRadio - HF (high frequency) radio propagation can fade at higher latitudes.\r\nAurora - Aurora may be seen as low as New York to Wisconsin to Washington state."
+        },
+        {
+          "product_id": "K05W",
+          "issue_datetime": "2026-12-24 17:46:12.210",
+          "message": "Space Weather Message Code: WARK05\r\nSerial Number: 2281\r\nIssue Time: 2026 Dec 24 1746 UTC\r\n\r\nEXTENDED WARNING: Geomagnetic K-index of 5 expected\nExtension to Serial Number: 2280\nValid From: 2026 Dec 23 1713 UTC\nNow Valid Until: 2026 Dec 24 2359 UTC\nWarning Condition: Persistence\nExtended\r\n\r\nNOAA Scale: G1 - Minor\r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 60 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nSpacecraft - Minor impact on satellite operations possible.\r\nAurora - Aurora may be visible at high latitudes, i.e., northern tier of the U.S. such as northern Michigan and Maine."
+        },
+        {
+          "product_id": "K04W",
+          "issue_datetime": "2026-12-24 17:44:54.803",
+          "message": "Space Weather Message Code: WARK04\r\nSerial Number: 5473\r\nIssue Time: 2026 Dec 24 1744 UTC\r\n\r\nEXTENDED WARNING: Geomagnetic K-index of 4 expected\nExtension to Serial Number: 5472\nValid From: 2026 Dec 23 1332 UTC\nNow Valid Until: 2026 Dec 25 0859 UTC\nWarning Condition: Persistence\nExtended.\r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska."
+        },
+        {
+          "product_id": "A20F",
+          "issue_datetime": "2026-12-24 17:35:16.893",
+          "message": "Space Weather Message Code: WATA20\r\nSerial Number: 1147\r\nIssue Time: 2026 Dec 24 1735 UTC\r\n\r\nWATCH: Geomagnetic Storm Category G1 Predicted \nHighest Storm Level Predicted by Day:\nDec 25:  G1 (Minor)   Dec 26:  None (Below G1)   Dec 27:  None (Below G1)   \nTHIS SUPERSEDES ANY/ALL PRIOR WATCHES IN EFFECT\nComment: \r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 60 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nSpacecraft - Minor impact on satellite operations possible.\r\nAurora - Aurora may be visible at high latitudes, i.e., northern tier of the U.S. such as northern Michigan and Maine."
+        },
+        {
+          "product_id": "K05A",
+          "issue_datetime": "2026-12-24 17:34:19.293",
+          "message": "Space Weather Message Code: ALTK05\r\nSerial Number: 2069\r\nIssue Time: 2026 Dec 24 1734 UTC\r\n\r\nALERT: Geomagnetic K-index of 5 \nThreshold Reached: 2026 Dec 24 1723 UTC\nSynoptic Period: 1500-1800\nActive Warning: YES\nNoaa Scale: G1 - Minor\nComment: \r\n\r\nNOAA Scale: G1 - Minor\r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 60 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nSpacecraft - Minor impact on satellite operations possible.\r\nAurora - Aurora may be visible at high latitudes, i.e., northern tier of the U.S. such as northern Michigan and Maine."
+        },
         {
           "product_id": "K05A",
           "issue_datetime": "2026-12-24 15:11:04.883",
@@ -8457,51 +8495,11 @@
           "product_id": "TIIA",
           "issue_datetime": "2026-12-24 04:59:11.697",
           "message": "Space Weather Message Code: ALTTP2\r\nSerial Number: 1537\r\nIssue Time: 2026 Dec 24 0459 UTC\r\n\r\nALERT: Type II Radio Emission \nBegin Time: 2026 Dec 24 0458 UTC\nEstimate Velocity: 1377 km/s\nComment: "
-        },
-        {
-          "product_id": "K05A",
-          "issue_datetime": "2026-12-24 04:47:20.630",
-          "message": "Space Weather Message Code: ALTK05\r\nSerial Number: 2066\r\nIssue Time: 2026 Dec 24 0447 UTC\r\n\r\nALERT: Geomagnetic K-index of 5 \nThreshold Reached: 2026 Dec 24 0436 UTC\nSynoptic Period: 0300-0600\nActive Warning: YES\nNoaa Scale: G1 - Minor\nComment: \r\n\r\nNOAA Scale: G1 - Minor\r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 60 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nSpacecraft - Minor impact on satellite operations possible.\r\nAurora - Aurora may be visible at high latitudes, i.e., northern tier of the U.S. such as northern Michigan and Maine."
-        },
-        {
-          "product_id": "K05W",
-          "issue_datetime": "2026-12-24 03:54:30.267",
-          "message": "Space Weather Message Code: WARK05\r\nSerial Number: 2280\r\nIssue Time: 2026 Dec 24 0354 UTC\r\n\r\nEXTENDED WARNING: Geomagnetic K-index of 5 expected\nExtension to Serial Number: 2279\nValid From: 2026 Dec 23 1713 UTC\nNow Valid Until: 2026 Dec 24 2359 UTC\nWarning Condition: Persistence\n\r\n\r\nNOAA Scale: G1 - Minor\r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 60 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nSpacecraft - Minor impact on satellite operations possible.\r\nAurora - Aurora may be visible at high latitudes, i.e., northern tier of the U.S. such as northern Michigan and Maine."
-        },
-        {
-          "product_id": "K04W",
-          "issue_datetime": "2026-12-24 03:53:56.747",
-          "message": "Space Weather Message Code: WARK04\r\nSerial Number: 5472\r\nIssue Time: 2026 Dec 24 0353 UTC\r\n\r\nEXTENDED WARNING: Geomagnetic K-index of 4 expected\nExtension to Serial Number: 5471\nValid From: 2026 Dec 23 1332 UTC\nNow Valid Until: 2026 Dec 24 2100 UTC\nWarning Condition: Persistence\n\r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska."
-        },
-        {
-          "product_id": "K05W",
-          "issue_datetime": "2026-12-24 03:29:43.230",
-          "message": "Space Weather Message Code: WARK05\r\nSerial Number: 2279\r\nIssue Time: 2026 Dec 24 0329 UTC\r\n\r\nEXTENDED WARNING: Geomagnetic K-index of 5 expected\nExtension to Serial Number: 2278\nValid From: 2026 Dec 23 1713 UTC\nNow Valid Until: 2026 Dec 24 0900 UTC\nWarning Condition: Persistence\n\r\n\r\nNOAA Scale: G1 - Minor\r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 60 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nSpacecraft - Minor impact on satellite operations possible.\r\nAurora - Aurora may be visible at high latitudes, i.e., northern tier of the U.S. such as northern Michigan and Maine."
-        },
-        {
-          "product_id": "K04W",
-          "issue_datetime": "2026-12-24 01:31:36.803",
-          "message": "Space Weather Message Code: WARK04\r\nSerial Number: 5471\r\nIssue Time: 2026 Dec 24 0131 UTC\r\n\r\nEXTENDED WARNING: Geomagnetic K-index of 4 expected\nExtension to Serial Number: 5470\nValid From: 2026 Dec 23 1332 UTC\nNow Valid Until: 2026 Dec 24 1500 UTC\nWarning Condition: Persistence\n\r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska."
-        },
-        {
-          "product_id": "K05A",
-          "issue_datetime": "2026-12-23 18:37:35.353",
-          "message": "Space Weather Message Code: ALTK05\r\nSerial Number: 2065\r\nIssue Time: 2026 Dec 23 1837 UTC\r\n\r\nALERT: Geomagnetic K-index of 5 \nThreshold Reached: 2026 Dec 23 1800 UTC\nSynoptic Period: 1800-2100\nActive Warning: YES\nNoaa Scale: G1 - Minor\nComment: \r\n\r\nNOAA Scale: G1 - Minor\r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 60 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nSpacecraft - Minor impact on satellite operations possible.\r\nAurora - Aurora may be visible at high latitudes, i.e., northern tier of the U.S. such as northern Michigan and Maine."
-        },
-        {
-          "product_id": "K04W",
-          "issue_datetime": "2026-12-23 18:13:21.447",
-          "message": "Space Weather Message Code: WARK04\r\nSerial Number: 5470\r\nIssue Time: 2026 Dec 23 1813 UTC\r\n\r\nEXTENDED WARNING: Geomagnetic K-index of 4 expected\nExtension to Serial Number: 5469\nValid From: 2026 Dec 23 1332 UTC\nNow Valid Until: 2026 Dec 24 0300 UTC\nWarning Condition: Persistence\n\r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska."
-        },
-        {
-          "product_id": "K05W",
-          "issue_datetime": "2026-12-23 17:14:39.377",
-          "message": "Space Weather Message Code: WARK05\r\nSerial Number: 2278\r\nIssue Time: 2026 Dec 23 1714 UTC\r\n\r\nWARNING: Geomagnetic K-index of 5 expected \nValid From: 2026 Dec 23 1713 UTC\nValid To: 2026 Dec 24 0300 UTC\nWarning Conditions: Onset\nNoaa Scale: G1 - Minor\nComment: \r\n\r\nNOAA Scale: G1 - Minor\r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 60 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nSpacecraft - Minor impact on satellite operations possible.\r\nAurora - Aurora may be visible at high latitudes, i.e., northern tier of the U.S. such as northern Michigan and Maine."
         }
       ],
       "source": "https://services.swpc.noaa.gov/products/alerts.json",
-      "fetched_at": "2026-12-24T15:53:36.555883+00:00",
-      "observed_at": "2026-12-24T15:11:04.883000+00:00",
+      "fetched_at": "2026-12-24T21:12:36.838032+00:00",
+      "observed_at": "2026-12-24T20:46:40.557000+00:00",
       "stale": false
     }
   },
@@ -8511,27 +8509,26 @@
       "image_url": "https://sdo.gsfc.nasa.gov/assets/img/latest/latest_512_0193.jpg",
       "observed_at": "2026-12-24T15:38:05+00:00",
       "fetched_at": "2026-12-24T15:53:36.555883+00:00",
-      "stale": false
+      "stale": true
     },
     "hmi": {
       "source": "https://sdo.gsfc.nasa.gov/assets/img/latest/hmitimes.txt",
       "image_url": "https://sdo.gsfc.nasa.gov/assets/img/latest/latest_512_HMII.jpg",
       "observed_at": "2026-12-24T15:15:00+00:00",
       "fetched_at": "2026-12-24T15:53:36.555883+00:00",
-      "stale": false
+      "stale": true
     }
   },
   "news": {
     "BBC World": {
       "items": [
         {
-          "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+          "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
           "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Thu, 24 Dec 2026 13:27:00 GMT",
-          "title_original": "Ukraine and European allies call for 48-hour truce to extend into January",
+          "pubDate": "Thu, 24 Dec 2026 17:14:35 GMT",
+          "title_original": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
           "source_language": "en",
-          "translation_status": "translated",
-          "title_pt": "A Ucrânia e os aliados europeus pedem que a trégua de 48 horas seja prorrogada até janeiro"
+          "translation_status": "unavailable"
         },
         {
           "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
@@ -8543,33 +8540,6 @@
           "title_pt": "A SpaceX de Musk afirma que restringiu as velocidades dos satélites na Ucrânia devido à guerra de drones"
         },
         {
-          "title": "Sale of Meta smart glasses banned in Netherlands",
-          "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Thu, 24 Dec 2026 12:32:00 GMT",
-          "title_original": "Sale of Meta smart glasses banned in Netherlands",
-          "source_language": "en",
-          "translation_status": "translated",
-          "title_pt": "Venda de óculos inteligentes da Meta proibida na Holanda"
-        },
-        {
-          "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
-          "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Thu, 24 Dec 2026 14:53:43 GMT",
-          "title_original": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
-          "source_language": "en",
-          "translation_status": "translated",
-          "title_pt": "Uma véspera de Natal tempestuosa e mais transtornos de viagem pela frente para milhões de americanos"
-        },
-        {
-          "title": "Australian mainland set for first white Christmas in 20 years",
-          "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Thu, 24 Dec 2026 11:29:05 GMT",
-          "title_original": "Australian mainland set for first white Christmas in 20 years",
-          "source_language": "en",
-          "translation_status": "translated",
-          "title_pt": "O continente australiano se prepara para o primeiro Natal branco em 20 anos"
-        },
-        {
           "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
           "link": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
           "pubDate": "Thu, 24 Dec 2026 15:31:12 GMT",
@@ -8579,12 +8549,38 @@
           "title_pt": "Pelo menos 19 pessoas mortas em atentado suicida em funeral no Paquistão"
         },
         {
+          "title": "Belgium's king uses Christmas message to call for end to political crisis",
+          "link": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Thu, 24 Dec 2026 16:58:08 GMT",
+          "title_original": "Belgium's king uses Christmas message to call for end to political crisis",
+          "source_language": "en",
+          "translation_status": "limited"
+        },
+        {
+          "title": "Sale of Meta smart glasses banned in Netherlands",
+          "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Thu, 24 Dec 2026 16:40:54 GMT",
+          "title_original": "Sale of Meta smart glasses banned in Netherlands",
+          "source_language": "en",
+          "translation_status": "translated",
+          "title_pt": "Venda de óculos inteligentes da Meta proibida na Holanda"
+        },
+        {
           "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
           "link": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
           "pubDate": "Thu, 24 Dec 2026 14:22:48 GMT",
           "title_original": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
           "source_language": "en",
           "translation_status": "limited"
+        },
+        {
+          "title": "Australian mainland set for first white Christmas in 20 years",
+          "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Thu, 24 Dec 2026 11:29:05 GMT",
+          "title_original": "Australian mainland set for first white Christmas in 20 years",
+          "source_language": "en",
+          "translation_status": "translated",
+          "title_pt": "O continente australiano se prepara para o primeiro Natal branco em 20 anos"
         },
         {
           "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
@@ -8654,144 +8650,154 @@
         }
       ],
       "source": "https://feeds.bbci.co.uk/news/world/rss.xml",
-      "fetched_at": "2026-12-24T15:53:36.555883+00:00",
+      "fetched_at": "2026-12-24T21:12:36.838032+00:00",
       "stale": false
     },
     "Al Jazeera": {
       "items": [
         {
-          "title": "Three killed, seven injured in car explosion in Syria’s Damascus",
-          "link": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss",
-          "pubDate": "Thu, 24 Dec 2026 15:00:34 +0000",
-          "title_original": "Three killed, seven injured in car explosion in Syria’s Damascus",
+          "title": "Jerusalem Daily: Palestinians mark a muted Christmas Eve",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss",
+          "pubDate": "Thu, 24 Dec 2026 20:30:39 +0000",
+          "title_original": "Jerusalem Daily: Palestinians mark a muted Christmas Eve",
           "source_language": "en",
-          "translation_status": "translated",
-          "title_pt": "Três mortos e sete feridos em explosão de carro em Damasco, na Síria"
+          "translation_status": "unavailable"
         },
         {
-          "title": "Man City, Arsenal footballers top list of most matches and minutes in 2026",
-          "link": "https://www.aljazeera.com/sports/2026/12/24/man-city-arsenal-footballers-top-list-of-most-matches-and-minutes-in-2026?traffic_source=rss",
-          "pubDate": "Thu, 24 Dec 2026 14:47:19 +0000",
-          "title_original": "Man City, Arsenal footballers top list of most matches and minutes in 2026",
+          "title": "Raging storm leaves more than 250,000 US homes powerless before Christmas",
+          "link": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss",
+          "pubDate": "Thu, 24 Dec 2026 20:24:59 +0000",
+          "title_original": "Raging storm leaves more than 250,000 US homes powerless before Christmas",
           "source_language": "en",
-          "translation_status": "translated",
-          "title_pt": "Jogadores do Manchester City e do Arsenal lideram a lista de mais partidas e minutos em 2026"
+          "translation_status": "unavailable"
         },
         {
-          "title": "Turkiye drops S-400s for F-35s: Is Russia losing the global arms market?",
-          "link": "https://www.aljazeera.com/news/2026/12/24/turkiye-drops-s-400s-for-f-35s-is-russia-losing-the-global-arms-market?traffic_source=rss",
-          "pubDate": "Thu, 24 Dec 2026 14:39:19 +0000",
-          "title_original": "Turkiye drops S-400s for F-35s: Is Russia losing the global arms market?",
-          "source_language": "en",
-          "translation_status": "translated",
-          "title_pt": "A Turquia abre mão dos S-400 em troca dos F-35: a Rússia está perdendo o mercado global de armas?"
-        },
-        {
-          "title": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?",
-          "link": "https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract?traffic_source=rss",
-          "pubDate": "Thu, 24 Dec 2026 14:36:36 +0000",
-          "title_original": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?",
-          "source_language": "en",
-          "translation_status": "translated",
-          "title_pt": "Musk confirma desaceleração do Starlink na Ucrânia: Kiev violou o contrato com a SpaceX?"
-        },
-        {
-          "title": "‘Ebola hard to contain due to DRC fighting’, says Africa CDC",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/ebola-hard-to-contain-due-to-drc-fighting-says-africa-cdc?traffic_source=rss",
-          "pubDate": "Thu, 24 Dec 2026 14:19:26 +0000",
-          "title_original": "‘Ebola hard to contain due to DRC fighting’, says Africa CDC",
-          "source_language": "en",
-          "translation_status": "translated",
-          "title_pt": "\"É difícil conter o Ebola devido aos conflitos na RDC\", afirma o CDC da África"
-        },
-        {
-          "title": "From ‘shareholder’ to mere neighbour? Why Iran is lashing out at Iraq",
-          "link": "https://www.aljazeera.com/features/2026/12/24/from-shareholder-to-mere-neighbour-why-iran-is-lashing-out-at-iraq?traffic_source=rss",
-          "pubDate": "Thu, 24 Dec 2026 13:54:46 +0000",
-          "title_original": "From ‘shareholder’ to mere neighbour? Why Iran is lashing out at Iraq",
-          "source_language": "en",
-          "translation_status": "translated",
-          "title_pt": "De \"acionista\" a mero vizinho? Por que o Irã está atacando o Iraque"
-        },
-        {
-          "title": "Hundreds of Palestinians gather in Bethlehem for Christmas Eve celebrations",
-          "link": "https://www.aljazeera.com/news/2026/12/24/hundreds-of-palestinians-gather-in-bethlehem-for-christmas-eve-celebrations?traffic_source=rss",
-          "pubDate": "Thu, 24 Dec 2026 13:35:54 +0000",
-          "title_original": "Hundreds of Palestinians gather in Bethlehem for Christmas Eve celebrations",
+          "title": "Could temporary ceasefires lead to lasting peace in Ukraine?",
+          "link": "https://www.aljazeera.com/video/inside-story/2026/12/24/could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine?traffic_source=rss",
+          "pubDate": "Thu, 24 Dec 2026 20:19:29 +0000",
+          "title_original": "Could temporary ceasefires lead to lasting peace in Ukraine?",
           "source_language": "en",
           "translation_status": "limited"
         },
         {
-          "title": "Why a Baltimore imam carried a rifle during Friday prayer sermon",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/why-a-baltimore-imam-carried-a-rifle-during-friday-prayer-sermon?traffic_source=rss",
-          "pubDate": "Thu, 24 Dec 2026 13:24:29 +0000",
-          "title_original": "Why a Baltimore imam carried a rifle during Friday prayer sermon",
+          "title": "Al Jazeera reporter shares Christmas Eve in her hometown Bethlehem",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_inside-bethlehem-on-christmas-eve-with-nida-ibrahim-241226?traffic_source=rss",
+          "pubDate": "Thu, 24 Dec 2026 19:52:23 +0000",
+          "title_original": "Al Jazeera reporter shares Christmas Eve in her hometown Bethlehem",
           "source_language": "en",
           "translation_status": "limited"
         },
         {
-          "title": "Huge fire rips through hundreds of homes in Cape Town",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/huge-fire-rips-through-hundreds-of-homes-in-cape-town?traffic_source=rss",
-          "pubDate": "Thu, 24 Dec 2026 13:18:14 +0000",
-          "title_original": "Huge fire rips through hundreds of homes in Cape Town",
+          "title": "Explosion hits vehicles in former Kataib Hezbollah stronghold in Iraq",
+          "link": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss",
+          "pubDate": "Thu, 24 Dec 2026 19:36:19 +0000",
+          "title_original": "Explosion hits vehicles in former Kataib Hezbollah stronghold in Iraq",
           "source_language": "en",
           "translation_status": "limited"
         },
         {
-          "title": "‘New wine in old bottles’: EU, Israel agree to reset ties under Eisenkot",
-          "link": "https://www.aljazeera.com/news/2026/12/24/eu-israel-reset-roadmap-what-to-know?traffic_source=rss",
-          "pubDate": "Thu, 24 Dec 2026 13:00:19 +0000",
-          "title_original": "‘New wine in old bottles’: EU, Israel agree to reset ties under Eisenkot",
+          "title": "Three killed, several injured in Damascus taxi explosion",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/three-killed-several-injured-in-damascus-taxi-explosion?traffic_source=rss",
+          "pubDate": "Thu, 24 Dec 2026 19:28:18 +0000",
+          "title_original": "Three killed, several injured in Damascus taxi explosion",
           "source_language": "en",
           "translation_status": "limited"
         },
         {
-          "title": "How advertising and commerce shaped Christmas traditions",
-          "link": "https://www.aljazeera.com/news/2026/12/24/how-advertising-and-commerce-shaped-christmas-traditions?traffic_source=rss",
-          "pubDate": "Thu, 24 Dec 2026 12:58:09 +0000",
-          "title_original": "How advertising and commerce shaped Christmas traditions",
+          "title": "UFO transparency or political distraction? Critics doubt Trump’s disclosure",
+          "link": "https://www.aljazeera.com/news/2026/12/24/ufo-transparency-or-political-distraction-critics-doubt-trumps-disclosure?traffic_source=rss",
+          "pubDate": "Thu, 24 Dec 2026 19:17:56 +0000",
+          "title_original": "UFO transparency or political distraction? Critics doubt Trump’s disclosure",
           "source_language": "en",
           "translation_status": "limited"
         },
         {
-          "title": "Burkina Faso, Mali, Niger warn against plots to ‘destabilise’ AES alliance",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/burkina-faso-mali-niger-warn-against-plots-to-destabilise-aes-alliance?traffic_source=rss",
-          "pubDate": "Thu, 24 Dec 2026 12:00:14 +0000",
-          "title_original": "Burkina Faso, Mali, Niger warn against plots to ‘destabilise’ AES alliance",
+          "title": "Astronauts spacewalk to fix International Space Station cooling equipment",
+          "link": "https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment?traffic_source=rss",
+          "pubDate": "Thu, 24 Dec 2026 18:51:14 +0000",
+          "title_original": "Astronauts spacewalk to fix International Space Station cooling equipment",
           "source_language": "en",
           "translation_status": "limited"
         },
         {
-          "title": "Celtics rally past Blazers for 10th NBA win in row; Spurs, Hawks also win",
-          "link": "https://www.aljazeera.com/sports/2026/12/24/celtics-rally-past-blazers-for-10th-nba-win-in-row-spurs-hawks-also-win?traffic_source=rss",
-          "pubDate": "Thu, 24 Dec 2026 11:49:04 +0000",
-          "title_original": "Celtics rally past Blazers for 10th NBA win in row; Spurs, Hawks also win",
+          "title": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
+          "link": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss",
+          "pubDate": "Thu, 24 Dec 2026 18:38:02 +0000",
+          "title_original": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
           "source_language": "en",
           "translation_status": "limited"
         },
         {
-          "title": "Turkiye begins transfer of Russian S-400 missile systems",
-          "link": "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems?traffic_source=rss",
-          "pubDate": "Thu, 24 Dec 2026 11:43:44 +0000",
-          "title_original": "Turkiye begins transfer of Russian S-400 missile systems",
+          "title": "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border",
+          "link": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border?traffic_source=rss",
+          "pubDate": "Thu, 24 Dec 2026 18:01:52 +0000",
+          "title_original": "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border",
           "source_language": "en",
           "translation_status": "limited"
         },
         {
-          "title": "India vs Sri Lanka LIVE: Second T20 cricket international",
-          "link": "https://www.aljazeera.com/sports/liveblog/2026/12/24/india-vs-sri-lanka-live-second-t20-international?traffic_source=rss",
-          "pubDate": "Thu, 24 Dec 2026 11:32:38 +0000",
-          "title_original": "India vs Sri Lanka LIVE: Second T20 cricket international",
+          "title": "Kishan hits 82 as India beat Sri Lanka by 30 runs to seal T20 series 2-0",
+          "link": "https://www.aljazeera.com/sports/2026/12/24/india-beat-sri-lanka-by-30-runs-to-seal-t20-series-2-0?traffic_source=rss",
+          "pubDate": "Thu, 24 Dec 2026 17:56:22 +0000",
+          "title_original": "Kishan hits 82 as India beat Sri Lanka by 30 runs to seal T20 series 2-0",
+          "source_language": "en",
+          "translation_status": "limited"
+        },
+        {
+          "title": "Yemen’s children take on the burden of feeding families as war rages",
+          "link": "https://www.aljazeera.com/news/2026/12/24/yemens-children-take-on-the-burden-of-feeding-families-as-war-rages?traffic_source=rss",
+          "pubDate": "Thu, 24 Dec 2026 17:38:04 +0000",
+          "title_original": "Yemen’s children take on the burden of feeding families as war rages",
+          "source_language": "en",
+          "translation_status": "limited"
+        },
+        {
+          "title": "Manchester United need ‘warriors’ in January transfer window: Pochettino",
+          "link": "https://www.aljazeera.com/sports/2026/12/24/pochettino-says-man-utd-need-warriors-in-transfer-window?traffic_source=rss",
+          "pubDate": "Thu, 24 Dec 2026 17:21:51 +0000",
+          "title_original": "Manchester United need ‘warriors’ in January transfer window: Pochettino",
+          "source_language": "en",
+          "translation_status": "limited"
+        },
+        {
+          "title": "Dutch court orders Meta to halt sales of smart glasses over privacy fears",
+          "link": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears?traffic_source=rss",
+          "pubDate": "Thu, 24 Dec 2026 17:00:29 +0000",
+          "title_original": "Dutch court orders Meta to halt sales of smart glasses over privacy fears",
+          "source_language": "en",
+          "translation_status": "limited"
+        },
+        {
+          "title": "Can India challenge China’s manufacturing dominance?",
+          "link": "https://www.aljazeera.com/video/counting-the-cost/2026/12/24/can-india-challenge-chinas-manufacturing-dominance?traffic_source=rss",
+          "pubDate": "Thu, 24 Dec 2026 17:00:00 +0000",
+          "title_original": "Can India challenge China’s manufacturing dominance?",
           "source_language": "en",
           "translation_status": "limited"
         }
       ],
       "source": "https://www.aljazeera.com/xml/rss/all.xml",
-      "fetched_at": "2026-12-24T15:53:36.555883+00:00",
+      "fetched_at": "2026-12-24T21:12:36.838032+00:00",
       "stale": false
     },
     "Deutsche Welle": {
       "items": [
+        {
+          "title": "Ukraine: Zelenskyy, Putin say Christmas ceasefire is holding",
+          "link": "https://www.dw.com/en/ukraine-zelenskyy-putin-say-christmas-ceasefire-is-holding/live-80289926?maca=en-rss-en-all-1573-xml-mrss",
+          "pubDate": "Thu, 24 Dec 2026 18:59:00 GMT",
+          "title_original": "Ukraine: Zelenskyy, Putin say Christmas ceasefire is holding",
+          "source_language": "en",
+          "translation_status": "unavailable"
+        },
+        {
+          "title": "Why the AfD wants to unravel the COVID debate again",
+          "link": "https://www.dw.com/en/why-the-afd-wants-to-unravel-the-covid-debate-again/a-80291573?maca=en-rss-en-all-1573-xml-mrss",
+          "pubDate": "Thu, 24 Dec 2026 16:05:00 GMT",
+          "title_original": "Why the AfD wants to unravel the COVID debate again",
+          "source_language": "en",
+          "translation_status": "limited"
+        },
         {
           "title": "Meta ordered to stop selling smart glasses in the Netherlands",
           "link": "https://www.dw.com/en/meta-ordered-to-stop-selling-smart-glasses-in-the-netherlands/a-80292881?maca=en-rss-en-all-1573-xml-mrss",
@@ -8856,14 +8862,6 @@
           "title_pt": "Afeganistão afirma ter realizado ataques de retaliação contra o Paquistão"
         },
         {
-          "title": "Ukraine war: Kyiv and European allies call for extending two-day truce",
-          "link": "https://www.dw.com/en/ukraine-war-kyiv-and-european-allies-call-for-extending-two-day-truce/live-80289926?maca=en-rss-en-all-1573-xml-mrss",
-          "pubDate": "Thu, 24 Dec 2026 09:50:00 GMT",
-          "title_original": "Ukraine war: Kyiv and European allies call for extending two-day truce",
-          "source_language": "en",
-          "translation_status": "limited"
-        },
-        {
           "title": "India news: Dense fog descends over New Delhi",
           "link": "https://www.dw.com/en/india-news-dense-fog-descends-over-new-delhi/live-80290669?maca=en-rss-en-all-1573-xml-mrss",
           "pubDate": "Thu, 24 Dec 2026 08:36:00 GMT",
@@ -8915,22 +8913,70 @@
           "source_language": "en",
           "translation_status": "translated",
           "title_pt": "Deslizamentos de terra provocados pelo El Niño matam dezenas de pessoas no Peru"
-        },
-        {
-          "title": "AfD remigration plans in Saxony-Anhalt: How far can they go?",
-          "link": "https://www.dw.com/en/afd-remigration-plans-in-saxony-anhalt-how-far-can-they-go/a-80287642?maca=en-rss-en-all-1573-xml-mrss",
-          "pubDate": "Wed, 23 Dec 2026 19:18:00 GMT",
-          "title_original": "AfD remigration plans in Saxony-Anhalt: How far can they go?",
-          "source_language": "en",
-          "translation_status": "limited"
         }
       ],
       "source": "https://rss.dw.com/xml/rss-en-all",
-      "fetched_at": "2026-12-24T15:53:36.555883+00:00",
+      "fetched_at": "2026-12-24T21:12:36.838032+00:00",
       "stale": false
     },
     "France 24": {
       "items": [
+        {
+          "title": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
+          "link": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides",
+          "pubDate": "Thu, 24 Dec 2026 19:54:09 GMT",
+          "title_original": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
+          "source_language": "en",
+          "translation_status": "unavailable"
+        },
+        {
+          "title": "France to get accelerated access to pancreatic cancer treatment Rasonque",
+          "link": "https://www.france24.com/en/health/20261224-france-accelerated-access-to-pancreatic-cancer-treatment-rasonque",
+          "pubDate": "Thu, 24 Dec 2026 18:59:47 GMT",
+          "title_original": "France to get accelerated access to pancreatic cancer treatment Rasonque",
+          "source_language": "en",
+          "translation_status": "limited"
+        },
+        {
+          "title": "Christmas: What do Ukrainians and Russians think about the truce?",
+          "link": "https://www.france24.com/en/video/20261224-christmas-what-do-ukrainians-and-russians-think-about-the-truce",
+          "pubDate": "Thu, 24 Dec 2026 17:15:11 GMT",
+          "title_original": "Christmas: What do Ukrainians and Russians think about the truce?",
+          "source_language": "en",
+          "translation_status": "limited"
+        },
+        {
+          "title": "USA-made 'Brie'?: European producers slam US law targeting flagship food names",
+          "link": "https://www.france24.com/en/europe/20261224-usa-made-brie-european-producers-slam-us-law-targeting-flagship-food-names",
+          "pubDate": "Thu, 24 Dec 2026 17:03:38 GMT",
+          "title_original": "USA-made 'Brie'?: European producers slam US law targeting flagship food names",
+          "source_language": "en",
+          "translation_status": "limited"
+        },
+        {
+          "title": "Ukraine: Is there any chance of an extension to the ceasefire?",
+          "link": "https://www.france24.com/en/video/20261224-ukraine-is-there-any-chance-of-an-extension-to-the-ceasefire",
+          "pubDate": "Thu, 24 Dec 2026 17:01:11 GMT",
+          "title_original": "Ukraine: Is there any chance of an extension to the ceasefire?",
+          "source_language": "en",
+          "translation_status": "limited"
+        },
+        {
+          "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+          "link": "https://www.france24.com/en/video/20261224-ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins",
+          "pubDate": "Thu, 24 Dec 2026 15:54:34 GMT",
+          "title_original": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+          "source_language": "en",
+          "translation_status": "limited"
+        },
+        {
+          "title": "How to navigate hot-button debates during the Christmas holidays",
+          "link": "https://www.france24.com/en/video/20261224-how-to-navigate-hot-button-debates-during-the-christmas-holidays",
+          "pubDate": "Thu, 24 Dec 2026 15:53:37 GMT",
+          "title_original": "How to navigate hot-button debates during the Christmas holidays",
+          "source_language": "en",
+          "translation_status": "limited"
+        },
         {
           "title": "France's presidential election: Shorter campaigns \"favour better-known candidates\"",
           "link": "https://www.france24.com/en/video/20261224-france-s-presidential-election-shorter-campaigns-favour-better-known-candidates",
@@ -8939,6 +8985,14 @@
           "source_language": "en",
           "translation_status": "translated",
           "title_pt": "Eleição presidencial na França: campanhas mais curtas \"favorecem candidatos mais conhecidos\""
+        },
+        {
+          "title": "ISS astronauts make Christmas Eve spacewalk to replace failed pump",
+          "link": "https://www.france24.com/en/science/20261224-iss-astronauts-make-christmas-eve-spacewalk-to-replace-cooling-pump",
+          "pubDate": "Thu, 24 Dec 2026 15:29:38 GMT",
+          "title_original": "ISS astronauts make Christmas Eve spacewalk to replace failed pump",
+          "source_language": "en",
+          "translation_status": "limited"
         },
         {
           "title": "Ukraine: The Christmas truce takes effect after days of intense strikes",
@@ -8959,22 +9013,20 @@
           "title_pt": "Macron condena as \"ações hostis\" de Teerã contra a França em ligação com o presidente iraniano"
         },
         {
-          "title": "Bethlehem celebrates Christmas with hopes for better future in occupied West Bank",
+          "title": "Bethlehem celebrates Christmas with hope of better future for occupied West Bank",
           "link": "https://www.france24.com/en/middle-east/20261224-bethlehem-celebrates-christmas-with-hopes-for-post-war-future-in-occupied-west-bank",
           "pubDate": "Thu, 24 Dec 2026 13:07:40 GMT",
-          "title_original": "Bethlehem celebrates Christmas with hopes for better future in occupied West Bank",
+          "title_original": "Bethlehem celebrates Christmas with hope of better future for occupied West Bank",
           "source_language": "en",
-          "translation_status": "translated",
-          "title_pt": "Belém celebra o Natal com esperanças de um futuro melhor na Cisjordânia ocupada"
+          "translation_status": "limited"
         },
         {
-          "title": "France prepares for the traditional Christmas Eve feast",
-          "link": "https://www.france24.com/en/europe/20261224-french-celebrants-prepare-for-the-traditional-christmas-eve-feast",
+          "title": "Foie gras, oysters and bûche de Noël: A look at France’s traditional Christmas feast",
+          "link": "https://www.france24.com/en/france/20261224-foie-gras-oysters-and-b%C3%BBche-de-no%C3%ABl-a-look-at-france-s-traditional-christmas-feast",
           "pubDate": "Thu, 24 Dec 2026 12:50:09 GMT",
-          "title_original": "France prepares for the traditional Christmas Eve feast",
+          "title_original": "Foie gras, oysters and bûche de Noël: A look at France’s traditional Christmas feast",
           "source_language": "en",
-          "translation_status": "translated",
-          "title_pt": "A França se prepara para o tradicional banquete da véspera de Natal"
+          "translation_status": "limited"
         },
         {
           "title": "Peru: Death toll rises to 61 in mudslide linked to El Nino",
@@ -8992,74 +9044,10 @@
           "title_original": "Violence in Nigeria’s Plateau state: 'The refugees are traumatised'",
           "source_language": "en",
           "translation_status": "limited"
-        },
-        {
-          "title": "US: Snowstorms, heavy rain and fierce winds sweep across the country, disrupting holiday travel",
-          "link": "https://www.france24.com/en/video/20261224-us-snowstorms-heavy-rain-and-fierce-winds-sweep-across-the-country-disrupting-holiday-travel",
-          "pubDate": "Thu, 24 Dec 2026 11:40:28 GMT",
-          "title_original": "US: Snowstorms, heavy rain and fierce winds sweep across the country, disrupting holiday travel",
-          "source_language": "en",
-          "translation_status": "limited"
-        },
-        {
-          "title": "Bangladesh: Hasina plans return despite death sentence",
-          "link": "https://www.france24.com/en/video/20261224-bangladesh-hasina-plans-return-despite-death-sentence",
-          "pubDate": "Thu, 24 Dec 2026 11:37:09 GMT",
-          "title_original": "Bangladesh: Hasina plans return despite death sentence",
-          "source_language": "en",
-          "translation_status": "limited"
-        },
-        {
-          "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
-          "link": "https://www.france24.com/en/video/20261224-spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use",
-          "pubDate": "Thu, 24 Dec 2026 11:08:00 GMT",
-          "title_original": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
-          "source_language": "en",
-          "translation_status": "limited"
-        },
-        {
-          "title": "Ukraine: Christmas ceasefire begins after deadly Russian attacks",
-          "link": "https://www.france24.com/en/video/20261224-ukraine-christmas-ceasefire-begins-after-deadly-russian-attacks",
-          "pubDate": "Thu, 24 Dec 2026 11:03:44 GMT",
-          "title_original": "Ukraine: Christmas ceasefire begins after deadly Russian attacks",
-          "source_language": "en",
-          "translation_status": "limited"
-        },
-        {
-          "title": "At least 27 killed in suicide bombing in northwest Pakistan",
-          "link": "https://www.france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan",
-          "pubDate": "Thu, 24 Dec 2026 10:07:41 GMT",
-          "title_original": "At least 27 killed in suicide bombing in northwest Pakistan",
-          "source_language": "en",
-          "translation_status": "limited"
-        },
-        {
-          "title": "Ukraine: Foster families offer children a new home amid war",
-          "link": "https://www.france24.com/en/video/20261224-ukraine-foster-families-offer-children-a-new-home",
-          "pubDate": "Thu, 24 Dec 2026 10:01:22 GMT",
-          "title_original": "Ukraine: Foster families offer children a new home amid war",
-          "source_language": "en",
-          "translation_status": "limited"
-        },
-        {
-          "title": "France: 2027 presidential election dates changed",
-          "link": "https://www.france24.com/en/video/20261224-france-2027-presidential-election-dates-changed",
-          "pubDate": "Thu, 24 Dec 2026 09:59:54 GMT",
-          "title_original": "France: 2027 presidential election dates changed",
-          "source_language": "en",
-          "translation_status": "limited"
-        },
-        {
-          "title": "Bethlehem: Christians fear for their future amid regional tensions",
-          "link": "https://www.france24.com/en/video/20261224-bethlehem-christians-fear-for-their-future-amid-regional-tensions",
-          "pubDate": "Thu, 24 Dec 2026 09:55:54 GMT",
-          "title_original": "Bethlehem: Christians fear for their future amid regional tensions",
-          "source_language": "en",
-          "translation_status": "limited"
         }
       ],
       "source": "https://www.france24.com/en/rss",
-      "fetched_at": "2026-12-24T15:53:36.555883+00:00",
+      "fetched_at": "2026-12-24T21:12:36.838032+00:00",
       "stale": false
     },
     "The Guardian": {
@@ -9191,11 +9179,67 @@
         }
       ],
       "source": "https://www.theguardian.com/world/rss",
-      "fetched_at": "2026-12-24T15:53:36.555883+00:00",
+      "fetched_at": "2026-12-24T21:12:36.838032+00:00",
       "stale": false
     },
     "Euronews": {
       "items": [
+        {
+          "title": "Russia slams cancellation of its choir concert at Catholic church in Rome over lobbying by Ukrainian groups",
+          "link": "https://www.euronews.com/2026/12/24/russia-slams-cancellation-of-its-choir-concert-at-catholic-church-in-rome-over-lobbying-by",
+          "pubDate": "Thu, 24 Dec 2026 19:27:08 +0100",
+          "title_original": "Russia slams cancellation of its choir concert at Catholic church in Rome over lobbying by Ukrainian groups",
+          "source_language": "en",
+          "translation_status": "unavailable"
+        },
+        {
+          "title": "Black Forest town of Lahr renames Waldmattensee to 'Lake Ontario' in satirical gift to Canada, jab at Trump",
+          "link": "https://www.euronews.com/2026/12/24/black-forest-town-of-lahr-renames-waldmattensee-to-lake-ontario-in-satirical-gift-to-canad",
+          "pubDate": "Thu, 24 Dec 2026 19:03:34 +0100",
+          "title_original": "Black Forest town of Lahr renames Waldmattensee to 'Lake Ontario' in satirical gift to Canada, jab at Trump",
+          "source_language": "en",
+          "translation_status": "limited"
+        },
+        {
+          "title": "Emmanuel Macron secures accelerated access in France to new pancreatic cancer drug Rasonque",
+          "link": "https://www.euronews.com/2026/12/24/emmanuel-macron-secures-accelerated-access-in-france-to-new-pancreatic-cancer-drug-rasonqu",
+          "pubDate": "Thu, 24 Dec 2026 18:33:09 +0100",
+          "title_original": "Emmanuel Macron secures accelerated access in France to new pancreatic cancer drug Rasonque",
+          "source_language": "en",
+          "translation_status": "limited"
+        },
+        {
+          "title": "Azerbaijan targets 40% green electricity rise by 2030, pursuing 'giant project'",
+          "link": "https://www.euronews.com/2026/12/24/azerbaijan-targets-40-green-electricity-rise-by-2030-pursuing-giant-project",
+          "pubDate": "Thu, 24 Dec 2026 18:12:14 +0100",
+          "title_original": "Azerbaijan targets 40% green electricity rise by 2030, pursuing 'giant project'",
+          "source_language": "en",
+          "translation_status": "limited"
+        },
+        {
+          "title": "Latest news bulletin | December 24th, 2026 – Evening",
+          "link": "https://www.euronews.com/video/2026/12/24/latest-news-bulletin-december-24th-2026-evening",
+          "pubDate": "Thu, 24 Dec 2026 18:00:26 +0100",
+          "title_original": "Latest news bulletin | December 24th, 2026 – Evening",
+          "source_language": "en",
+          "translation_status": "limited"
+        },
+        {
+          "title": "Three dead, seven injured in Damascus taxi explosion",
+          "link": "https://www.euronews.com/2026/12/24/three-dead-seven-injured-in-damascus-taxi-explosion",
+          "pubDate": "Thu, 24 Dec 2026 17:29:22 +0100",
+          "title_original": "Three dead, seven injured in Damascus taxi explosion",
+          "source_language": "en",
+          "translation_status": "limited"
+        },
+        {
+          "title": "Syrian Christians celebrate third Christmas after al-Assad's fall",
+          "link": "https://www.euronews.com/2026/12/24/syrian-christian-celebrate-third-christmas-after-assads-fall",
+          "pubDate": "Thu, 24 Dec 2026 17:11:33 +0100",
+          "title_original": "Syrian Christians celebrate third Christmas after al-Assad's fall",
+          "source_language": "en",
+          "translation_status": "limited"
+        },
         {
           "title": "Christmas traditions bring Bethlehem's Manger Square to life",
           "link": "https://www.euronews.com/video/2026/12/24/christmas-traditions-bring-bethlehems-manger-square-to-life",
@@ -9264,66 +9308,10 @@
           "title_original": "Suicide bomber kills at least 27, wounds dozens at funeral in northwestern Pakistan",
           "source_language": "en",
           "translation_status": "limited"
-        },
-        {
-          "title": "Milei pretends to cry at opposition after budget win in Congress",
-          "link": "https://www.euronews.com/video/2026/12/24/milei-pretends-to-cry-at-opposition-after-budget-win-in-congress",
-          "pubDate": "Thu, 24 Dec 2026 14:04:56 +0100",
-          "title_original": "Milei pretends to cry at opposition after budget win in Congress",
-          "source_language": "en",
-          "translation_status": "limited"
-        },
-        {
-          "title": "Ukraine and allies call on Russia to extend Christmas truce into January",
-          "link": "https://www.euronews.com/2026/12/24/ukraine-and-allies-call-on-russia-to-extend-christmas-truce-into-january",
-          "pubDate": "Thu, 24 Dec 2026 13:47:15 +0100",
-          "title_original": "Ukraine and allies call on Russia to extend Christmas truce into January",
-          "source_language": "en",
-          "translation_status": "limited"
-        },
-        {
-          "title": "New hotels in Europe in 2027 – anticipated openings and reopenings",
-          "link": "https://www.euronews.com/2026/12/24/new-hotels-in-europe-in-2027-the-most-anticipated-openings-and-reopenings",
-          "pubDate": "Thu, 24 Dec 2026 13:30:39 +0100",
-          "title_original": "New hotels in Europe in 2027 – anticipated openings and reopenings",
-          "source_language": "en",
-          "translation_status": "limited"
-        },
-        {
-          "title": "US pressure will not force Iran to surrender, Foreign Minister Araghchi tells Euronews",
-          "link": "https://www.euronews.com/2026/12/24/us-pressure-will-not-force-iran-to-surrender-foreign-minister-araghchi-tells-euronews",
-          "pubDate": "Thu, 24 Dec 2026 13:29:07 +0100",
-          "title_original": "US pressure will not force Iran to surrender, Foreign Minister Araghchi tells Euronews",
-          "source_language": "en",
-          "translation_status": "limited"
-        },
-        {
-          "title": "Turkish delight: Pianist Fazıl Say explores Istanbul's past and present in city tribute concert",
-          "link": "https://www.euronews.com/2026/12/24/turkish-delight-pianist-fazil-say-explores-istanbuls-past-and-present-in-city-tribute-conc",
-          "pubDate": "Thu, 24 Dec 2026 13:14:10 +0100",
-          "title_original": "Turkish delight: Pianist Fazıl Say explores Istanbul's past and present in city tribute concert",
-          "source_language": "en",
-          "translation_status": "limited"
-        },
-        {
-          "title": "Open AI boss Altman asks Washington for a regulator - Europe already has one",
-          "link": "https://www.euronews.com/2026/12/24/open-ai-boss-altman-asks-washington-for-a-regulator-europe-already-has-one",
-          "pubDate": "Thu, 24 Dec 2026 12:56:00 +0100",
-          "title_original": "Open AI boss Altman asks Washington for a regulator - Europe already has one",
-          "source_language": "en",
-          "translation_status": "limited"
-        },
-        {
-          "title": "Santa departs Arctic village to deliver Christmas presents",
-          "link": "https://www.euronews.com/2026/12/24/santa-departs-arctic-village-to-deliver-christmas-presents",
-          "pubDate": "Thu, 24 Dec 2026 12:41:08 +0100",
-          "title_original": "Santa departs Arctic village to deliver Christmas presents",
-          "source_language": "en",
-          "translation_status": "limited"
         }
       ],
       "source": "https://www.euronews.com/rss",
-      "fetched_at": "2026-12-24T15:53:36.555883+00:00",
+      "fetched_at": "2026-12-24T21:12:36.838032+00:00",
       "stale": false
     }
   },
@@ -9333,8 +9321,8 @@
     "flares": "ok",
     "flare_history": "ok",
     "alerts": "ok",
-    "nasa_aia": "ok",
-    "nasa_hmi": "ok",
+    "nasa_aia": "failed: URLError",
+    "nasa_hmi": "failed: URLError",
     "BBC World": "ok",
     "Al Jazeera": "ok",
     "Deutsche Welle": "ok",
@@ -9346,6 +9334,36 @@
     "provider": "MyMemory",
     "target_language": "pt-BR",
     "cache": {
+      "4674e33a806394250e01ee1141510b0407a21a9b46bfec6a7045aac2811ee610": {
+        "original": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+        "at": "2026-12-24T21:12:36.838032+00:00",
+        "retry_after": "2026-12-24T22:12:36.838032+00:00"
+      },
+      "44cfddbaee755bf8357e44da8c01d595a907c765122921fe8af00c8ad3232c83": {
+        "original": "Jerusalem Daily: Palestinians mark a muted Christmas Eve",
+        "at": "2026-12-24T21:12:36.838032+00:00",
+        "retry_after": "2026-12-24T22:12:36.838032+00:00"
+      },
+      "e9dce220d56fb1cc175d80d7f0d9c47baa05f0982867200244b13bc030148c30": {
+        "original": "Ukraine: Zelenskyy, Putin say Christmas ceasefire is holding",
+        "at": "2026-12-24T21:12:36.838032+00:00",
+        "retry_after": "2026-12-24T22:12:36.838032+00:00"
+      },
+      "00a8575591b545009336cb1a00047e2552d464d84957e3c7eda015428311165a": {
+        "original": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
+        "at": "2026-12-24T21:12:36.838032+00:00",
+        "retry_after": "2026-12-24T22:12:36.838032+00:00"
+      },
+      "016f6e637b27450f489c1e39ac59646303ae5f85bd0d524a7e37ad732d7d7c89": {
+        "original": "Russia slams cancellation of its choir concert at Catholic church in Rome over lobbying by Ukrainian groups",
+        "at": "2026-12-24T21:12:36.838032+00:00",
+        "retry_after": "2026-12-24T22:12:36.838032+00:00"
+      },
+      "df79a4e0944b4d6ebe6bff2411acc6e516697711c2ac7819287b485712fe3124": {
+        "original": "Raging storm leaves more than 250,000 US homes powerless before Christmas",
+        "at": "2026-12-24T21:12:36.838032+00:00",
+        "retry_after": "2026-12-24T22:12:36.838032+00:00"
+      },
       "0569dda78fe8346c5e06ab0732eec976769c199db337206176d160d97187fffd": {
         "original": "Ukraine and European allies call for 48-hour truce to extend into January",
         "text": "A Ucrânia e os aliados europeus pedem que a trégua de 48 horas seja prorrogada até janeiro",
@@ -11464,34 +11482,6 @@
     },
     "usage": [
       {
-        "at": "2026-12-23T16:41:05.507551+00:00",
-        "chars": 77
-      },
-      {
-        "at": "2026-12-23T16:41:05.507551+00:00",
-        "chars": 69
-      },
-      {
-        "at": "2026-12-23T16:41:05.507551+00:00",
-        "chars": 46
-      },
-      {
-        "at": "2026-12-23T16:41:05.507551+00:00",
-        "chars": 75
-      },
-      {
-        "at": "2026-12-23T16:41:05.507551+00:00",
-        "chars": 70
-      },
-      {
-        "at": "2026-12-23T16:41:05.507551+00:00",
-        "chars": 75
-      },
-      {
-        "at": "2026-12-23T16:41:05.507551+00:00",
-        "chars": 59
-      },
-      {
         "at": "2026-12-23T21:37:15.017070+00:00",
         "chars": 65
       },
@@ -11722,9 +11712,33 @@
       {
         "at": "2026-12-24T15:53:36.555883+00:00",
         "chars": 50
+      },
+      {
+        "at": "2026-12-24T21:12:36.838032+00:00",
+        "chars": 85
+      },
+      {
+        "at": "2026-12-24T21:12:36.838032+00:00",
+        "chars": 56
+      },
+      {
+        "at": "2026-12-24T21:12:36.838032+00:00",
+        "chars": 60
+      },
+      {
+        "at": "2026-12-24T21:12:36.838032+00:00",
+        "chars": 93
+      },
+      {
+        "at": "2026-12-24T21:12:36.838032+00:00",
+        "chars": 107
+      },
+      {
+        "at": "2026-12-24T21:12:36.838032+00:00",
+        "chars": 73
       }
     ],
     "blocked_until": null
   },
-  "health": "ok"
+  "health": "degraded"
 }
